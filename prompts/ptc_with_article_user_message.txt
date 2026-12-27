@@ -1,0 +1,7 @@
+The instructions are those of ptc_sentence.txt. The user message is:
+
+Article context (use it only to understand the sentence; classify only the sentence):
+{article}
+
+Sentence to classify:
+{sentence}

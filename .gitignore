@@ -1,0 +1,9 @@
+data/
+run/data/
+run/results/
+run/stored/
+baselines/out/xlmr_out/*_preds.jsonl
+__pycache__/
+*.pyc
+.lock
+logs/

@@ -1,0 +1,8776 @@
+id,prediction,parsed,category,techniques,raw_response
+0,0,True,,,"0
+
+The target sentence, ""Pol"
+1,0,True,,,"0
+
+The target sentence is a fact"
+2,0,True,,,"0
+
+The target sentence is a fact"
+3,0,True,,,"0
+
+The target sentence is a fact"
+4,0,True,,,"0
+
+The target sentence is a neutral"
+5,0,True,,,"0
+
+The target sentence, ""Smith"
+6,0,True,,,"0
+
+The target sentence, ""Get"
+7,0,True,,,"0
+
+The target sentence ""Sign Up"
+8,0,True,,,"0
+
+The target sentence ""Sign up"
+9,0,True,,,"0
+
+The target sentence is a straightforward"
+10,0,True,,,"0
+
+The target sentence is a fact"
+11,0,True,,,"0
+
+The target sentence, ""O"
+12,0,True,,,"0
+
+The target sentence is a straightforward"
+13,0,True,,,"0
+
+The target sentence is a fact"
+14,0,True,,,"0
+
+The target sentence is a fact"
+15,0,True,,,"0
+
+The target sentence ""Child on"
+16,1,True,,,"1
+
+The target sentence uses loaded language"
+17,1,True,,,"1
+
+The target sentence can be considered"
+18,1,True,,,"1
+
+The target sentence, ""M"
+19,0,True,,,"0
+
+The target sentence is a straightforward"
+20,0,True,,,"0
+
+The target sentence is a fact"
+21,0,True,,,"0
+
+The target sentence, ""Smith"
+22,0,True,,,"0
+
+The target sentence does not exhib"
+23,0,True,,,"0
+
+The target sentence, ""He"
+24,0,True,,,"0
+
+The target sentence is a fact"
+25,0,True,,,"0
+
+The target sentence, ""Author"
+26,0,True,,,"0
+
+The target sentence is a fact"
+27,1,True,,,"1
+
+The target sentence uses loaded language"
+28,0,True,,,"0
+
+The target sentence does not exhib"
+29,1,True,,,"1
+
+The target sentence ""Anyhow"
+30,1,True,,,"1
+
+The target sentence exhibits propag"
+31,1,True,,,"1
+
+The target sentence exhibits propag"
+32,0,True,,,"0
+
+The target sentence is a fact"
+33,0,True,,,"0
+
+The target sentence is a straightforward"
+34,0,True,,,"0
+
+The target sentence is a fact"
+35,0,True,,,"0
+
+The target sentence is a fact"
+36,0,True,,,"0
+
+The target sentence, ""Tom"
+37,0,True,,,"0
+
+The target sentence is a straightforward"
+38,0,True,,,"0
+
+The target sentence ""He is"
+39,0,True,,,"0
+
+The target sentence is a fact"
+40,0,True,,,"0
+
+The target sentence ""He has"
+41,0,True,,,"0
+
+The target sentence, ""L"
+42,0,True,,,"0
+
+The target sentence is a straightforward"
+43,0,True,,,"0
+
+The target sentence is a straightforward"
+44,0,True,,,"0
+
+The target sentence, ""He"
+45,0,True,,,"0
+
+The target sentence, ""Tom"
+46,0,True,,,"0
+
+The target sentence, ""Tom"
+47,0,True,,,"0
+
+The target sentence, ""The"
+48,0,True,,,"0
+
+The target sentence, ""This"
+49,0,True,,,"0
+
+The target sentence, ""Sam"
+50,0,True,,,"0
+
+The target sentence, ""Sam"
+51,0,True,,,"0
+
+The target sentence is a fact"
+52,0,True,,,"0
+
+The target sentence, ""A"
+53,0,True,,,"0
+
+The target sentence, ""D"
+54,0,True,,,"0
+
+The target sentence, ""We"
+55,0,True,,,"0
+
+The target sentence ""@tell"
+56,0,True,,,"0
+
+The target sentence, ""Mor"
+57,0,True,,,"0
+
+The target sentence, ""Jo"
+58,0,True,,,"0
+
+The target sentence, ""Mor"
+59,0,True,,,"0
+
+The target sentence, ""Mor"
+60,0,True,,,"0
+
+The target sentence, ""We"
+61,0,True,,,"0
+
+The target sentence, ""We"
+62,0,True,,,"0
+
+The target sentence, ""They"
+63,0,True,,,"0
+
+The target sentence does not exhib"
+64,0,True,,,"0
+
+The target sentence, ""We"
+65,0,True,,,"0
+
+The target sentence, ""We"
+66,0,True,,,"0
+
+The target sentence, ""The"
+67,0,True,,,"0
+
+The target sentence does not exhib"
+68,1,True,,,"1
+
+The target sentence ""We have"
+69,0,True,,,"0
+
+The target sentence, ""And"
+70,0,True,,,"0
+
+The target sentence is a straightforward"
+71,0,True,,,"0
+
+The target sentence is a straightforward"
+72,0,True,,,"0
+
+The target sentence, ""This"
+73,0,True,,,"0
+
+The target sentence is a statement"
+74,0,True,,,"0
+
+The target sentence does not exhib"
+75,0,True,,,"0
+
+The target sentence, ""The"
+76,0,True,,,"0
+
+The target sentence, ""The"
+77,0,True,,,"0
+
+The target sentence, ""The"
+78,0,True,,,"0
+
+The target sentence is a statement"
+79,0,True,,,"0
+
+The target sentence does not exhib"
+80,0,True,,,"0
+
+The target sentence, ""No"
+81,0,True,,,"0
+
+The target sentence is a fact"
+82,0,True,,,"0
+
+The target sentence, ""Every"
+83,0,True,,,"0
+
+The target sentence, ""No"
+84,0,True,,,"0
+
+The target sentence is a twe"
+85,0,True,,,"0
+
+The target sentence is a straightforward"
+86,1,True,,,"1
+
+The target sentence ""Thanks for"
+87,0,True,,,"0
+
+The target sentence, ""I"
+88,1,True,,,"1
+
+The target sentence ""VDA"
+89,0,True,,,"0
+
+The target sentence, ""It"
+90,0,True,,,"0
+
+The target sentence is a statement"
+91,0,True,,,"0
+
+The target sentence is a c"
+92,0,True,,,"0
+
+The target sentence does not exhib"
+93,0,True,,,"0
+
+The target sentence, ""The"
+94,0,True,,,"0
+
+The target sentence does not exhib"
+95,0,True,,,"0
+
+The target sentence ""Please keep"
+96,1,True,,,"1
+
+The target sentence ""World Health"
+97,1,True,,,"1
+
+The target sentence uses loaded language"
+98,1,True,,,"1
+
+The target sentence uses loaded language"
+99,0,True,,,"0
+
+The target sentence provided is a"
+100,1,True,,,"1
+
+The target sentence, “We"
+101,1,True,,,"1
+
+The target sentence, ""Acc"
+102,1,True,,,"1
+
+The target sentence, ""This"
+103,1,True,,,"1
+
+The target sentence uses loaded language"
+104,1,True,,,"1
+
+The target sentence, ""A"
+105,1,True,,,"1
+
+The target sentence, ""This"
+106,1,True,,,"1
+
+The target sentence, ""A"
+107,0,True,,,"0
+
+The target sentence does not exhib"
+108,1,True,,,"1
+
+The target sentence, ""Hidden"
+109,1,True,,,"1
+
+The target sentence, ""ag"
+110,1,True,,,"1
+
+The target sentence contains elements that"
+111,1,True,,,"1
+
+The target sentence uses loaded language"
+112,0,True,,,"0
+
+The target sentence is a fact"
+113,0,True,,,"0
+
+The target sentence is a fact"
+114,1,True,,,"1
+
+The target sentence ""Trump"
+115,0,True,,,"0
+
+The target sentence is a straightforward"
+116,0,True,,,"0
+
+The target sentence is a straightforward"
+117,0,True,,,"0
+
+The target sentence ""He will"
+118,0,True,,,"0
+
+The target sentence, ""Thank"
+119,0,True,,,"0
+
+The target sentence, ""G"
+120,0,True,,,"0
+
+The target sentence does not exhib"
+121,0,True,,,"0
+
+The target sentence does not exhib"
+122,1,True,,,"1
+
+The target sentence ""If you"
+123,1,True,,,"1
+
+The target sentence uses loaded language"
+124,1,True,,,"1
+
+The target sentence ""In fact"
+125,1,True,,,"1
+
+The target sentence uses loaded language"
+126,1,True,,,"1
+
+The target sentence uses loaded language"
+127,0,True,,,"0
+
+The target sentence does not exhib"
+128,0,True,,,"0
+
+The target sentence does not exhib"
+129,0,True,,,"0
+
+The target sentence is a statement"
+130,1,True,,,"1
+
+The target sentence exhibits propag"
+131,1,True,,,"1
+
+The target sentence ""Pom"
+132,0,True,,,"0
+
+The target sentence does not exhib"
+133,1,True,,,"1
+
+The target sentence exhibits propag"
+134,0,True,,,"0
+
+The target sentence is a fact"
+135,1,True,,,"1
+
+The target sentence uses loaded language"
+136,1,True,,,"1
+
+The target sentence uses loaded language"
+137,1,True,,,"1
+
+The target sentence contains loaded language"
+138,1,True,,,"1
+
+The target sentence exhibits propag"
+139,0,True,,,"0
+
+The target sentence is a fact"
+140,0,True,,,"0
+
+The target sentence, ""A"
+141,0,True,,,"0
+
+The target sentence does not exhib"
+142,1,True,,,"1
+
+The target sentence ""Even"
+143,0,True,,,"0
+
+The target sentence, ""Person"
+144,1,True,,,"1
+
+The target sentence uses loaded language"
+145,1,True,,,"1
+
+The target sentence uses loaded language"
+146,1,True,,,"1
+
+The target sentence uses loaded language"
+147,1,True,,,"1
+
+The target sentence uses loaded language"
+148,0,True,,,"0
+
+The target sentence is a fact"
+149,1,True,,,"1
+
+The target sentence uses loaded language"
+150,1,True,,,"1
+
+The target sentence, ""The"
+151,1,True,,,"1
+
+The target sentence ""Ms"
+152,0,True,,,"0
+
+The target sentence does not exhib"
+153,1,True,,,"1
+
+The target sentence uses loaded language"
+154,1,True,,,"1
+
+The target sentence, ""We"
+155,0,True,,,"0
+
+The target sentence, ""Current"
+156,0,True,,,"0
+
+The target sentence is a statement"
+157,0,True,,,"0
+
+The target sentence does not exhib"
+158,0,True,,,"0
+
+The target sentence ""Till"
+159,0,True,,,"0
+
+The target sentence ""Till"
+160,0,True,,,"0
+
+The target sentence, ""Please"
+161,1,True,,,"1
+
+The target sentence can be considered"
+162,0,True,,,"0
+
+The target sentence, ""Tr"
+163,0,True,,,"0
+
+The target sentence, ""M"
+164,0,True,,,"0
+
+The target sentence ""He will"
+165,0,True,,,"0
+
+The target sentence, ""Thank"
+166,0,True,,,"0
+
+The target sentence, ""G"
+167,0,True,,,"0
+
+The target sentence, ""C"
+168,0,True,,,"0
+
+The target sentence, ""M"
+169,0,True,,,"0
+
+The target sentence ""He will"
+170,0,True,,,"0
+
+The target sentence, ""Thank"
+171,0,True,,,"0
+
+The target sentence, ""G"
+172,0,True,,,"0
+
+The target sentence is a direct"
+173,0,True,,,"0
+
+The target sentence, ""The"
+174,0,True,,,"0
+
+The target sentence, ""Tr"
+175,0,True,,,"0
+
+The target sentence is a fact"
+176,0,True,,,"0
+
+The target sentence is a straightforward"
+177,0,True,,,"0
+
+The target sentence does not exhib"
+178,0,True,,,"0
+
+The target sentence, ""But"
+179,0,True,,,"0
+
+The target sentence does not exhib"
+180,0,True,,,"0
+
+The target sentence is a fact"
+181,0,True,,,"0
+
+The target sentence, ""On"
+182,0,True,,,"0
+
+The target sentence, ""He"
+183,0,True,,,"0
+
+The target sentence, ""Two"
+184,0,True,,,"0
+
+The target sentence is a straightforward"
+185,0,True,,,"0
+
+The target sentence is a fact"
+186,0,True,,,"0
+
+The target sentence, ""G"
+187,0,True,,,"0
+
+The target sentence, ""Tr"
+188,1,True,,,"1
+
+The target sentence can be considered"
+189,0,True,,,"0
+
+The target sentence does not exhib"
+190,1,True,,,"1
+
+The target sentence is propagand"
+191,1,True,,,"1
+
+The target sentence ""Her name"
+192,1,True,,,"1
+
+The target sentence is propagand"
+193,1,True,,,"1
+
+The target sentence ""Her name"
+194,1,True,,,"1
+
+The target sentence is propaganda"
+195,1,True,,,"1
+
+The target sentence is considered propag"
+196,1,True,,,"1
+
+The target sentence is considered propag"
+197,1,True,,,"1
+
+The target sentence contains propaganda"
+198,1,True,,,"1
+
+The target sentence, ""Are"
+199,1,True,,,"1
+
+The target sentence, ""The"
+200,1,True,,,"1
+
+The target sentence, ""Are"
+201,1,True,,,"1
+
+The target sentence, ""The"
+202,1,True,,,"1
+
+The target sentence is considered propag"
+203,0,True,,,"0
+
+The target sentence is a neutral"
+204,0,True,,,"0
+
+The target sentence, ""W"
+205,0,True,,,"0
+
+The target sentence is a direct"
+206,1,True,,,"1
+
+The target sentence is considered propag"
+207,1,True,,,"1
+
+The target sentence, ""She"
+208,0,True,,,"0
+
+The target sentence, “This"
+209,1,True,,,"1
+
+The target sentence, “After"
+210,1,True,,,"1
+
+The target sentence, ""At"
+211,1,True,,,"1
+
+The target sentence ""And Pom"
+212,1,True,,,"1
+
+The target sentence, ""St"
+213,0,True,,,"0
+
+The target sentence, ""This"
+214,0,True,,,"0
+
+The target sentence, ""Art"
+215,1,True,,,"1
+
+The target sentence ""Gina"
+216,0,True,,,"0
+
+The target sentence is a straightforward"
+217,0,True,,,"0
+
+The target sentence is a fact"
+218,1,True,,,"1
+
+The target sentence, ""* *"
+219,0,True,,,"0
+
+The target sentence is a fact"
+220,1,True,,,"1
+
+The target sentence uses loaded language"
+221,1,True,,,"1
+
+The target sentence uses loaded language"
+222,1,True,,,"1
+
+The target sentence uses loaded language"
+223,1,True,,,"1
+
+The target sentence exhibits propag"
+224,0,True,,,"0
+
+The target sentence is a fact"
+225,0,True,,,"0
+
+The target sentence does not exhib"
+226,0,True,,,"0
+
+The target sentence is a fact"
+227,0,True,,,"0
+
+The target sentence is a straightforward"
+228,1,True,,,"1
+
+The target sentence ""Rand"
+229,0,True,,,"0
+
+The target sentence, ""Person"
+230,1,True,,,"1
+
+The target sentence uses loaded language"
+231,0,True,,,"0
+
+The target sentence is a neutral"
+232,0,True,,,"0
+
+The target sentence is a straightforward"
+233,0,True,,,"0
+
+The target sentence is a straightforward"
+234,0,True,,,"0
+
+The target sentence ""He will"
+235,0,True,,,"0
+
+The target sentence, ""Thank"
+236,0,True,,,"0
+
+The target sentence is a fact"
+237,0,True,,,"0
+
+The target sentence, ""C"
+238,0,True,,,"0
+
+The target sentence does not exhib"
+239,0,True,,,"0
+
+The target sentence, ""I"
+240,0,True,,,"0
+
+The target sentence is a fact"
+241,0,True,,,"0
+
+The target sentence is a straightforward"
+242,1,True,,,"1
+
+The target sentence, ""Paul"
+243,1,True,,,"1
+
+The target sentence uses loaded language"
+244,1,True,,,"1
+
+The target sentence, ""I"
+245,1,True,,,"1
+
+The target sentence uses loaded language"
+246,1,True,,,"1
+
+The target sentence, ""I"
+247,0,True,,,"0
+
+The target sentence does not exhib"
+248,0,True,,,"0
+
+The target sentence, ""R"
+249,0,True,,,"0
+
+The target sentence is a straightforward"
+250,0,True,,,"0
+
+The target sentence is a straightforward"
+251,0,True,,,"0
+
+The target sentence does not exhib"
+252,1,True,,,"1
+
+The target sentence, ""I"
+253,0,True,,,"0
+
+The target sentence, ""I"
+254,1,True,,,"1
+
+The target sentence ""Pom"
+255,1,True,,,"1
+
+The target sentence, ""We"
+256,1,True,,,"1
+
+The target sentence uses loaded language"
+257,0,True,,,"0
+
+The target sentence, ""I"
+258,1,True,,,"1
+
+The target sentence, ""I"
+259,0,True,,,"0
+
+The target sentence, ""I"
+260,0,True,,,"0
+
+The target sentence, ""There"
+261,0,True,,,"0
+
+The target sentence, ""F"
+262,1,True,,,"1
+
+The target sentence, ""We"
+263,0,True,,,"0
+
+The target sentence, ""We"
+264,1,True,,,"1
+
+The target sentence, ""On"
+265,1,True,,,"1
+
+The target sentence, ""We"
+266,1,True,,,"1
+
+The target sentence, ""She"
+267,0,True,,,"0
+
+The target sentence does not exhib"
+268,1,True,,,"1
+
+The target sentence uses loaded language"
+269,1,True,,,"1
+
+The target sentence ""Instead"
+270,0,True,,,"0
+
+The target sentence, ""Do"
+271,0,True,,,"0
+
+The target sentence, ""S"
+272,0,True,,,"0
+
+The target sentence, ""Am"
+273,0,True,,,"0
+
+The target sentence is a statement"
+274,1,True,,,"1
+
+The target sentence uses a loaded"
+275,1,True,,,"1
+
+The target sentence, ""So"
+276,0,True,,,"0
+
+The target sentence does not exhib"
+277,0,True,,,"0
+
+The target sentence ""Mike"
+278,0,True,,,"0
+
+The target sentence ""He will"
+279,0,True,,,"0
+
+The target sentence, ""Thank"
+280,0,True,,,"0
+
+The target sentence is a fact"
+281,0,True,,,"0
+
+The target sentence is a twe"
+282,0,True,,,"0
+
+The target sentence does not exhib"
+283,1,True,,,"1
+
+The target sentence, ""B"
+284,0,True,,,"0
+
+The target sentence is a neutral"
+285,0,True,,,"0
+
+The target sentence does not exhib"
+286,0,True,,,"0
+
+The target sentence is a straightforward"
+287,1,True,,,"1
+
+The target sentence exhibits propag"
+288,0,True,,,"0
+
+The target sentence, ""I"
+289,0,True,,,"0
+
+The target sentence does not exhib"
+290,0,True,,,"0
+
+The target sentence does not exhib"
+291,0,True,,,"0
+
+The target sentence, “I"
+292,0,True,,,"0
+
+The target sentence does not exhib"
+293,0,True,,,"0
+
+The target sentence, ""But"
+294,0,True,,,"0
+
+The target sentence, ""The"
+295,0,True,,,"0
+
+The target sentence, ""I"
+296,0,True,,,"0
+
+The target sentence does not exhib"
+297,0,True,,,"0
+
+The target sentence, ""B"
+298,0,True,,,"0
+
+The target sentence, ""I"
+299,0,True,,,"0
+
+The target sentence does not exhib"
+300,0,True,,,"0
+
+The target sentence is a straightforward"
+301,0,True,,,"0
+
+The target sentence, ""I"
+302,0,True,,,"0
+
+The target sentence, ""M"
+303,0,True,,,"0
+
+The target sentence, ""I"
+304,0,True,,,"0
+
+The target sentence, ""But"
+305,0,True,,,"0
+
+The target sentence, ""The"
+306,0,True,,,"0
+
+The target sentence, ""Cl"
+307,0,True,,,"0
+
+The target sentence, ""צ"
+308,1,True,,,"1
+
+The target sentence, “I"
+309,0,True,,,"0
+
+The target sentence does not exhib"
+310,0,True,,,"0
+
+The target sentence does not exhib"
+311,0,True,,,"0
+
+The target sentence does not exhib"
+312,0,True,,,"0
+
+The target sentence, ""Cl"
+313,0,True,,,"0
+
+The target sentence does not exhib"
+314,0,True,,,"0
+
+The target sentence does not exhib"
+315,1,True,,,"1
+
+The target sentence ""Bill"
+316,0,True,,,"0
+
+The target sentence is a straightforward"
+317,0,True,,,"0
+
+The target sentence, ""No"
+318,0,True,,,"0
+
+The target sentence, ""I"
+319,0,True,,,"0
+
+The target sentence, ""But"
+320,0,True,,,"0
+
+The target sentence, ""I"
+321,1,True,,,"1
+
+The target sentence uses loaded language"
+322,1,True,,,"1
+
+The target sentence can be considered"
+323,1,True,,,"1
+
+The target sentence ""The former"
+324,1,True,,,"1
+
+The target sentence uses a technique"
+325,1,True,,,"1
+
+The target sentence, ""Her"
+326,1,True,,,"1
+
+The target sentence exhibits propag"
+327,1,True,,,"1
+
+The target sentence, ""And"
+328,0,True,,,"0
+
+The target sentence, ""N"
+329,0,True,,,"0
+
+The target sentence, ""I"
+330,0,True,,,"0
+
+The target sentence is a fact"
+331,0,True,,,"0
+
+The target sentence is a direct"
+332,0,True,,,"0
+
+The target sentence simply states a"
+333,0,True,,,"0
+
+The target sentence is a fact"
+334,1,True,,,"1
+
+The target sentence exhibits propag"
+335,0,True,,,"0
+
+The target sentence does not exhib"
+336,0,True,,,"0
+
+The target sentence, ""I"
+337,0,True,,,"0
+
+The target sentence ""Over and"
+338,0,True,,,"0
+
+The target sentence simply states a"
+339,1,True,,,"1
+
+The target sentence exhibits propag"
+340,0,True,,,"0
+
+The target sentence, ""This"
+341,0,True,,,"0
+
+The target sentence, ""Two"
+342,0,True,,,"0
+
+The target sentence is a fact"
+343,1,True,,,"1
+
+The target sentence exhibits propag"
+344,1,True,,,"1
+
+The target sentence can be considered"
+345,0,True,,,"0
+
+The target sentence, ""It"
+346,0,True,,,"0
+
+The target sentence, ""Let"
+347,0,True,,,"0
+
+The target sentence does not exhib"
+348,1,True,,,"1
+
+The target sentence, ""Do"
+349,1,True,,,"1
+
+The target sentence, ""Some"
+350,0,True,,,"0
+
+The target sentence, ""I"
+351,0,True,,,"0
+
+The target sentence does not exhib"
+352,0,True,,,"0
+
+The target sentence, ""That"
+353,1,True,,,"1
+
+The target sentence ""More UK"
+354,1,True,,,"1
+
+The target sentence, ""No"
+355,1,True,,,"1
+
+The target sentence ""The Sh"
+356,1,True,,,"1
+
+The target sentence can be considered"
+357,1,True,,,"1
+
+The target sentence can be considered"
+358,1,True,,,"1
+
+The target sentence is propaganda"
+359,0,True,,,"0
+
+The target sentence is a question"
+360,0,True,,,"0
+
+The target sentence is a question"
+361,0,True,,,"0
+
+The target sentence lists a series"
+362,0,True,,,"0
+
+The target sentence, ""Phone"
+363,0,True,,,"0
+
+The target sentence, ""Comple"
+364,0,True,,,"0
+
+The target sentence, ""You"
+365,0,True,,,"0
+
+The target sentence, ""You"
+366,1,True,,,"1
+
+The target sentence can be considered"
+367,1,True,,,"1
+
+The target sentence ""The open"
+368,1,True,,,"1
+
+The target sentence can be considered"
+369,1,True,,,"1
+
+The target sentence contains loaded language"
+370,1,True,,,"1
+
+The target sentence exhibits propag"
+371,1,True,,,"1
+
+The target sentence exhibits propag"
+372,1,True,,,"1
+
+The target sentence exhibits propag"
+373,0,True,,,"0
+
+The target sentence, ""Rob"
+374,1,True,,,"1
+
+The target sentence ""Robinson"
+375,1,True,,,"1
+
+The target sentence exhibits propag"
+376,0,True,,,"0
+
+The target sentence is a fact"
+377,1,True,,,"1
+
+The target sentence exhibits propag"
+378,1,True,,,"1
+
+The target sentence exhibits propag"
+379,1,True,,,"1
+
+The target sentence exhibits propag"
+380,1,True,,,"1
+
+The target sentence, ""S"
+381,1,True,,,"1
+
+The target sentence exhibits propag"
+382,1,True,,,"1
+
+The target sentence ""Wild"
+383,1,True,,,"1
+
+The target sentence contains elements that"
+384,1,True,,,"1
+
+The target sentence ""He was"
+385,1,True,,,"1
+
+The target sentence exhibits propag"
+386,1,True,,,"1
+
+The target sentence ""Such"
+387,1,True,,,"1
+
+The target sentence uses loaded language"
+388,1,True,,,"1
+
+The target sentence ""It is"
+389,0,True,,,"0
+
+The target sentence does not exhib"
+390,0,True,,,"0
+
+The target sentence, ""Who"
+391,1,True,,,"1
+
+The target sentence is propaganda"
+392,0,True,,,"0
+
+The target sentence ""But the"
+393,1,True,,,"1
+
+The target sentence is propagand"
+394,1,True,,,"1
+
+The target sentence is propaganda"
+395,1,True,,,"1
+
+The target sentence can be considered"
+396,1,True,,,"1
+
+The target sentence is propagand"
+397,1,True,,,"1
+
+The target sentence is propagand"
+398,1,True,,,"1
+
+The target sentence, ""take"
+399,0,True,,,"0
+
+The target sentence is a question"
+400,0,True,,,"0
+
+The target sentence is a question"
+401,0,True,,,"0
+
+The target sentence is a question"
+402,1,True,,,"1
+
+The target sentence lists politicians"
+403,0,True,,,"0
+
+The target sentence, ""Phone"
+404,0,True,,,"0
+
+The target sentence, ""Comple"
+405,0,True,,,"0
+
+The target sentence ""You may"
+406,0,True,,,"0
+
+The target sentence, ""You"
+407,1,True,,,"1
+
+The target sentence is propaganda"
+408,1,True,,,"1
+
+The target sentence exhibits propag"
+409,0,True,,,"0
+
+The target sentence, ""This"
+410,1,True,,,"1
+
+The target sentence is propagand"
+411,1,True,,,"1
+
+The target sentence ""They are"
+412,1,True,,,"1
+
+The target sentence ""But who"
+413,1,True,,,"1
+
+The target sentence ""For if"
+414,1,True,,,"1
+
+The target sentence is considered propag"
+415,1,True,,,"1
+
+The target sentence, ""O"
+416,1,True,,,"1
+
+The target sentence ""And the"
+417,1,True,,,"1
+
+The target sentence ""Gan"
+418,1,True,,,"1
+
+The target sentence is considered propag"
+419,0,True,,,"0
+
+The target sentence, ""This"
+420,1,True,,,"1
+
+The target sentence ""But why"
+421,1,True,,,"1
+
+The target sentence is propagand"
+422,1,True,,,"1
+
+The target sentence is propagand"
+423,0,True,,,"0
+
+The target sentence is a fact"
+424,1,True,,,"1
+
+The target sentence ""Gan"
+425,1,True,,,"1
+
+The target sentence exhibits propag"
+426,0,True,,,"0
+
+The target sentence, ""Y"
+427,1,True,,,"1
+
+The target sentence is propaganda"
+428,1,True,,,"1
+
+The target sentence exhibits propag"
+429,1,True,,,"1
+
+The target sentence, ""But"
+430,1,True,,,"1
+
+The target sentence can be considered"
+431,1,True,,,"1
+
+The target sentence is propaganda"
+432,0,True,,,"0
+
+The target sentence, ""He"
+433,1,True,,,"1
+
+The target sentence exhibits propag"
+434,1,True,,,"1
+
+The target sentence is propaganda"
+435,1,True,,,"1
+
+The target sentence is propaganda"
+436,1,True,,,"1
+
+The target sentence ""He has"
+437,1,True,,,"1
+
+The target sentence is considered propag"
+438,1,True,,,"1
+
+The target sentence ""Who runs"
+439,1,True,,,"1
+
+The target sentence ""Is this"
+440,0,True,,,"0
+
+The target sentence, ""Art"
+441,0,True,,,"0
+
+The target sentence, ""Ge"
+442,0,True,,,"0
+
+The target sentence simply states a"
+443,0,True,,,"0
+
+The target sentence is a fact"
+444,1,True,,,"1
+
+The target sentence, ""O"
+445,1,True,,,"1
+
+The target sentence ""We are"
+446,1,True,,,"1
+
+The target sentence, ""And"
+447,1,True,,,"1
+
+The target sentence ""But I"
+448,0,True,,,"0
+
+The target sentence ""And what"
+449,1,True,,,"1
+
+The target sentence ""And that"
+450,1,True,,,"1
+
+The target sentence ""We will"
+451,1,True,,,"1
+
+The target sentence ""It was"
+452,1,True,,,"1
+
+The target sentence exhibits propag"
+453,1,True,,,"1
+
+The target sentence ""Even"
+454,1,True,,,"1
+
+The target sentence is considered propag"
+455,1,True,,,"1
+
+The target sentence ""Mean"
+456,1,True,,,"1
+
+The target sentence exhibits propag"
+457,1,True,,,"1
+
+The target sentence exhibits propag"
+458,1,True,,,"1
+
+The target sentence, ""One"
+459,1,True,,,"1
+
+The target sentence ""Second –"
+460,1,True,,,"1
+
+The target sentence ""Third"
+461,1,True,,,"1
+
+The target sentence ""Four"
+462,1,True,,,"1
+
+The target sentence, ""F"
+463,1,True,,,"1
+
+The target sentence exhibits propag"
+464,0,True,,,"0
+
+The target sentence, ""One"
+465,0,True,,,"0
+
+The target sentence is a fact"
+466,0,True,,,"0
+
+The target sentence, ""But"
+467,1,True,,,"1
+
+The target sentence ""Appar"
+468,1,True,,,"1
+
+The target sentence exhibits propag"
+469,0,True,,,"0
+
+The target sentence is a fact"
+470,1,True,,,"1
+
+The target sentence exhibits propag"
+471,1,True,,,"1
+
+The target sentence exhibits propag"
+472,1,True,,,"1
+
+The target sentence is identified as"
+473,1,True,,,"1
+
+The target sentence is considered propag"
+474,1,True,,,"1
+
+The target sentence exhibits propag"
+475,0,True,,,"0
+
+The target sentence, ""W"
+476,0,True,,,"0
+
+The target sentence ""We will"
+477,0,True,,,"0
+
+The target sentence, ""And"
+478,0,True,,,"0
+
+The target sentence ""We will"
+479,0,True,,,"0
+
+The target sentence ""We will"
+480,0,True,,,"0
+
+The target sentence, ""And"
+481,1,True,,,"1
+
+The target sentence, ""And"
+482,1,True,,,"1
+
+The target sentence ""You can"
+483,1,True,,,"1
+
+The target sentence ""Because"
+484,1,True,,,"1
+
+The target sentence ""So take"
+485,1,True,,,"1
+
+The target sentence ""Take notice"
+486,1,True,,,"1
+
+The target sentence ""Take notice"
+487,1,True,,,"1
+
+The target sentence ""Take notice"
+488,1,True,,,"1
+
+The target sentence, ""We"
+489,1,True,,,"1
+
+The target sentence exhibits propag"
+490,0,True,,,"0
+
+The target sentence, ""Free"
+491,1,True,,,"1
+
+The target sentence can be considered"
+492,0,True,,,"0
+
+The target sentence is a fact"
+493,0,True,,,"0
+
+The target sentence simply states that"
+494,0,True,,,"0
+
+The target sentence, ""take"
+495,0,True,,,"0
+
+The target sentence is a question"
+496,0,True,,,"0
+
+The target sentence is a question"
+497,0,True,,,"0
+
+The target sentence is a question"
+498,0,True,,,"0
+
+The target sentence lists a series"
+499,0,True,,,"0
+
+The target sentence, ""Name"
+500,0,True,,,"0
+
+The target sentence, ""Comple"
+501,0,True,,,"0
+
+The target sentence, ""You"
+502,0,True,,,"0
+
+The target sentence, ""You"
+503,0,True,,,"0
+
+The target sentence, ""So"
+504,0,True,,,"0
+
+The target sentence, ""So"
+505,1,True,,,"1
+
+The target sentence is considered propag"
+506,1,True,,,"1
+
+The target sentence can be considered"
+507,1,True,,,"1
+
+The target sentence, ""Tom"
+508,1,True,,,"1
+
+The target sentence exhibits propag"
+509,0,True,,,"0
+
+The target sentence does not exhib"
+510,1,True,,,"1
+
+The target sentence exhibits propag"
+511,1,True,,,"1
+
+The target sentence exhibits propag"
+512,1,True,,,"1
+
+The target sentence can be considered"
+513,1,True,,,"1
+
+The target sentence, ""And"
+514,1,True,,,"1
+
+The target sentence, ""They"
+515,1,True,,,"1
+
+The target sentence, ""You"
+516,0,True,,,"0
+
+The target sentence, ""Are"
+517,0,True,,,"0
+
+The target sentence, “Are"
+518,0,True,,,"0
+
+The target sentence, ""The"
+519,0,True,,,"0
+
+The target sentence simply states a"
+520,1,True,,,"1
+
+The target sentence, ""O"
+521,1,True,,,"1
+
+The target sentence exhibits propag"
+522,1,True,,,"1
+
+The target sentence, ""Why"
+523,1,True,,,"1
+
+The target sentence is propagand"
+524,0,True,,,"0
+
+The target sentence, ""she"
+525,1,True,,,"1
+
+The target sentence is propagand"
+526,1,True,,,"1
+
+The target sentence, ""Why"
+527,1,True,,,"1
+
+The target sentence exhibits propag"
+528,1,True,,,"1
+
+The target sentence is propagand"
+529,1,True,,,"1
+
+The target sentence, ""Why"
+530,1,True,,,"1
+
+The target sentence ""Force"
+531,1,True,,,"1
+
+The target sentence is propagand"
+532,1,True,,,"1
+
+The target sentence is propagand"
+533,0,True,,,"0
+
+The target sentence, ""Well"
+534,1,True,,,"1
+
+The target sentence is propagand"
+535,1,True,,,"1
+
+The target sentence, ""My"
+536,0,True,,,"0
+
+The target sentence, ""We"
+537,1,True,,,"1
+
+The target sentence, ""https"
+538,0,True,,,"0
+
+The target sentence does not exhib"
+539,0,True,,,"0
+
+The target sentence, ""Then"
+540,0,True,,,"0
+
+The target sentence, “I"
+541,0,True,,,"0
+
+The target sentence, ""You"
+542,0,True,,,"0
+
+The target sentence, ""He"
+543,1,True,,,"1
+
+The target sentence, ""He"
+544,1,True,,,"1
+
+The target sentence exhibits propag"
+545,1,True,,,"1
+
+The target sentence, ""What"
+546,1,True,,,"1
+
+The target sentence ""They need"
+547,1,True,,,"1
+
+The target sentence exhibits propag"
+548,0,True,,,"0
+
+The target sentence, ""Art"
+549,1,True,,,"1
+
+The target sentence ""Is President"
+550,1,True,,,"1
+
+The target sentence exhibits propag"
+551,1,True,,,"1
+
+The target sentence ""The Democratic"
+552,1,True,,,"1
+
+The target sentence exhibits propag"
+553,0,True,,,"0
+
+The sentence ""Yes, Russia"
+554,1,True,,,"1
+
+The target sentence uses loaded language"
+555,1,True,,,"1
+
+The target sentence uses exagger"
+556,1,True,,,"1
+
+The target sentence exhibits propag"
+557,1,True,,,"1
+
+The target sentence, ""The"
+558,1,True,,,"1
+
+The target sentence exhibits propag"
+559,1,True,,,"1
+
+The target sentence ""There is"
+560,1,True,,,"1
+
+The target sentence exhibits propag"
+561,1,True,,,"1
+
+The target sentence ""Trump"
+562,1,True,,,"1
+
+The target sentence exhibits propag"
+563,1,True,,,"1
+
+The target sentence exhibits propag"
+564,1,True,,,"1
+
+The target sentence ""It was"
+565,1,True,,,"1
+
+The target sentence ""Not only"
+566,1,True,,,"1
+
+The target sentence ""Republic"
+567,1,True,,,"1
+
+The target sentence ""And here"
+568,0,True,,,"0
+
+The target sentence does not exhib"
+569,1,True,,,"1
+
+The target sentence ""HOW"
+570,1,True,,,"1
+
+The target sentence exhibits propag"
+571,1,True,,,"1
+
+The target sentence, ""N"
+572,1,True,,,"1
+
+The target sentence, ""Just"
+573,1,True,,,"1
+
+The target sentence exhibits propag"
+574,1,True,,,"1
+
+The target sentence ""Do you"
+575,1,True,,,"1
+
+The target sentence, ""You"
+576,1,True,,,"1
+
+The target sentence, ""It"
+577,1,True,,,"1
+
+The target sentence ""Therefore"
+578,1,True,,,"1
+
+The target sentence, ""The"
+579,1,True,,,"1
+
+The target sentence ""In ob"
+580,1,True,,,"1
+
+The target sentence ""If Trump"
+581,1,True,,,"1
+
+The target sentence exhibits propag"
+582,1,True,,,"1
+
+The target sentence ""repe"
+583,1,True,,,"1
+
+The target sentence exhibits propag"
+584,1,True,,,"1
+
+The target sentence exhibits propag"
+585,1,True,,,"1
+
+The target sentence ""These"
+586,1,True,,,"1
+
+The target sentence, ""The"
+587,1,True,,,"1
+
+The target sentence ""Americans"
+588,0,True,,,"0
+
+The target sentence, ""For"
+589,0,True,,,"0
+
+The target sentence does not exhib"
+590,0,True,,,"0
+
+The target sentence does not exhib"
+591,0,True,,,"0
+
+The target sentence does not exhib"
+592,1,True,,,"1
+
+The target sentence ""The Democr"
+593,0,True,,,"0
+
+The target sentence does not exhib"
+594,0,True,,,"0
+
+The target sentence does not exhib"
+595,0,True,,,"0
+
+The target sentence is a statement"
+596,1,True,,,"1
+
+The target sentence ""When the"
+597,1,True,,,"1
+
+The target sentence, ""He"
+598,0,True,,,"0
+
+The target sentence does not exhib"
+599,1,True,,,"1
+
+The target sentence ""He replied"
+600,0,True,,,"0
+
+The target sentence, ""My"
+601,0,True,,,"0
+
+The target sentence, ""It"
+602,1,True,,,"1
+
+The target sentence ""In the"
+603,1,True,,,"1
+
+The target sentence ""Later"
+604,1,True,,,"1
+
+The target sentence exhibits propag"
+605,1,True,,,"1
+
+The target sentence exhibits propag"
+606,1,True,,,"1
+
+The target sentence ""The right"
+607,1,True,,,"1
+
+The target sentence uses loaded language"
+608,1,True,,,"1
+
+The target sentence ""Their"
+609,1,True,,,"1
+
+The target sentence ""There is"
+610,1,True,,,"1
+
+The target sentence ""Any government"
+611,1,True,,,"1
+
+The target sentence, ""The"
+612,1,True,,,"1
+
+The target sentence ""The purpose"
+613,1,True,,,"1
+
+The target sentence ""One is"
+614,1,True,,,"1
+
+The target sentence ""The other"
+615,1,True,,,"1
+
+The target sentence, ""How"
+616,1,True,,,"1
+
+The target sentence ""President"
+617,1,True,,,"1
+
+The target sentence ""Putin"
+618,0,True,,,"0
+
+The target sentence, ""Pres"
+619,1,True,,,"1
+
+The target sentence exhibits propag"
+620,1,True,,,"1
+
+The target sentence exhibits propag"
+621,1,True,,,"1
+
+The target sentence exhibits propag"
+622,1,True,,,"1
+
+The target sentence ""If Put"
+623,1,True,,,"1
+
+The target sentence ""Rus"
+624,1,True,,,"1
+
+The target sentence exhibits propag"
+625,0,True,,,"0
+
+The target sentence does not exhib"
+626,1,True,,,"1
+
+The target sentence ""Here is"
+627,1,True,,,"1
+
+The target sentence ""If Put"
+628,1,True,,,"1
+
+The target sentence, ""Ke"
+629,0,True,,,"0
+
+The target sentence, ""If"
+630,1,True,,,"1
+
+The target sentence ""No valid"
+631,1,True,,,"1
+
+The target sentence ""If you"
+632,1,True,,,"1
+
+The target sentence ""Not even"
+633,1,True,,,"1
+
+The target sentence exhibits propag"
+634,0,True,,,"0
+
+The target sentence does not exhib"
+635,1,True,,,"1
+
+The target sentence ""The police"
+636,1,True,,,"1
+
+The target sentence ""The re"
+637,1,True,,,"1
+
+The target sentence uses loaded language"
+638,1,True,,,"1
+
+The target sentence ""Tod"
+639,1,True,,,"1
+
+The target sentence ""Why do"
+640,1,True,,,"1
+
+The target sentence ""Are they"
+641,1,True,,,"1
+
+The target sentence ""If Put"
+642,1,True,,,"1
+
+The target sentence ""There is"
+643,1,True,,,"1
+
+The target sentence exhibits propag"
+644,1,True,,,"1
+
+The target sentence ""The Russian"
+645,0,True,,,"0
+
+The target sentence ""The Best"
+646,1,True,,,"1
+
+The target sentence is considered propag"
+647,1,True,,,"1
+
+The target sentence ""This vast"
+648,1,True,,,"1
+
+The target sentence, ""To"
+649,1,True,,,"1
+
+The target sentence is propaganda"
+650,1,True,,,"1
+
+The target sentence exhibits propag"
+651,1,True,,,"1
+
+The target sentence is propaganda"
+652,1,True,,,"1
+
+The target sentence ""The military"
+653,1,True,,,"1
+
+The target sentence ""The military"
+654,1,True,,,"1
+
+The target sentence uses loaded language"
+655,1,True,,,"1
+
+The target sentence ""President"
+656,1,True,,,"1
+
+The target sentence, ""The"
+657,1,True,,,"1
+
+The target sentence uses loaded language"
+658,1,True,,,"1
+
+The target sentence ""We are"
+659,1,True,,,"1
+
+The target sentence uses loaded language"
+660,1,True,,,"1
+
+The target sentence ""Tru"
+661,1,True,,,"1
+
+The target sentence ""Shortly"
+662,1,True,,,"1
+
+The target sentence is propaganda"
+663,1,True,,,"1
+
+The target sentence ""Now the"
+664,1,True,,,"1
+
+The target sentence exhibits propag"
+665,1,True,,,"1
+
+The target sentence ""Who can"
+666,1,True,,,"1
+
+The target sentence ""Not on"
+667,1,True,,,"1
+
+The target sentence ""Not on"
+668,1,True,,,"1
+
+The target sentence ""Not on"
+669,0,True,,,"0
+
+The target sentence ""Not on"
+670,1,True,,,"1
+
+The target sentence ""Not on"
+671,1,True,,,"1
+
+The target sentence ""Trump"
+672,1,True,,,"1
+
+The target sentence ""In st"
+673,0,True,,,"0
+
+The target sentence, ""S"
+674,1,True,,,"1
+
+The target sentence ""Once Put"
+675,0,True,,,"0
+
+The target sentence, ""The"
+676,1,True,,,"1
+
+The target sentence ""Feder"
+677,0,True,,,"0
+
+The target sentence is a fact"
+678,0,True,,,"0
+
+The target sentence is a straightforward"
+679,1,True,,,"1
+
+The target sentence exhibits propag"
+680,0,True,,,"0
+
+The target sentence is a fact"
+681,0,True,,,"0
+
+The target sentence is a statement"
+682,0,True,,,"0
+
+The target sentence, ""take"
+683,0,True,,,"0
+
+The target sentence ""Will Bre"
+684,0,True,,,"0
+
+The target sentence ""Will Bre"
+685,0,True,,,"0
+
+The target sentence ""Will Bre"
+686,0,True,,,"0
+
+The target sentence, ""Yes"
+687,0,True,,,"0
+
+The target sentence ""No,"
+688,0,True,,,"0
+
+The target sentence, ""Com"
+689,0,True,,,"0
+
+The target sentence, ""Comple"
+690,0,True,,,"0
+
+The target sentence ""You may"
+691,0,True,,,"0
+
+The target sentence, ""You"
+692,0,True,,,"0
+
+The target sentence, ""F"
+693,1,True,,,"1
+
+The target sentence can be considered"
+694,0,True,,,"0
+
+The target sentence is a straightforward"
+695,0,True,,,"0
+
+The target sentence, ""The"
+696,0,True,,,"0
+
+The target sentence is a straightforward"
+697,1,True,,,"1
+
+The target sentence can be considered"
+698,1,True,,,"1
+
+The target sentence ""Why,"
+699,1,True,,,"1
+
+The target sentence exhibits propag"
+700,0,True,,,"0
+
+The target sentence is a neutral"
+701,1,True,,,"1
+
+The target sentence can be considered"
+702,1,True,,,"1
+
+The target sentence is propagand"
+703,0,True,,,"0
+
+The target sentence is a fact"
+704,1,True,,,"1
+
+The target sentence is considered propag"
+705,0,True,,,"0
+
+The target sentence, ""W"
+706,1,True,,,"1
+
+The target sentence ""That system"
+707,1,True,,,"1
+
+The target sentence is considered propag"
+708,0,True,,,"0
+
+The target sentence is a direct"
+709,1,True,,,"1
+
+The target sentence exhibits propag"
+710,1,True,,,"1
+
+The target sentence, ""he"
+711,0,True,,,"0
+
+The target sentence is a neutral"
+712,0,True,,,"0
+
+The target sentence is a straightforward"
+713,0,True,,,"0
+
+The target sentence, ""This"
+714,0,True,,,"0
+
+The target sentence is a fact"
+715,0,True,,,"0
+
+The target sentence, ""B"
+716,0,True,,,"0
+
+The target sentence is a statement"
+717,0,True,,,"0
+
+The target sentence, ""C"
+718,1,True,,,"1
+
+The target sentence exhibits propag"
+719,0,True,,,"0
+
+The target sentence, ""That"
+720,0,True,,,"0
+
+The target sentence ""So far"
+721,1,True,,,"1
+
+The target sentence exhibits propag"
+722,1,True,,,"1
+
+The target sentence exhibits propag"
+723,0,True,,,"0
+
+The target sentence does not exhib"
+724,0,True,,,"0
+
+The target sentence is a neutral"
+725,0,True,,,"0
+
+The target sentence is a fact"
+726,1,True,,,"1
+
+The target sentence is considered propag"
+727,0,True,,,"0
+
+The target sentence is a fact"
+728,0,True,,,"0
+
+The target sentence is a fact"
+729,1,True,,,"1
+
+The target sentence uses loaded language"
+730,0,True,,,"0
+
+The target sentence does not exhib"
+731,0,True,,,"0
+
+The target sentence does not exhib"
+732,0,True,,,"0
+
+The target sentence, ""It"
+733,0,True,,,"0
+
+The target sentence, ""What"
+734,0,True,,,"0
+
+The target sentence, ""I"
+735,0,True,,,"0
+
+The target sentence ""I will"
+736,0,True,,,"0
+
+The target sentence, ""I"
+737,0,True,,,"0
+
+The target sentence, ""Pres"
+738,0,True,,,"0
+
+The target sentence does not exhib"
+739,0,True,,,"0
+
+The target sentence is a fact"
+740,1,True,,,"1
+
+The target sentence, ""The"
+741,0,True,,,"0
+
+The target sentence, ""The"
+742,0,True,,,"0
+
+The target sentence does not exhib"
+743,0,True,,,"0
+
+The target sentence is a statement"
+744,0,True,,,"0
+
+The target sentence is a statement"
+745,0,True,,,"0
+
+The target sentence is a fact"
+746,0,True,,,"0
+
+The target sentence is a fact"
+747,0,True,,,"0
+
+The target sentence, ""But"
+748,0,True,,,"0
+
+The target sentence, ""The"
+749,0,True,,,"0
+
+The target sentence is a fact"
+750,0,True,,,"0
+
+The target sentence, ""But"
+751,0,True,,,"0
+
+The target sentence is a fact"
+752,1,True,,,"1
+
+The target sentence, ""The"
+753,1,True,,,"1
+
+The target sentence uses loaded language"
+754,0,True,,,"0
+
+The target sentence does not exhib"
+755,0,True,,,"0
+
+The target sentence does not exhib"
+756,0,True,,,"0
+
+The target sentence is a fact"
+757,0,True,,,"0
+
+The target sentence, ""The"
+758,0,True,,,"0
+
+The target sentence does not exhib"
+759,0,True,,,"0
+
+The target sentence is a fact"
+760,1,True,,,"1
+
+The target sentence ""Ele"
+761,1,True,,,"1
+
+The target sentence uses loaded language"
+762,1,True,,,"1
+
+The target sentence uses loaded language"
+763,1,True,,,"1
+
+The target sentence, ""H"
+764,0,True,,,"0
+
+The target sentence is a straightforward"
+765,0,True,,,"0
+
+The target sentence, ""She"
+766,0,True,,,"0
+
+The target sentence is a straightforward"
+767,1,True,,,"1
+
+The target sentence uses loaded language"
+768,0,True,,,"0
+
+The target sentence is a fact"
+769,1,True,,,"1
+
+The target sentence ""He also"
+770,0,True,,,"0
+
+The target sentence is a fact"
+771,0,True,,,"0
+
+The target sentence is a fact"
+772,0,True,,,"0
+
+The target sentence is a direct"
+773,0,True,,,"0
+
+The target sentence is a straightforward"
+774,0,True,,,"0
+
+The target sentence, ""Pol"
+775,1,True,,,"1
+
+The target sentence uses loaded language"
+776,0,True,,,"0
+
+The target sentence is a straightforward"
+777,0,True,,,"0
+
+The target sentence is a fact"
+778,0,True,,,"0
+
+The target sentence, ""Three"
+779,0,True,,,"0
+
+The target sentence is a fact"
+780,0,True,,,"0
+
+The target sentence is a fact"
+781,0,True,,,"0
+
+The target sentence is a fact"
+782,0,True,,,"0
+
+The target sentence is a fact"
+783,0,True,,,"0
+
+The target sentence is a fact"
+784,0,True,,,"0
+
+The target sentence, ""We"
+785,0,True,,,"0
+
+The target sentence is a fact"
+786,0,True,,,"0
+
+The target sentence is a fact"
+787,0,True,,,"0
+
+The target sentence is a fact"
+788,0,True,,,"0
+
+The target sentence is a fact"
+789,1,True,,,"1
+
+The target sentence uses loaded language"
+790,1,True,,,"1
+
+The target sentence ""The body"
+791,0,True,,,"0
+
+The target sentence is a fact"
+792,0,True,,,"0
+
+The target sentence is a straightforward"
+793,0,True,,,"0
+
+The target sentence, “We"
+794,0,True,,,"0
+
+The target sentence is a neutral"
+795,0,True,,,"0
+
+The target sentence, ""The"
+796,0,True,,,"0
+
+The target sentence, ""C"
+797,0,True,,,"0
+
+The target sentence is a fact"
+798,0,True,,,"0
+
+The target sentence is a fact"
+799,1,True,,,"1
+
+The target sentence ""That delay"
+800,0,True,,,"0
+
+The target sentence, ""They"
+801,0,True,,,"0
+
+The target sentence, ""They"
+802,0,True,,,"0
+
+The target sentence, ""E"
+803,0,True,,,"0
+
+The target sentence is a statement"
+804,0,True,,,"0
+
+The target sentence is a fact"
+805,0,True,,,"0
+
+The target sentence is a straightforward"
+806,0,True,,,"0
+
+The target sentence is a fact"
+807,0,True,,,"0
+
+The target sentence, ""Ne"
+808,0,True,,,"0
+
+The target sentence is a fact"
+809,0,True,,,"0
+
+The target sentence is a fact"
+810,0,True,,,"0
+
+The target sentence is a fact"
+811,0,True,,,"0
+
+The target sentence, ""We"
+812,0,True,,,"0
+
+The target sentence is a straightforward"
+813,0,True,,,"0
+
+The target sentence is a fact"
+814,0,True,,,"0
+
+The target sentence, ""I"
+815,0,True,,,"0
+
+The target sentence, ""In"
+816,0,True,,,"0
+
+The target sentence is a fact"
+817,0,True,,,"0
+
+The target sentence, ""The"
+818,0,True,,,"0
+
+The target sentence does not exhib"
+819,0,True,,,"0
+
+The target sentence, ""Th"
+820,0,True,,,"0
+
+The target sentence is a fact"
+821,0,True,,,"0
+
+The target sentence, ""We"
+822,0,True,,,"0
+
+The target sentence, ""Author"
+823,0,True,,,"0
+
+The target sentence, ""Comp"
+824,0,True,,,"0
+
+The target sentence is a fact"
+825,0,True,,,"0
+
+The target sentence ""Stacks"
+826,0,True,,,"0
+
+The target sentence, ""Ob"
+827,0,True,,,"0
+
+The target sentence is a fact"
+828,0,True,,,"0
+
+The target sentence, ""It"
+829,0,True,,,"0
+
+The target sentence is a fact"
+830,0,True,,,"0
+
+The target sentence, ""All"
+831,0,True,,,"0
+
+The target sentence, ""M"
+832,0,True,,,"0
+
+The target sentence does not exhib"
+833,0,True,,,"0
+
+The target sentence is a fact"
+834,0,True,,,"0
+
+The target sentence is a straightforward"
+835,0,True,,,"0
+
+The target sentence, ""They"
+836,0,True,,,"0
+
+The target sentence is a fact"
+837,0,True,,,"0
+
+The target sentence, ""When"
+838,0,True,,,"0
+
+The target sentence, ""You"
+839,0,True,,,"0
+
+The target sentence, ""F"
+840,0,True,,,"0
+
+The target sentence is a fact"
+841,0,True,,,"0
+
+The target sentence is a fact"
+842,0,True,,,"0
+
+The target sentence, ""My"
+843,0,True,,,"0
+
+The target sentence, ""That"
+844,0,True,,,"0
+
+The target sentence, ""When"
+845,0,True,,,"0
+
+The target sentence, ""But"
+846,0,True,,,"0
+
+The target sentence is a fact"
+847,1,True,,,"1
+
+The target sentence contains loaded language"
+848,0,True,,,"0
+
+The target sentence is a statement"
+849,0,True,,,"0
+
+The target sentence, ""That"
+850,0,True,,,"0
+
+The target sentence, ""He"
+851,0,True,,,"0
+
+The target sentence, ""Pol"
+852,0,True,,,"0
+
+The target sentence is a fact"
+853,0,True,,,"0
+
+The target sentence is a fact"
+854,0,True,,,"0
+
+The target sentence, ""S"
+855,0,True,,,"0
+
+The target sentence, ""But"
+856,0,True,,,"0
+
+The target sentence is a fact"
+857,0,True,,,"0
+
+The target sentence, ""The"
+858,0,True,,,"0
+
+The target sentence, ""She"
+859,0,True,,,"0
+
+The target sentence is a fact"
+860,1,True,,,"1
+
+The target sentence ""Documents:"
+861,0,True,,,"0
+
+The target sentence is a fact"
+862,0,True,,,"0
+
+The target sentence, ""Now"
+863,1,True,,,"1
+
+The target sentence ""He was"
+864,0,True,,,"0
+
+The target sentence, ""The"
+865,0,True,,,"0
+
+The target sentence, ""take"
+866,0,True,,,"0
+
+The target sentence, ""Will"
+867,0,True,,,"0
+
+The target sentence, ""Will"
+868,0,True,,,"0
+
+The target sentence, ""Yes"
+869,0,True,,,"0
+
+The target sentence, ""No"
+870,0,True,,,"0
+
+The target sentence, ""Com"
+871,0,True,,,"0
+
+The target sentence, ""Comple"
+872,0,True,,,"0
+
+The target sentence ""You may"
+873,0,True,,,"0
+
+The target sentence, ""You"
+874,0,True,,,"0
+
+The target sentence is a straightforward"
+875,1,True,,,"1
+
+The target sentence uses loaded language"
+876,1,True,,,"1
+
+The target sentence uses loaded language"
+877,1,True,,,"1
+
+The target sentence ""Wah"
+878,0,True,,,"0
+
+The target sentence is a straightforward"
+879,1,True,,,"1
+
+The target sentence, ""The"
+880,1,True,,,"1
+
+The target sentence uses loaded language"
+881,1,True,,,"1
+
+The target sentence, ""The"
+882,0,True,,,"0
+
+The target sentence, ""A"
+883,0,True,,,"0
+
+The target sentence is a fact"
+884,1,True,,,"1
+
+The target sentence ""Sira"
+885,0,True,,,"0
+
+The target sentence is a straightforward"
+886,0,True,,,"0
+
+The target sentence, ""M"
+887,0,True,,,"0
+
+The target sentence, ""The"
+888,1,True,,,"1
+
+The target sentence ""#Breaking"
+889,0,True,,,"0
+
+The target sentence ""Deput"
+890,0,True,,,"0
+
+The target sentence is a neutral"
+891,1,True,,,"1
+
+The target sentence exhibits propag"
+892,1,True,,,"1
+
+The target sentence, ""Well"
+893,1,True,,,"1
+
+The target sentence uses a r"
+894,1,True,,,"1
+
+The target sentence uses loaded language"
+895,1,True,,,"1
+
+The target sentence exhibits propag"
+896,0,True,,,"0
+
+The target sentence is a fact"
+897,1,True,,,"1
+
+The target sentence uses loaded language"
+898,0,True,,,"0
+
+The target sentence, ""Ab"
+899,0,True,,,"0
+
+The target sentence is a fact"
+900,0,True,,,"0
+
+The target sentence is a statement"
+901,1,True,,,"1
+
+The target sentence could be considered"
+902,0,True,,,"0
+
+The target sentence, ""take"
+903,0,True,,,"0
+
+The target sentence, ""Will"
+904,0,True,,,"0
+
+The target sentence, ""Will"
+905,0,True,,,"0
+
+The target sentence, ""Will"
+906,0,True,,,"0
+
+The target sentence, ""Yes"
+907,0,True,,,"0
+
+The target sentence ""No,"
+908,0,True,,,"0
+
+The target sentence, ""Email"
+909,0,True,,,"0
+
+The target sentence, ""Comple"
+910,0,True,,,"0
+
+The target sentence, ""You"
+911,0,True,,,"0
+
+The target sentence, ""You"
+912,0,True,,,"0
+
+The target sentence is a straightforward"
+913,0,True,,,"0
+
+The target sentence, ""The"
+914,0,True,,,"0
+
+The target sentence, ""Who"
+915,0,True,,,"0
+
+The target sentence is a fact"
+916,0,True,,,"0
+
+The target sentence is a fact"
+917,1,True,,,"1
+
+The target sentence could be considered"
+918,0,True,,,"0
+
+The target sentence, ""It"
+919,0,True,,,"0
+
+The target sentence, ""But"
+920,0,True,,,"0
+
+The target sentence, ""I"
+921,1,True,,,"1
+
+The target sentence uses loaded language"
+922,1,True,,,"1
+
+The target sentence can be considered"
+923,0,True,,,"0
+
+The target sentence is a statement"
+924,1,True,,,"1
+
+The target sentence, ""B"
+925,1,True,,,"1
+
+The target sentence ""Ele"
+926,1,True,,,"1
+
+The target sentence ""That'"
+927,0,True,,,"0
+
+The target sentence is a statement"
+928,1,True,,,"1
+
+The target sentence uses loaded language"
+929,1,True,,,"1
+
+The target sentence ""Wah"
+930,1,True,,,"1
+
+The target sentence could be considered"
+931,1,True,,,"1
+
+The target sentence is considered propag"
+932,1,True,,,"1
+
+The target sentence, ""—"
+933,1,True,,,"1
+
+The target sentence can be considered"
+934,1,True,,,"1
+
+The target sentence, ""It"
+935,1,True,,,"1
+
+The target sentence uses loaded language"
+936,1,True,,,"1
+
+The target sentence could be considered"
+937,1,True,,,"1
+
+The target sentence could be considered"
+938,0,True,,,"0
+
+The target sentence, ""Just"
+939,1,True,,,"1
+
+The target sentence ""Linda"
+940,1,True,,,"1
+
+The target sentence uses loaded language"
+941,1,True,,,"1
+
+The target sentence exhibits propag"
+942,0,True,,,"0
+
+The target sentence is a straightforward"
+943,0,True,,,"0
+
+The target sentence is a straightforward"
+944,1,True,,,"1
+
+The target sentence could be considered"
+945,1,True,,,"1
+
+The target sentence, ""take"
+946,0,True,,,"0
+
+The target sentence, ""Will"
+947,0,True,,,"0
+
+The target sentence, ""Will"
+948,0,True,,,"0
+
+The target sentence, ""Will"
+949,0,True,,,"0
+
+The target sentence, ""Yes"
+950,0,True,,,"0
+
+The target sentence ""No,"
+951,0,True,,,"0
+
+The target sentence, ""Email"
+952,0,True,,,"0
+
+The target sentence, ""Comple"
+953,0,True,,,"0
+
+The target sentence ""You may"
+954,0,True,,,"0
+
+The target sentence, ""You"
+955,1,True,,,"1
+
+The target sentence uses loaded language"
+956,1,True,,,"1
+
+The target sentence ""Ta"
+957,0,True,,,"0
+
+The target sentence, ""He"
+958,1,True,,,"1
+
+The target sentence uses loaded language"
+959,0,True,,,"0
+
+The target sentence, ""The"
+960,0,True,,,"0
+
+The target sentence, ""W"
+961,1,True,,,"1
+
+The target sentence exhibits propag"
+962,1,True,,,"1
+
+The target sentence exhibits propag"
+963,1,True,,,"1
+
+The target sentence, ""But"
+964,1,True,,,"1
+
+The target sentence ""His"
+965,1,True,,,"1
+
+The target sentence ""He was"
+966,1,True,,,"1
+
+The target sentence, ""But"
+967,1,True,,,"1
+
+The target sentence, ""take"
+968,0,True,,,"0
+
+The target sentence ""Will Bre"
+969,0,True,,,"0
+
+The target sentence ""Will Bre"
+970,0,True,,,"0
+
+The target sentence ""Will Bre"
+971,0,True,,,"0
+
+The target sentence, ""* Yes"
+972,0,True,,,"0
+
+The target sentence ""No,"
+973,0,True,,,"0
+
+The target sentence, ""Name"
+974,0,True,,,"0
+
+The target sentence, ""Comple"
+975,0,True,,,"0
+
+The target sentence, ""You"
+976,0,True,,,"0
+
+The target sentence, ""You"
+977,1,True,,,"1
+
+The target sentence uses loaded language"
+978,1,True,,,"1
+
+The target sentence uses loaded language"
+979,0,True,,,"0
+
+The target sentence does not exhib"
+980,0,True,,,"0
+
+The target sentence is a fact"
+981,0,True,,,"0
+
+The target sentence ""The man"
+982,0,True,,,"0
+
+The target sentence does not exhib"
+983,0,True,,,"0
+
+The target sentence, ""He"
+984,1,True,,,"1
+
+The target sentence uses loaded language"
+985,0,True,,,"0
+
+The target sentence, ""Art"
+986,1,True,,,"1
+
+The target sentence is propaganda"
+987,1,True,,,"1
+
+The target sentence, ""Editor"
+988,1,True,,,"1
+
+The target sentence is considered propag"
+989,0,True,,,"0
+
+The target sentence, ""The"
+990,1,True,,,"1
+
+The target sentence ""Shame"
+991,0,True,,,"0
+
+The target sentence is a fact"
+992,1,True,,,"1
+
+The target sentence ""Because"
+993,1,True,,,"1
+
+The target sentence exhibits propag"
+994,0,True,,,"0
+
+The target sentence, ""state"
+995,1,True,,,"1
+
+The target sentence, ""take"
+996,0,True,,,"0
+
+The target sentence ""Will Bre"
+997,0,True,,,"0
+
+The target sentence ""Will Bre"
+998,0,True,,,"0
+
+The target sentence ""Will Bre"
+999,0,True,,,"0
+
+The target sentence ""Yes,"
+1000,0,True,,,"0
+
+The target sentence ""No,"
+1001,0,True,,,"0
+
+The target sentence, ""Com"
+1002,0,True,,,"0
+
+The target sentence, ""Comple"
+1003,0,True,,,"0
+
+The target sentence, ""You"
+1004,0,True,,,"0
+
+The target sentence, ""You"
+1005,1,True,,,"1
+
+The target sentence is propaganda"
+1006,1,True,,,"1
+
+The target sentence ""It is"
+1007,1,True,,,"1
+
+The target sentence ""Waco"
+1008,1,True,,,"1
+
+The target sentence ""Shot"
+1009,1,True,,,"1
+
+The target sentence, ""F"
+1010,1,True,,,"1
+
+The target sentence exhibits propag"
+1011,1,True,,,"1
+
+The target sentence exhibits propag"
+1012,1,True,,,"1
+
+The target sentence exhibits propag"
+1013,0,True,,,"0
+
+The target sentence does not exhib"
+1014,1,True,,,"1
+
+The target sentence exhibits propag"
+1015,1,True,,,"1
+
+The target sentence exhibits propag"
+1016,1,True,,,"1
+
+The target sentence exhibits propag"
+1017,1,True,,,"1
+
+The target sentence ""We can"
+1018,1,True,,,"1
+
+The target sentence exhibits propag"
+1019,1,True,,,"1
+
+The target sentence exhibits propag"
+1020,1,True,,,"1
+
+The target sentence exhibits propag"
+1021,1,True,,,"1
+
+The target sentence exhibits propag"
+1022,1,True,,,"1
+
+The target sentence exhibits propag"
+1023,0,True,,,"0
+
+The target sentence is a straightforward"
+1024,0,True,,,"0
+
+The target sentence is a fact"
+1025,0,True,,,"0
+
+The target sentence, ""Art"
+1026,1,True,,,"1
+
+The target sentence can be considered"
+1027,0,True,,,"0
+
+The target sentence does not exhib"
+1028,1,True,,,"1
+
+The target sentence exhibits propag"
+1029,1,True,,,"1
+
+The target sentence exhibits propag"
+1030,1,True,,,"1
+
+The target sentence exhibits propag"
+1031,1,True,,,"1
+
+The target sentence exhibits propag"
+1032,1,True,,,"1
+
+The target sentence exhibits propag"
+1033,0,True,,,"0
+
+The target sentence does not exhib"
+1034,0,True,,,"0
+
+The target sentence does not exhib"
+1035,1,True,,,"1
+
+The target sentence ""The problem"
+1036,1,True,,,"1
+
+The target sentence ""After"
+1037,0,True,,,"0
+
+The target sentence, ""Pres"
+1038,1,True,,,"1
+
+The target sentence uses loaded language"
+1039,1,True,,,"1
+
+The target sentence ""Only"
+1040,1,True,,,"1
+
+The target sentence ""The military"
+1041,1,True,,,"1
+
+The target sentence ""Obama"
+1042,1,True,,,"1
+
+The target sentence uses loaded language"
+1043,1,True,,,"1
+
+The target sentence exhibits propag"
+1044,1,True,,,"1
+
+The target sentence ""After two"
+1045,1,True,,,"1
+
+The target sentence ""Indeed"
+1046,1,True,,,"1
+
+The target sentence exhibits propag"
+1047,0,True,,,"0
+
+The target sentence, ""M"
+1048,0,True,,,"0
+
+The target sentence is a statement"
+1049,1,True,,,"1
+
+The target sentence exhibits propag"
+1050,1,True,,,"1
+
+The target sentence ""Mana"
+1051,1,True,,,"1
+
+The target sentence ""We do"
+1052,1,True,,,"1
+
+The target sentence ""American jur"
+1053,1,True,,,"1
+
+The target sentence uses the thought"
+1054,1,True,,,"1
+
+The target sentence uses a thought"
+1055,0,True,,,"0
+
+The target sentence is a statement"
+1056,0,True,,,"0
+
+The target sentence, ""Inst"
+1057,0,True,,,"0
+
+The target sentence does not exhib"
+1058,1,True,,,"1
+
+The target sentence, ""The"
+1059,1,True,,,"1
+
+The target sentence ""So,"
+1060,1,True,,,"1
+
+The target sentence is propagand"
+1061,1,True,,,"1
+
+The target sentence exhibits propag"
+1062,1,True,,,"1
+
+The target sentence uses loaded language"
+1063,1,True,,,"1
+
+The target sentence, “Under"
+1064,1,True,,,"1
+
+The target sentence, “E"
+1065,1,True,,,"1
+
+The target sentence uses the propag"
+1066,1,True,,,"1
+
+The target sentence uses the technique"
+1067,1,True,,,"1
+
+The target sentence ""This t"
+1068,1,True,,,"1
+
+The target sentence exhibits propag"
+1069,1,True,,,"1
+
+The target sentence ""In M"
+1070,1,True,,,"1
+
+The target sentence exhibits propag"
+1071,1,True,,,"1
+
+The target sentence ""Reportedly"
+1072,1,True,,,"1
+
+The target sentence exhibits propag"
+1073,1,True,,,"1
+
+The target sentence ""Mana"
+1074,1,True,,,"1
+
+The target sentence ""What about"
+1075,1,True,,,"1
+
+The target sentence ""Mu"
+1076,1,True,,,"1
+
+The target sentence ""Therefore"
+1077,1,True,,,"1
+
+The target sentence can be considered"
+1078,1,True,,,"1
+
+The target sentence ""With regard"
+1079,1,True,,,"1
+
+The target sentence ""He said"
+1080,0,True,,,"0
+
+The target sentence, ""The"
+1081,1,True,,,"1
+
+The target sentence uses loaded language"
+1082,1,True,,,"1
+
+The target sentence uses loaded language"
+1083,1,True,,,"1
+
+The target sentence ""But these"
+1084,0,True,,,"0
+
+The target sentence does not exhib"
+1085,0,True,,,"0
+
+The target sentence does not exhib"
+1086,1,True,,,"1
+
+The target sentence ""The US"
+1087,1,True,,,"1
+
+The target sentence ""At some"
+1088,1,True,,,"1
+
+The target sentence uses loaded language"
+1089,1,True,,,"1
+
+The target sentence uses loaded language"
+1090,1,True,,,"1
+
+The target sentence exhibits propag"
+1091,1,True,,,"1
+
+The target sentence exhibits propag"
+1092,1,True,,,"1
+
+The target sentence, ""De"
+1093,1,True,,,"1
+
+The target sentence exhibits propag"
+1094,1,True,,,"1
+
+The target sentence exhibits propag"
+1095,1,True,,,"1
+
+The target sentence ""A dis"
+1096,1,True,,,"1
+
+The target sentence ""How can"
+1097,1,True,,,"1
+
+The target sentence uses loaded language"
+1098,1,True,,,"1
+
+The target sentence ""Consequently"
+1099,0,True,,,"0
+
+The target sentence does not exhib"
+1100,1,True,,,"1
+
+The target sentence ""The entire"
+1101,0,True,,,"0
+
+The target sentence, ""What"
+1102,0,True,,,"0
+
+The target sentence, ""He"
+1103,1,True,,,"1
+
+The target sentence exhibits propag"
+1104,1,True,,,"1
+
+The target sentence exhibits propag"
+1105,1,True,,,"1
+
+The target sentence lists a series"
+1106,1,True,,,"1
+
+The target sentence uses loaded language"
+1107,1,True,,,"1
+
+The target sentence exhibits propag"
+1108,0,True,,,"0
+
+The target sentence, ""This"
+1109,0,True,,,"0
+
+The target sentence does not exhib"
+1110,0,True,,,"0
+
+The target sentence ""Trump"
+1111,1,True,,,"1
+
+The target sentence exhibits propag"
+1112,0,True,,,"0
+
+The target sentence, ""This"
+1113,1,True,,,"1
+
+The target sentence ""It began"
+1114,1,True,,,"1
+
+The target sentence ""Chen"
+1115,1,True,,,"1
+
+The target sentence ""Trump"
+1116,1,True,,,"1
+
+The target sentence ""He is"
+1117,1,True,,,"1
+
+The target sentence uses loaded language"
+1118,0,True,,,"0
+
+The target sentence does not exhib"
+1119,1,True,,,"1
+
+The target sentence ""Each of"
+1120,1,True,,,"1
+
+The target sentence ""Militar"
+1121,1,True,,,"1
+
+The target sentence uses loaded language"
+1122,1,True,,,"1
+
+The target sentence ""Israel"
+1123,1,True,,,"1
+
+The target sentence uses loaded language"
+1124,1,True,,,"1
+
+The target sentence uses loaded language"
+1125,1,True,,,"1
+
+The target sentence uses loaded language"
+1126,1,True,,,"1
+
+The target sentence exhibits propag"
+1127,1,True,,,"1
+
+The target sentence exhibits propag"
+1128,1,True,,,"1
+
+The target sentence uses loaded language"
+1129,1,True,,,"1
+
+The target sentence ""For China"
+1130,1,True,,,"1
+
+The target sentence ""The Rus"
+1131,1,True,,,"1
+
+The target sentence ""Slow"
+1132,1,True,,,"1
+
+The target sentence exhibits propag"
+1133,1,True,,,"1
+
+The target sentence exhibits propag"
+1134,1,True,,,"1
+
+The target sentence ""It will"
+1135,1,True,,,"1
+
+The target sentence exhibits propag"
+1136,1,True,,,"1
+
+The target sentence ""The pres"
+1137,1,True,,,"1
+
+The target sentence uses the technique"
+1138,1,True,,,"1
+
+The target sentence ""Such"
+1139,1,True,,,"1
+
+The target sentence exhibits propag"
+1140,1,True,,,"1
+
+The target sentence exhibits propag"
+1141,0,True,,,"0
+
+The target sentence, ""The"
+1142,1,True,,,"1
+
+The target sentence ""Horr"
+1143,0,True,,,"0
+
+The target sentence is a fact"
+1144,1,True,,,"1
+
+The target sentence can be considered"
+1145,1,True,,,"1
+
+The target sentence ""They destroyed"
+1146,1,True,,,"1
+
+The target sentence ""New charges"
+1147,1,True,,,"1
+
+The target sentence exhibits propag"
+1148,1,True,,,"1
+
+The target sentence ""It took"
+1149,1,True,,,"1
+
+The target sentence exhibits propag"
+1150,1,True,,,"1
+
+The target sentence ""They destroyed"
+1151,1,True,,,"1
+
+The target sentence exhibits propag"
+1152,1,True,,,"1
+
+The target sentence ""It’"
+1153,1,True,,,"1
+
+The target sentence, ""take"
+1154,0,True,,,"0
+
+The target sentence ""Will Bre"
+1155,0,True,,,"0
+
+The target sentence ""Will Bre"
+1156,0,True,,,"0
+
+The target sentence ""Will Bre"
+1157,0,True,,,"0
+
+The target sentence ""Yes,"
+1158,0,True,,,"0
+
+The target sentence ""No,"
+1159,0,True,,,"0
+
+The target sentence, ""Phone"
+1160,0,True,,,"0
+
+The target sentence, ""Comple"
+1161,0,True,,,"0
+
+The target sentence ""You may"
+1162,0,True,,,"0
+
+The target sentence, ""You"
+1163,0,True,,,"0
+
+The target sentence, ""Art"
+1164,0,True,,,"0
+
+The target sentence is a neutral"
+1165,0,True,,,"0
+
+The target sentence does not exhib"
+1166,1,True,,,"1
+
+The target sentence uses loaded language"
+1167,0,True,,,"0
+
+The target sentence is a fact"
+1168,1,True,,,"1
+
+The target sentence uses loaded language"
+1169,1,True,,,"1
+
+The target sentence contains loaded language"
+1170,1,True,,,"1
+
+The target sentence, ""The"
+1171,0,True,,,"0
+
+The target sentence is a fact"
+1172,0,True,,,"0
+
+The target sentence is a neutral"
+1173,0,True,,,"0
+
+The target sentence is a c"
+1174,1,True,,,"1
+
+The target sentence exhibits propag"
+1175,0,True,,,"0
+
+The target sentence, ""It"
+1176,0,True,,,"0
+
+The target sentence ""The settlement"
+1177,1,True,,,"1
+
+The target sentence uses loaded language"
+1178,0,True,,,"0
+
+The target sentence does not exhib"
+1179,0,True,,,"0
+
+The target sentence, ""The"
+1180,0,True,,,"0
+
+The target sentence is a fact"
+1181,0,True,,,"0
+
+The target sentence is a fact"
+1182,1,True,,,"1
+
+The target sentence uses loaded language"
+1183,0,True,,,"0
+
+The target sentence is a neutral"
+1184,0,True,,,"0
+
+The target sentence is a question"
+1185,0,True,,,"0
+
+The target sentence is a question"
+1186,0,True,,,"0
+
+The target sentence lists names of"
+1187,0,True,,,"0
+
+The target sentence, ""Name"
+1188,0,True,,,"0
+
+The target sentence, ""Comple"
+1189,0,True,,,"0
+
+The target sentence ""You may"
+1190,0,True,,,"0
+
+The target sentence, ""You"
+1191,0,True,,,"0
+
+The target sentence is a straightforward"
+1192,0,True,,,"0
+
+The target sentence is a straightforward"
+1193,0,True,,,"0
+
+The target sentence, ""G"
+1194,0,True,,,"0
+
+The target sentence ""All five"
+1195,0,True,,,"0
+
+The target sentence is a straightforward"
+1196,0,True,,,"0
+
+The target sentence ""She is"
+1197,0,True,,,"0
+
+The target sentence, ""The"
+1198,0,True,,,"0
+
+The target sentence ""And the"
+1199,0,True,,,"0
+
+The target sentence ""And what"
+1200,0,True,,,"0
+
+The target sentence is a straightforward"
+1201,0,True,,,"0
+
+The target sentence is a fact"
+1202,0,True,,,"0
+
+The target sentence is a straightforward"
+1203,1,True,,,"1
+
+The target sentence exhibits propag"
+1204,0,True,,,"0
+
+The target sentence is a straightforward"
+1205,0,True,,,"0
+
+The target sentence is a straightforward"
+1206,0,True,,,"0
+
+The target sentence, ""Wh"
+1207,0,True,,,"0
+
+The target sentence ""We will"
+1208,0,True,,,"0
+
+The target sentence, ""Go"
+1209,0,True,,,"0
+
+The target sentence, ""We"
+1210,0,True,,,"0
+
+The target sentence, ""What"
+1211,0,True,,,"0
+
+The target sentence is a statement"
+1212,0,True,,,"0
+
+The target sentence, ""He"
+1213,0,True,,,"0
+
+The target sentence does not exhib"
+1214,0,True,,,"0
+
+The target sentence does not exhib"
+1215,0,True,,,"0
+
+The target sentence, ""C"
+1216,0,True,,,"0
+
+The target sentence, ""Rem"
+1217,0,True,,,"0
+
+The target sentence, ""That"
+1218,1,True,,,"1
+
+The target sentence ""Ye"
+1219,1,True,,,"1
+
+The target sentence could be considered"
+1220,1,True,,,"1
+
+The target sentence, ""However"
+1221,0,True,,,"0
+
+The target sentence is a statement"
+1222,0,True,,,"0
+
+The target sentence is a critical"
+1223,0,True,,,"0
+
+The target sentence is a statement"
+1224,1,True,,,"1
+
+The target sentence can be considered"
+1225,0,True,,,"0
+
+The target sentence, ""Art"
+1226,1,True,,,"1
+
+The target sentence contains loaded language"
+1227,1,True,,,"1
+
+The target sentence ""It was"
+1228,1,True,,,"1
+
+The target sentence ""Rais"
+1229,1,True,,,"1
+
+The target sentence uses the term"
+1230,1,True,,,"1
+
+The target sentence ""The enem"
+1231,1,True,,,"1
+
+The target sentence uses loaded language"
+1232,0,True,,,"0
+
+The target sentence is a neutral"
+1233,0,True,,,"0
+
+The target sentence is a question"
+1234,0,True,,,"0
+
+The target sentence is a question"
+1235,0,True,,,"0
+
+The target sentence lists names of"
+1236,0,True,,,"0
+
+The target sentence, ""Name"
+1237,0,True,,,"0
+
+The target sentence, ""Comple"
+1238,0,True,,,"0
+
+The target sentence ""You may"
+1239,0,True,,,"0
+
+The target sentence, ""You"
+1240,1,True,,,"1
+
+The target sentence uses loaded language"
+1241,0,True,,,"0
+
+The target sentence does not exhib"
+1242,0,True,,,"0
+
+The target sentence, ""The"
+1243,1,True,,,"1
+
+The target sentence uses loaded language"
+1244,0,True,,,"0
+
+The target sentence is a fact"
+1245,0,True,,,"0
+
+The target sentence is a fact"
+1246,1,True,,,"1
+
+The target sentence uses loaded language"
+1247,1,True,,,"1
+
+The target sentence uses loaded language"
+1248,0,True,,,"0
+
+The target sentence is a fact"
+1249,1,True,,,"1
+
+The target sentence contains elements that"
+1250,0,True,,,"0
+
+The target sentence, ""The"
+1251,0,True,,,"0
+
+The target sentence is a fact"
+1252,0,True,,,"0
+
+The target sentence, ""They"
+1253,0,True,,,"0
+
+The target sentence, ""Art"
+1254,0,True,,,"0
+
+The target sentence, ""P"
+1255,0,True,,,"0
+
+The target sentence is a straightforward"
+1256,1,True,,,"1
+
+The target sentence exhibits propag"
+1257,0,True,,,"0
+
+The target sentence, ""I"
+1258,0,True,,,"0
+
+The target sentence, ""take"
+1259,0,True,,,"0
+
+The target sentence is a straightforward"
+1260,0,True,,,"0
+
+The target sentence is a straightforward"
+1261,0,True,,,"0
+
+The target sentence is a straightforward"
+1262,0,True,,,"0
+
+The target sentence lists names of"
+1263,0,True,,,"0
+
+The target sentence, ""Com"
+1264,0,True,,,"0
+
+The target sentence, ""Comple"
+1265,0,True,,,"0
+
+The target sentence ""You may"
+1266,0,True,,,"0
+
+The target sentence, ""You"
+1267,1,True,,,"1
+
+The target sentence can be considered"
+1268,1,True,,,"1
+
+The target sentence exhibits propag"
+1269,0,True,,,"0
+
+The target sentence, ""Post"
+1270,0,True,,,"0
+
+The target sentence is a fact"
+1271,0,True,,,"0
+
+The target sentence is a straightforward"
+1272,0,True,,,"0
+
+The target sentence, ""E"
+1273,1,True,,,"1
+
+The target sentence ""He fails"
+1274,1,True,,,"1
+
+The target sentence ""However,"
+1275,1,True,,,"1
+
+The target sentence ""#Mn"
+1276,1,True,,,"1
+
+The target sentence ""The caller"
+1277,1,True,,,"1
+
+The target sentence contains a twe"
+1278,0,True,,,"0
+
+The target sentence, ""Alex"
+1279,0,True,,,"0
+
+The target sentence is a straightforward"
+1280,1,True,,,"1
+
+The target sentence is considered propag"
+1281,0,True,,,"0
+
+The target sentence, ""Mon"
+1282,1,True,,,"1
+
+The target sentence is considered propag"
+1283,0,True,,,"0
+
+The target sentence is a straightforward"
+1284,0,True,,,"0
+
+The target sentence ""Ell"
+1285,1,True,,,"1
+
+The target sentence is considered propag"
+1286,0,True,,,"0
+
+The target sentence, ""Her"
+1287,0,True,,,"0
+
+The target sentence, ""I"
+1288,0,True,,,"0
+
+The target sentence, ""I"
+1289,0,True,,,"0
+
+The target sentence, ""But"
+1290,1,True,,,"1
+
+The target sentence, ""If"
+1291,0,True,,,"0
+
+The target sentence, ""No"
+1292,0,True,,,"0
+
+The target sentence, ""I"
+1293,0,True,,,"0
+
+The target sentence, ""I"
+1294,1,True,,,"1
+
+The target sentence ""My son"
+1295,1,True,,,"1
+
+The target sentence, ""t"
+1296,1,True,,,"1
+
+The target sentence ""What my"
+1297,0,True,,,"0
+
+The target sentence ""Every statement"
+1298,1,True,,,"1
+
+The target sentence ""@keith"
+1299,0,True,,,"0
+
+The target sentence, ""I"
+1300,1,True,,,"1
+
+The target sentence exhibits propag"
+1301,1,True,,,"1
+
+The target sentence exhibits propag"
+1302,1,True,,,"1
+
+The target sentence, ""E"
+1303,1,True,,,"1
+
+The target sentence ""Well,"
+1304,0,True,,,"0
+
+The target sentence, ""That"
+1305,1,True,,,"1
+
+The target sentence exhibits propag"
+1306,1,True,,,"1
+
+The target sentence ""In fact"
+1307,1,True,,,"1
+
+The target sentence ""He has"
+1308,1,True,,,"1
+
+The target sentence exhibits propag"
+1309,0,True,,,"0
+
+The target sentence, ""Art"
+1310,1,True,,,"1
+
+The target sentence ""Texas"
+1311,0,True,,,"0
+
+The target sentence is a fact"
+1312,1,True,,,"1
+
+The target sentence exhibits characteristics"
+1313,1,True,,,"1
+
+The target sentence ""And,"
+1314,0,True,,,"0
+
+The target sentence is a fact"
+1315,1,True,,,"1
+
+The target sentence ""While"
+1316,0,True,,,"0
+
+The target sentence is a fact"
+1317,0,True,,,"0
+
+The target sentence is a call"
+1318,0,True,,,"0
+
+The target sentence is a question"
+1319,0,True,,,"0
+
+The target sentence is a question"
+1320,0,True,,,"0
+
+The target sentence lists names of"
+1321,0,True,,,"0
+
+The target sentence, ""Com"
+1322,0,True,,,"0
+
+The target sentence, ""Comple"
+1323,0,True,,,"0
+
+The target sentence ""You may"
+1324,0,True,,,"0
+
+The target sentence, ""You"
+1325,0,True,,,"0
+
+The target sentence is a fact"
+1326,0,True,,,"0
+
+The target sentence is a fact"
+1327,0,True,,,"0
+
+The target sentence is a fact"
+1328,0,True,,,"0
+
+The target sentence, ""At"
+1329,0,True,,,"0
+
+The target sentence, ""Res"
+1330,0,True,,,"0
+
+The target sentence, ""The"
+1331,0,True,,,"0
+
+The target sentence ""Next of"
+1332,0,True,,,"0
+
+The target sentence is a fact"
+1333,0,True,,,"0
+
+The target sentence, ""The"
+1334,0,True,,,"0
+
+The target sentence does not exhib"
+1335,1,True,,,"1
+
+The target sentence uses a black"
+1336,1,True,,,"1
+
+The target sentence exhibits propag"
+1337,1,True,,,"1
+
+The target sentence uses loaded language"
+1338,0,True,,,"0
+
+The target sentence, ""I"
+1339,0,True,,,"0
+
+The target sentence is a straightforward"
+1340,0,True,,,"0
+
+The target sentence, ""He"
+1341,0,True,,,"0
+
+The target sentence is a fact"
+1342,0,True,,,"0
+
+The target sentence is a neutral"
+1343,0,True,,,"0
+
+The target sentence is a fact"
+1344,1,True,,,"1
+
+The target sentence uses loaded language"
+1345,0,True,,,"0
+
+The target sentence, ""Art"
+1346,0,True,,,"0
+
+The target sentence ""Dallas"
+1347,0,True,,,"0
+
+The target sentence is a fact"
+1348,0,True,,,"0
+
+The target sentence is a fact"
+1349,0,True,,,"0
+
+The target sentence is a fact"
+1350,0,True,,,"0
+
+The target sentence is a fact"
+1351,0,True,,,"0
+
+The target sentence, ""take"
+1352,0,True,,,"0
+
+The target sentence, ""Who"
+1353,0,True,,,"0
+
+The target sentence, ""Who"
+1354,0,True,,,"0
+
+The target sentence lists names of"
+1355,0,True,,,"0
+
+The target sentence, ""Email"
+1356,0,True,,,"0
+
+The target sentence, ""Comple"
+1357,0,True,,,"0
+
+The target sentence ""You may"
+1358,0,True,,,"0
+
+The target sentence, ""You"
+1359,0,True,,,"0
+
+The target sentence is a straightforward"
+1360,0,True,,,"0
+
+The target sentence is a fact"
+1361,0,True,,,"0
+
+The target sentence, ""At"
+1362,0,True,,,"0
+
+The target sentence, ""Res"
+1363,0,True,,,"0
+
+The target sentence, ""The"
+1364,0,True,,,"0
+
+The target sentence ""Next of"
+1365,0,True,,,"0
+
+The target sentence, ""The"
+1366,0,True,,,"0
+
+The target sentence, ""The"
+1367,0,True,,,"0
+
+The target sentence, ""This"
+1368,0,True,,,"0
+
+The target sentence, ""I"
+1369,0,True,,,"0
+
+The target sentence, ""Does"
+1370,0,True,,,"0
+
+The target sentence is a fact"
+1371,0,True,,,"0
+
+The target sentence is a fact"
+1372,0,True,,,"0
+
+The target sentence is a fact"
+1373,0,True,,,"0
+
+The target sentence is a fact"
+1374,0,True,,,"0
+
+The target sentence is a fact"
+1375,0,True,,,"0
+
+The target sentence is a fact"
+1376,0,True,,,"0
+
+The target sentence is a fact"
+1377,0,True,,,"0
+
+The target sentence is a fact"
+1378,0,True,,,"0
+
+The target sentence ""Jean was"
+1379,0,True,,,"0
+
+The target sentence, ""G"
+1380,0,True,,,"0
+
+The target sentence, ""She"
+1381,0,True,,,"0
+
+The target sentence is a fact"
+1382,0,True,,,"0
+
+The target sentence, ""Ok"
+1383,0,True,,,"0
+
+The target sentence, ""Is"
+1384,0,True,,,"0
+
+The target sentence, ""In"
+1385,0,True,,,"0
+
+The target sentence, ""This"
+1386,0,True,,,"0
+
+The target sentence, ""K"
+1387,0,True,,,"0
+
+The target sentence, ""In"
+1388,0,True,,,"0
+
+The target sentence is a statement"
+1389,0,True,,,"0
+
+The target sentence is a fact"
+1390,0,True,,,"0
+
+The target sentence is a fact"
+1391,0,True,,,"0
+
+The target sentence is a fact"
+1392,0,True,,,"0
+
+The target sentence, ""One"
+1393,0,True,,,"0
+
+The target sentence, ""G"
+1394,0,True,,,"0
+
+The target sentence is a fact"
+1395,0,True,,,"0
+
+The target sentence ""Neither"
+1396,0,True,,,"0
+
+The target sentence is a fact"
+1397,0,True,,,"0
+
+The target sentence is a fact"
+1398,0,True,,,"0
+
+The target sentence, ""The"
+1399,0,True,,,"0
+
+The target sentence is a fact"
+1400,0,True,,,"0
+
+The target sentence is a straightforward"
+1401,1,True,,,"1
+
+The target sentence ""Dallas"
+1402,0,True,,,"0
+
+The target sentence is a fact"
+1403,1,True,,,"1
+
+The target sentence is propaganda"
+1404,1,True,,,"1
+
+The target sentence exhibits propag"
+1405,1,True,,,"1
+
+The target sentence is propagand"
+1406,1,True,,,"1
+
+The target sentence ""Police"
+1407,1,True,,,"1
+
+The target sentence is considered propag"
+1408,0,True,,,"0
+
+The target sentence, ""take"
+1409,0,True,,,"0
+
+The target sentence is a question"
+1410,0,True,,,"0
+
+The target sentence is a question"
+1411,0,True,,,"0
+
+The target sentence is a question"
+1412,0,True,,,"0
+
+The target sentence lists names of"
+1413,0,True,,,"0
+
+The target sentence, ""Phone"
+1414,0,True,,,"0
+
+The target sentence, ""Comple"
+1415,0,True,,,"0
+
+The target sentence ""You may"
+1416,0,True,,,"0
+
+The target sentence, ""You"
+1417,1,True,,,"1
+
+The target sentence is considered propag"
+1418,0,True,,,"0
+
+The target sentence does not exhib"
+1419,1,True,,,"1
+
+The target sentence is considered propag"
+1420,0,True,,,"0
+
+The target sentence is a straightforward"
+1421,0,True,,,"0
+
+The target sentence, ""I"
+1422,1,True,,,"1
+
+The target sentence exhibits propag"
+1423,1,True,,,"1
+
+The target sentence is propaganda"
+1424,1,True,,,"1
+
+The target sentence ""Even"
+1425,1,True,,,"1
+
+The target sentence exhibits propag"
+1426,0,True,,,"0
+
+The target sentence is a fact"
+1427,0,True,,,"0
+
+The target sentence is a fact"
+1428,0,True,,,"0
+
+The target sentence, ""The"
+1429,1,True,,,"1
+
+The target sentence exhibits propag"
+1430,1,True,,,"1
+
+The target sentence exhibits propag"
+1431,0,True,,,"0
+
+The target sentence is a fact"
+1432,0,True,,,"0
+
+The target sentence, ""D"
+1433,1,True,,,"1
+
+The target sentence exhibits propag"
+1434,0,True,,,"0
+
+The target sentence does not exhib"
+1435,1,True,,,"1
+
+The target sentence ""What’"
+1436,1,True,,,"1
+
+The target sentence exhibits propag"
+1437,1,True,,,"1
+
+The target sentence exhibits propag"
+1438,0,True,,,"0
+
+The target sentence does not exhib"
+1439,0,True,,,"0
+
+The target sentence, ""Well"
+1440,0,True,,,"0
+
+The target sentence, ""I"
+1441,0,True,,,"0
+
+The target sentence ""I’"
+1442,1,True,,,"1
+
+The target sentence ""Why did"
+1443,0,True,,,"0
+
+The target sentence, ""It"
+1444,1,True,,,"1
+
+The target sentence exhibits propag"
+1445,1,True,,,"1
+
+The target sentence ""According"
+1446,1,True,,,"1
+
+The target sentence exhibits propag"
+1447,0,True,,,"0
+
+The target sentence, “The"
+1448,0,True,,,"0
+
+The target sentence, ""The"
+1449,0,True,,,"0
+
+The target sentence is a fact"
+1450,0,True,,,"0
+
+The target sentence does not exhib"
+1451,0,True,,,"0
+
+The target sentence, ""The"
+1452,0,True,,,"0
+
+The target sentence is a twe"
+1453,1,True,,,"1
+
+The target sentence exhibits propag"
+1454,1,True,,,"1
+
+The target sentence exhibits propag"
+1455,1,True,,,"1
+
+The target sentence is considered propag"
+1456,1,True,,,"1
+
+The target sentence is considered propag"
+1457,1,True,,,"1
+
+The target sentence ""His"
+1458,1,True,,,"1
+
+The target sentence is considered propag"
+1459,0,True,,,"0
+
+The target sentence, ""Art"
+1460,1,True,,,"1
+
+The target sentence, ""If"
+1461,1,True,,,"1
+
+The target sentence uses a hypoth"
+1462,1,True,,,"1
+
+The target sentence exhibits propag"
+1463,1,True,,,"1
+
+The target sentence, ""Y"
+1464,1,True,,,"1
+
+The target sentence, ""take"
+1465,0,True,,,"0
+
+The target sentence is a question"
+1466,0,True,,,"0
+
+The target sentence is a question"
+1467,0,True,,,"0
+
+The target sentence is a question"
+1468,1,True,,,"1
+
+The target sentence ""John Bol"
+1469,0,True,,,"0
+
+The target sentence, ""Name"
+1470,0,True,,,"0
+
+The target sentence, ""Comple"
+1471,0,True,,,"0
+
+The target sentence ""You may"
+1472,0,True,,,"0
+
+The target sentence, ""You"
+1473,1,True,,,"1
+
+The target sentence contains elements that"
+1474,0,True,,,"0
+
+The target sentence is a straightforward"
+1475,0,True,,,"0
+
+The target sentence is a straightforward"
+1476,0,True,,,"0
+
+The target sentence is a fact"
+1477,0,True,,,"0
+
+The target sentence is a fact"
+1478,1,True,,,"1
+
+The target sentence exhibits propag"
+1479,1,True,,,"1
+
+The target sentence exhibits propag"
+1480,1,True,,,"1
+
+The target sentence exhibits propag"
+1481,1,True,,,"1
+
+The target sentence, ""If"
+1482,1,True,,,"1
+
+The target sentence, ""But"
+1483,0,True,,,"0
+
+The target sentence is a fact"
+1484,0,True,,,"0
+
+The target sentence is a straightforward"
+1485,0,True,,,"0
+
+The target sentence, ""Art"
+1486,1,True,,,"1
+
+The target sentence ""Warr"
+1487,0,True,,,"0
+
+The target sentence is a fact"
+1488,1,True,,,"1
+
+The target sentence exhibits propag"
+1489,1,True,,,"1
+
+The target sentence, ""Now"
+1490,0,True,,,"0
+
+The target sentence is a direct"
+1491,0,True,,,"0
+
+The target sentence, ""take"
+1492,0,True,,,"0
+
+The target sentence is a question"
+1493,0,True,,,"0
+
+The target sentence is a question"
+1494,0,True,,,"0
+
+The target sentence is a question"
+1495,0,True,,,"0
+
+The target sentence lists names of"
+1496,0,True,,,"0
+
+The target sentence, ""Email"
+1497,0,True,,,"0
+
+The target sentence, ""Comple"
+1498,0,True,,,"0
+
+The target sentence ""You may"
+1499,0,True,,,"0
+
+The target sentence, ""You"
+1500,1,True,,,"1
+
+The target sentence ""From the"
+1501,1,True,,,"1
+
+The target sentence exhibits propag"
+1502,1,True,,,"1
+
+The target sentence exhibits propag"
+1503,1,True,,,"1
+
+The target sentence ""As stated"
+1504,0,True,,,"0
+
+The target sentence, ""An"
+1505,1,True,,,"1
+
+The target sentence, ""This"
+1506,0,True,,,"0
+
+The target sentence is a statement"
+1507,1,True,,,"1
+
+The target sentence exhibits propag"
+1508,1,True,,,"1
+
+The target sentence ""They attempted"
+1509,0,True,,,"0
+
+The target sentence, ""However"
+1510,0,True,,,"0
+
+The target sentence is a statement"
+1511,0,True,,,"0
+
+The target sentence, ""Acc"
+1512,0,True,,,"0
+
+The target sentence is a fact"
+1513,0,True,,,"0
+
+The target sentence is a fact"
+1514,0,True,,,"0
+
+The target sentence is a fact"
+1515,0,True,,,"0
+
+The target sentence is a fact"
+1516,0,True,,,"0
+
+The target sentence is a fact"
+1517,0,True,,,"0
+
+The target sentence is a fact"
+1518,0,True,,,"0
+
+The target sentence is a fact"
+1519,0,True,,,"0
+
+The target sentence is a fact"
+1520,1,True,,,"1
+
+The target sentence ""Now,"
+1521,0,True,,,"0
+
+The target sentence is a straightforward"
+1522,0,True,,,"0
+
+The target sentence is a straightforward"
+1523,0,True,,,"0
+
+The target sentence does not exhib"
+1524,1,True,,,"1
+
+The target sentence, ""M"
+1525,0,True,,,"0
+
+The target sentence, ""It"
+1526,0,True,,,"0
+
+The target sentence, ""Art"
+1527,1,True,,,"1
+
+The target sentence ""Are You"
+1528,1,True,,,"1
+
+The target sentence, ""Don"
+1529,1,True,,,"1
+
+The target sentence is propaganda"
+1530,0,True,,,"0
+
+The target sentence is a straightforward"
+1531,1,True,,,"1
+
+The target sentence can be considered"
+1532,1,True,,,"1
+
+The target sentence contains elements of"
+1533,1,True,,,"1
+
+The target sentence exhibits propag"
+1534,0,True,,,"0
+
+The target sentence, ""take"
+1535,0,True,,,"0
+
+The target sentence is a question"
+1536,0,True,,,"0
+
+The target sentence is a question"
+1537,0,True,,,"0
+
+The target sentence is a question"
+1538,0,True,,,"0
+
+The target sentence lists names of"
+1539,0,True,,,"0
+
+The target sentence, ""Name"
+1540,0,True,,,"0
+
+The target sentence, ""Comple"
+1541,0,True,,,"0
+
+The target sentence ""You may"
+1542,0,True,,,"0
+
+The target sentence, ""You"
+1543,1,True,,,"1
+
+The target sentence exhibits characteristics"
+1544,1,True,,,"1
+
+The target sentence exhibits propag"
+1545,0,True,,,"0
+
+The target sentence, “She"
+1546,1,True,,,"1
+
+The target sentence exhibits propag"
+1547,1,True,,,"1
+
+The target sentence, ""She"
+1548,0,True,,,"0
+
+The target sentence does not exhib"
+1549,0,True,,,"0
+
+The target sentence, ""To"
+1550,1,True,,,"1
+
+The target sentence, ""Wh"
+1551,1,True,,,"1
+
+The target sentence ""This public"
+1552,1,True,,,"1
+
+The target sentence ""Because"
+1553,1,True,,,"1
+
+The target sentence, ""That"
+1554,1,True,,,"1
+
+The target sentence ""Mist"
+1555,1,True,,,"1
+
+The target sentence ""She is"
+1556,1,True,,,"1
+
+The target sentence uses loaded language"
+1557,1,True,,,"1
+
+The target sentence, ""At"
+1558,1,True,,,"1
+
+The target sentence, ""What"
+1559,1,True,,,"1
+
+The target sentence, ""They"
+1560,1,True,,,"1
+
+The target sentence exhibits propag"
+1561,0,True,,,"0
+
+The target sentence, ""But"
+1562,1,True,,,"1
+
+The target sentence, ""W"
+1563,1,True,,,"1
+
+The target sentence is propagand"
+1564,1,True,,,"1
+
+The target sentence, ""Of"
+1565,0,True,,,"0
+
+The target sentence does not exhib"
+1566,1,True,,,"1
+
+The target sentence, ""This"
+1567,0,True,,,"0
+
+The target sentence, ""There"
+1568,1,True,,,"1
+
+The target sentence, ""From"
+1569,1,True,,,"1
+
+The target sentence ""Amber"
+1570,1,True,,,"1
+
+The target sentence exhibits propag"
+1571,1,True,,,"1
+
+The target sentence, ""It"
+1572,1,True,,,"1
+
+The target sentence ""Amber"
+1573,1,True,,,"1
+
+The target sentence, ""To"
+1574,0,True,,,"0
+
+The target sentence, ""Art"
+1575,1,True,,,"1
+
+The target sentence ""Keith"
+1576,1,True,,,"1
+
+The target sentence exhibits propag"
+1577,1,True,,,"1
+
+The target sentence, ""D"
+1578,0,True,,,"0
+
+The target sentence, ""take"
+1579,0,True,,,"0
+
+The target sentence, ""Who"
+1580,0,True,,,"0
+
+The target sentence, ""Who"
+1581,0,True,,,"0
+
+The target sentence, ""Who"
+1582,0,True,,,"0
+
+The target sentence lists names of"
+1583,0,True,,,"0
+
+The target sentence, ""Com"
+1584,0,True,,,"0
+
+The target sentence, ""Comple"
+1585,0,True,,,"0
+
+The target sentence ""You may"
+1586,0,True,,,"0
+
+The target sentence, ""You"
+1587,0,True,,,"0
+
+The target sentence is a fact"
+1588,1,True,,,"1
+
+The target sentence can be considered"
+1589,1,True,,,"1
+
+The target sentence exhibits propag"
+1590,0,True,,,"0
+
+The target sentence is a fact"
+1591,0,True,,,"0
+
+The target sentence is a fact"
+1592,0,True,,,"0
+
+The target sentence is a fact"
+1593,0,True,,,"0
+
+The target sentence, ""He"
+1594,1,True,,,"1
+
+The target sentence can be considered"
+1595,0,True,,,"0
+
+The target sentence is a fact"
+1596,1,True,,,"1
+
+The target sentence exhibits propag"
+1597,1,True,,,"1
+
+The target sentence exhibits propag"
+1598,0,True,,,"0
+
+The target sentence is a fact"
+1599,0,True,,,"0
+
+The target sentence, ""Vis"
+1600,0,True,,,"0
+
+The target sentence is a statement"
+1601,1,True,,,"1
+
+The target sentence exhibits propag"
+1602,0,True,,,"0
+
+The target sentence, ""Mon"
+1603,0,True,,,"0
+
+The target sentence, ""I"
+1604,0,True,,,"0
+
+The target sentence, ""Pe"
+1605,0,True,,,"0
+
+The target sentence, ""I"
+1606,1,True,,,"1
+
+The target sentence, ""The"
+1607,0,True,,,"0
+
+The target sentence does not exhib"
+1608,0,True,,,"0
+
+The target sentence, ""No"
+1609,0,True,,,"0
+
+The target sentence, ""Art"
+1610,1,True,,,"1
+
+The target sentence uses loaded language"
+1611,1,True,,,"1
+
+The target sentence uses loaded language"
+1612,0,True,,,"0
+
+The target sentence is a statement"
+1613,1,True,,,"1
+
+The target sentence exhibits propag"
+1614,1,True,,,"1
+
+The target sentence uses loaded language"
+1615,1,True,,,"1
+
+The target sentence uses loaded language"
+1616,1,True,,,"1
+
+The target sentence uses loaded language"
+1617,1,True,,,"1
+
+The target sentence, ""take"
+1618,0,True,,,"0
+
+The target sentence is a question"
+1619,0,True,,,"0
+
+The target sentence is a question"
+1620,0,True,,,"0
+
+The target sentence is a question"
+1621,0,True,,,"0
+
+The target sentence, ""* John"
+1622,0,True,,,"0
+
+The target sentence, ""Phone"
+1623,0,True,,,"0
+
+The target sentence, ""Comple"
+1624,0,True,,,"0
+
+The target sentence ""You may"
+1625,0,True,,,"0
+
+The target sentence, ""You"
+1626,0,True,,,"0
+
+The target sentence is a fact"
+1627,0,True,,,"0
+
+The target sentence simply states fact"
+1628,0,True,,,"0
+
+The target sentence, ""He"
+1629,1,True,,,"1
+
+The target sentence uses loaded language"
+1630,0,True,,,"0
+
+The target sentence, ""She"
+1631,1,True,,,"1
+
+The target sentence uses loaded language"
+1632,0,True,,,"0
+
+The target sentence, ""E"
+1633,1,True,,,"1
+
+The target sentence, ""The"
+1634,1,True,,,"1
+
+The target sentence, ""D"
+1635,1,True,,,"1
+
+The target sentence ""Pere"
+1636,0,True,,,"0
+
+The target sentence is a straightforward"
+1637,1,True,,,"1
+
+The target sentence exhibits propag"
+1638,1,True,,,"1
+
+The target sentence uses loaded language"
+1639,1,True,,,"1
+
+The target sentence contains elements that"
+1640,0,True,,,"0
+
+The target sentence is a fact"
+1641,0,True,,,"0
+
+The target sentence is a straightforward"
+1642,1,True,,,"1
+
+The target sentence exhibits propag"
+1643,1,True,,,"1
+
+The target sentence can be considered"
+1644,1,True,,,"1
+
+The target sentence, ""The"
+1645,0,True,,,"0
+
+The target sentence, ""take"
+1646,0,True,,,"0
+
+The target sentence is a question"
+1647,0,True,,,"0
+
+The target sentence is a question"
+1648,0,True,,,"0
+
+The target sentence is a question"
+1649,0,True,,,"0
+
+The target sentence lists names of"
+1650,0,True,,,"0
+
+The target sentence, ""Email"
+1651,0,True,,,"0
+
+The target sentence, ""Comple"
+1652,0,True,,,"0
+
+The target sentence, ""You"
+1653,0,True,,,"0
+
+The target sentence, ""You"
+1654,0,True,,,"0
+
+The target sentence does not exhib"
+1655,0,True,,,"0
+
+The target sentence, ""There"
+1656,0,True,,,"0
+
+The target sentence, ""But"
+1657,0,True,,,"0
+
+The target sentence is a straightforward"
+1658,0,True,,,"0
+
+The target sentence, ""I"
+1659,1,True,,,"1
+
+The target sentence, ""It"
+1660,1,True,,,"1
+
+The target sentence is considered propag"
+1661,1,True,,,"1
+
+The target sentence ""Appar"
+1662,0,True,,,"0
+
+The target sentence is a statement"
+1663,0,True,,,"0
+
+The target sentence, ""This"
+1664,0,True,,,"0
+
+The target sentence is a statement"
+1665,0,True,,,"0
+
+The target sentence, ""Days"
+1666,0,True,,,"0
+
+The target sentence is a fact"
+1667,0,True,,,"0
+
+The target sentence is a statement"
+1668,0,True,,,"0
+
+The target sentence, ""Days"
+1669,1,True,,,"1
+
+The target sentence ""So why"
+1670,0,True,,,"0
+
+The target sentence, ""Like"
+1671,1,True,,,"1
+
+The target sentence, ""However"
+1672,1,True,,,"1
+
+The target sentence exhibits propag"
+1673,0,True,,,"0
+
+The target sentence is a fact"
+1674,1,True,,,"1
+
+The target sentence can be considered"
+1675,1,True,,,"1
+
+The target sentence ""At the"
+1676,1,True,,,"1
+
+The target sentence exhibits propag"
+1677,0,True,,,"0
+
+The target sentence, ""Art"
+1678,1,True,,,"1
+
+The target sentence ""Blue Priv"
+1679,1,True,,,"1
+
+The target sentence uses loaded language"
+1680,0,True,,,"0
+
+The target sentence is a fact"
+1681,1,True,,,"1
+
+The target sentence exhibits propag"
+1682,1,True,,,"1
+
+The target sentence exhibits propag"
+1683,1,True,,,"1
+
+The target sentence ""By not"
+1684,1,True,,,"1
+
+The target sentence, ""It"
+1685,0,True,,,"0
+
+The target sentence, ""take"
+1686,0,True,,,"0
+
+The target sentence is a question"
+1687,0,True,,,"0
+
+The target sentence is a question"
+1688,0,True,,,"0
+
+The target sentence is a question"
+1689,1,True,,,"1
+
+The target sentence ""* John Bol"
+1690,0,True,,,"0
+
+The target sentence, ""Com"
+1691,0,True,,,"0
+
+The target sentence, ""Comple"
+1692,0,True,,,"0
+
+The target sentence ""You may"
+1693,0,True,,,"0
+
+The target sentence, ""You"
+1694,0,True,,,"0
+
+The target sentence, ""Me"
+1695,1,True,,,"1
+
+The target sentence exhibits propag"
+1696,1,True,,,"1
+
+The target sentence exhibits propag"
+1697,1,True,,,"1
+
+The target sentence exhibits propag"
+1698,1,True,,,"1
+
+The target sentence exhibits propag"
+1699,1,True,,,"1
+
+The target sentence exhibits propag"
+1700,0,True,,,"0
+
+The target sentence, ""After"
+1701,0,True,,,"0
+
+The target sentence is a straightforward"
+1702,1,True,,,"1
+
+The target sentence, ""I"
+1703,1,True,,,"1
+
+The target sentence exhibits propag"
+1704,1,True,,,"1
+
+The target sentence ""D-"
+1705,1,True,,,"1
+
+The target sentence, ""pic"
+1706,1,True,,,"1
+
+The target sentence exhibits propag"
+1707,1,True,,,"1
+
+The target sentence exhibits propag"
+1708,1,True,,,"1
+
+The target sentence exhibits propag"
+1709,1,True,,,"1
+
+The target sentence exhibits propag"
+1710,1,True,,,"1
+
+The target sentence, ""They"
+1711,0,True,,,"0
+
+The target sentence, ""Art"
+1712,1,True,,,"1
+
+The target sentence ""Cop"
+1713,1,True,,,"1
+
+The target sentence ""Rep."
+1714,1,True,,,"1
+
+The target sentence exhibits propag"
+1715,1,True,,,"1
+
+The target sentence ""One even"
+1716,1,True,,,"1
+
+The target sentence exhibits propag"
+1717,1,True,,,"1
+
+The target sentence ""This is"
+1718,1,True,,,"1
+
+The target sentence ""He does"
+1719,0,True,,,"0
+
+The target sentence, ""Here"
+1720,1,True,,,"1
+
+The target sentence, ""take"
+1721,0,True,,,"0
+
+The target sentence ""Who should"
+1722,0,True,,,"0
+
+The target sentence ""Who should"
+1723,0,True,,,"0
+
+The target sentence ""Who should"
+1724,0,True,,,"0
+
+The target sentence lists names of"
+1725,0,True,,,"0
+
+The target sentence ""Name This"
+1726,0,True,,,"0
+
+The target sentence, ""Comple"
+1727,0,True,,,"0
+
+The target sentence ""You may"
+1728,0,True,,,"0
+
+The target sentence, ""You"
+1729,1,True,,,"1
+
+The target sentence is propaganda"
+1730,1,True,,,"1
+
+The target sentence is propaganda"
+1731,0,True,,,"0
+
+The target sentence ""THAT"
+1732,1,True,,,"1
+
+The target sentence ""@Laura"
+1733,0,True,,,"0
+
+The target sentence simply states a"
+1734,1,True,,,"1
+
+The target sentence exhibits propag"
+1735,0,True,,,"0
+
+The target sentence, ""Lo"
+1736,0,True,,,"0
+
+The target sentence, ""She"
+1737,1,True,,,"1
+
+The target sentence ""Ell"
+1738,0,True,,,"0
+
+The target sentence does not exhib"
+1739,1,True,,,"1
+
+The target sentence exhibits propag"
+1740,1,True,,,"1
+
+The target sentence ""Finally"
+1741,1,True,,,"1
+
+The target sentence is propaganda"
+1742,1,True,,,"1
+
+The target sentence ""Scott"
+1743,1,True,,,"1
+
+The target sentence ""Ell"
+1744,0,True,,,"0
+
+The target sentence, ""I"
+1745,0,True,,,"0
+
+The target sentence, ""E"
+1746,0,True,,,"0
+
+The target sentence does not exhib"
+1747,0,True,,,"0
+
+The target sentence, ""I"
+1748,1,True,,,"1
+
+The target sentence ""That’"
+1749,1,True,,,"1
+
+The target sentence is propaganda"
+1750,1,True,,,"1
+
+The target sentence ""Ell"
+1751,0,True,,,"0
+
+The target sentence does not exhib"
+1752,0,True,,,"0
+
+The target sentence does not exhib"
+1753,1,True,,,"1
+
+The target sentence ""Among"
+1754,0,True,,,"0
+
+The target sentence is a fact"
+1755,1,True,,,"1
+
+The target sentence contains elements that"
+1756,0,True,,,"0
+
+The target sentence is a fact"
+1757,0,True,,,"0
+
+The target sentence is a fact"
+1758,0,True,,,"0
+
+The target sentence, ""At"
+1759,1,True,,,"1
+
+The target sentence ""And within"
+1760,0,True,,,"0
+
+The target sentence simply states a"
+1761,1,True,,,"1
+
+The target sentence is propaganda"
+1762,0,True,,,"0
+
+The target sentence ""Willis"
+1763,1,True,,,"1
+
+The target sentence exhibits propag"
+1764,1,True,,,"1
+
+The target sentence, “If"
+1765,1,True,,,"1
+
+The target sentence, “We"
+1766,1,True,,,"1
+
+The target sentence, ""We"
+1767,1,True,,,"1
+
+The target sentence, ""E"
+1768,1,True,,,"1
+
+The target sentence, ""That"
+1769,0,True,,,"0
+
+The target sentence, ""In"
+1770,1,True,,,"1
+
+The target sentence exhibits propag"
+1771,0,True,,,"0
+
+The target sentence, ""The"
+1772,1,True,,,"1
+
+The target sentence is propaganda"
+1773,1,True,,,"1
+
+The target sentence, ""The"
+1774,0,True,,,"0
+
+The target sentence ""Regimes"
+1775,1,True,,,"1
+
+The target sentence is propaganda"
+1776,0,True,,,"0
+
+The target sentence ""Ches"
+1777,0,True,,,"0
+
+The target sentence, ""B"
+1778,0,True,,,"0
+
+The target sentence is a fact"
+1779,0,True,,,"0
+
+The target sentence, ""The"
+1780,1,True,,,"1
+
+The target sentence exhibits propag"
+1781,1,True,,,"1
+
+The target sentence, “I"
+1782,1,True,,,"1
+
+The target sentence ""He den"
+1783,1,True,,,"1
+
+The target sentence is propaganda"
+1784,1,True,,,"1
+
+The target sentence, ""He"
+1785,1,True,,,"1
+
+The target sentence ""Ell"
+1786,1,True,,,"1
+
+The target sentence ""According"
+1787,0,True,,,"0
+
+The target sentence, ""The"
+1788,1,True,,,"1
+
+The target sentence exhibits propag"
+1789,1,True,,,"1
+
+The target sentence ""Shame"
+1790,0,True,,,"0
+
+The target sentence, ""Art"
+1791,0,True,,,"0
+
+The target sentence is a fact"
+1792,0,True,,,"0
+
+The target sentence is a fact"
+1793,0,True,,,"0
+
+The target sentence is a straightforward"
+1794,0,True,,,"0
+
+The target sentence is a straightforward"
+1795,0,True,,,"0
+
+The target sentence is a straightforward"
+1796,0,True,,,"0
+
+The target sentence is a fact"
+1797,0,True,,,"0
+
+The target sentence, ""take"
+1798,0,True,,,"0
+
+The target sentence, ""Who"
+1799,0,True,,,"0
+
+The target sentence, ""Who"
+1800,0,True,,,"0
+
+The target sentence, ""Who"
+1801,0,True,,,"0
+
+The target sentence lists names of"
+1802,0,True,,,"0
+
+The target sentence, ""Email"
+1803,0,True,,,"0
+
+The target sentence, ""Comple"
+1804,0,True,,,"0
+
+The target sentence, ""You"
+1805,0,True,,,"0
+
+The target sentence, ""You"
+1806,0,True,,,"0
+
+The target sentence is a fact"
+1807,0,True,,,"0
+
+The target sentence ""Offic"
+1808,0,True,,,"0
+
+The target sentence, ""She"
+1809,0,True,,,"0
+
+The target sentence, ""Under"
+1810,0,True,,,"0
+
+The target sentence does not exhib"
+1811,0,True,,,"0
+
+The target sentence does not exhib"
+1812,0,True,,,"0
+
+The target sentence, ""I"
+1813,0,True,,,"0
+
+The target sentence does not exhib"
+1814,0,True,,,"0
+
+The target sentence does not exhib"
+1815,0,True,,,"0
+
+The target sentence, ""There"
+1816,0,True,,,"0
+
+The target sentence, ""App"
+1817,0,True,,,"0
+
+The target sentence does not exhib"
+1818,1,True,,,"1
+
+The target sentence exhibits characteristics"
+1819,1,True,,,"1
+
+The target sentence, ""Wh"
+1820,1,True,,,"1
+
+The target sentence, ""This"
+1821,1,True,,,"1
+
+The target sentence ""Because"
+1822,1,True,,,"1
+
+The target sentence, ""This"
+1823,0,True,,,"0
+
+The target sentence does not exhib"
+1824,1,True,,,"1
+
+The target sentence exhibits propag"
+1825,0,True,,,"0
+
+The target sentence is a fact"
+1826,0,True,,,"0
+
+The target sentence, ""Not"
+1827,0,True,,,"0
+
+The target sentence does not exhib"
+1828,0,True,,,"0
+
+The target sentence does not exhib"
+1829,0,True,,,"0
+
+The target sentence does not exhib"
+1830,0,True,,,"0
+
+The target sentence, ""Art"
+1831,0,True,,,"0
+
+The target sentence, ""Acc"
+1832,1,True,,,"1
+
+The target sentence can be considered"
+1833,0,True,,,"0
+
+The target sentence, ""At"
+1834,0,True,,,"0
+
+The target sentence is a statement"
+1835,0,True,,,"0
+
+The target sentence, ""I"
+1836,0,True,,,"0
+
+The target sentence, ""Th"
+1837,0,True,,,"0
+
+The target sentence, ""I"
+1838,0,True,,,"0
+
+The target sentence, ""take"
+1839,0,True,,,"0
+
+The target sentence, ""Who"
+1840,0,True,,,"0
+
+The target sentence, ""Who"
+1841,0,True,,,"0
+
+The target sentence, ""Who"
+1842,0,True,,,"0
+
+The target sentence lists names of"
+1843,0,True,,,"0
+
+The target sentence, ""Com"
+1844,0,True,,,"0
+
+The target sentence, ""Comple"
+1845,0,True,,,"0
+
+The target sentence, ""You"
+1846,0,True,,,"0
+
+The target sentence, ""You"
+1847,0,True,,,"0
+
+The target sentence, ""Well"
+1848,0,True,,,"0
+
+The target sentence, ""We"
+1849,0,True,,,"0
+
+The target sentence, ""Of"
+1850,0,True,,,"0
+
+The target sentence is a straightforward"
+1851,0,True,,,"0
+
+The target sentence, ""E"
+1852,0,True,,,"0
+
+The target sentence is a straightforward"
+1853,0,True,,,"0
+
+The target sentence ""Ell"
+1854,0,True,,,"0
+
+The target sentence, ""After"
+1855,0,True,,,"0
+
+The target sentence, “All"
+1856,0,True,,,"0
+
+The target sentence does not exhib"
+1857,1,True,,,"1
+
+The target sentence can be considered"
+1858,0,True,,,"0
+
+The target sentence is a statement"
+1859,0,True,,,"0
+
+The target sentence, ""The"
+1860,1,True,,,"1
+
+The target sentence can be considered"
+1861,0,True,,,"0
+
+The target sentence, ""A"
+1862,1,True,,,"1
+
+The target sentence exhibits propag"
+1863,0,True,,,"0
+
+The target sentence, ""The"
+1864,1,True,,,"1
+
+The target sentence exhibits propag"
+1865,0,True,,,"0
+
+The target sentence, ""E"
+1866,0,True,,,"0
+
+The target sentence, ""And"
+1867,0,True,,,"0
+
+The target sentence, ""K"
+1868,0,True,,,"0
+
+The target sentence simply states observable"
+1869,0,True,,,"0
+
+The target sentence, ""Rec"
+1870,0,True,,,"0
+
+The target sentence ""Ell"
+1871,0,True,,,"0
+
+The target sentence, ""It"
+1872,0,True,,,"0
+
+The target sentence, ""And"
+1873,0,True,,,"0
+
+The target sentence is a straightforward"
+1874,0,True,,,"0
+
+The target sentence, ""The"
+1875,0,True,,,"0
+
+The target sentence, ""It"
+1876,0,True,,,"0
+
+The target sentence, ""It"
+1877,0,True,,,"0
+
+The target sentence, ""This"
+1878,0,True,,,"0
+
+The target sentence is a statement"
+1879,0,True,,,"0
+
+The target sentence is a fact"
+1880,0,True,,,"0
+
+The target sentence is a fact"
+1881,0,True,,,"0
+
+The target sentence, ""E"
+1882,0,True,,,"0
+
+The target sentence, ""I"
+1883,0,True,,,"0
+
+The target sentence, ""E"
+1884,0,True,,,"0
+
+The target sentence, ""Of"
+1885,0,True,,,"0
+
+The target sentence does not exhib"
+1886,1,True,,,"1
+
+The target sentence uses loaded language"
+1887,0,True,,,"0
+
+The target sentence, ""J"
+1888,1,True,,,"1
+
+The target sentence ""Star Trib"
+1889,0,True,,,"0
+
+The target sentence, ""Fl"
+1890,1,True,,,"1
+
+The target sentence exhibits propag"
+1891,0,True,,,"0
+
+The target sentence is a fact"
+1892,1,True,,,"1
+
+The target sentence, ""But"
+1893,0,True,,,"0
+
+The target sentence, ""Bar"
+1894,0,True,,,"0
+
+The target sentence, ""The"
+1895,1,True,,,"1
+
+The target sentence ""Different"
+1896,0,True,,,"0
+
+The target sentence is a straightforward"
+1897,0,True,,,"0
+
+The target sentence is a straightforward"
+1898,0,True,,,"0
+
+The target sentence, ""take"
+1899,0,True,,,"0
+
+The target sentence is a question"
+1900,0,True,,,"0
+
+The target sentence is a question"
+1901,0,True,,,"0
+
+The target sentence is a question"
+1902,0,True,,,"0
+
+The target sentence lists names of"
+1903,0,True,,,"0
+
+The target sentence, ""Email"
+1904,0,True,,,"0
+
+The target sentence, ""Comple"
+1905,0,True,,,"0
+
+The target sentence ""You may"
+1906,0,True,,,"0
+
+The target sentence, ""You"
+1907,0,True,,,"0
+
+The target sentence is a straightforward"
+1908,0,True,,,"0
+
+The target sentence, ""E"
+1909,0,True,,,"0
+
+The target sentence, ""The"
+1910,1,True,,,"1
+
+The target sentence can be considered"
+1911,1,True,,,"1
+
+The target sentence ""The efforts"
+1912,0,True,,,"0
+
+The target sentence, ""He"
+1913,1,True,,,"1
+
+The target sentence contains elements that"
+1914,0,True,,,"0
+
+The target sentence, ""She"
+1915,0,True,,,"0
+
+The target sentence, ""She"
+1916,0,True,,,"0
+
+The target sentence is a statement"
+1917,0,True,,,"0
+
+The target sentence does not exhib"
+1918,0,True,,,"0
+
+The target sentence, ""An"
+1919,0,True,,,"0
+
+The target sentence is a neutral"
+1920,0,True,,,"0
+
+The target sentence is a fact"
+1921,0,True,,,"0
+
+The target sentence is a straightforward"
+1922,0,True,,,"0
+
+The target sentence does not exhib"
+1923,1,True,,,"1
+
+The target sentence exhibits characteristics"
+1924,0,True,,,"0
+
+The target sentence, ""I"
+1925,1,True,,,"1
+
+The target sentence, ""Why"
+1926,1,True,,,"1
+
+The target sentence ""Yesterday"
+1927,1,True,,,"1
+
+The target sentence, ""It"
+1928,1,True,,,"1
+
+The target sentence ""At this"
+1929,1,True,,,"1
+
+The target sentence ""And this"
+1930,1,True,,,"1
+
+The target sentence ""Hundred"
+1931,1,True,,,"1
+
+The target sentence ""Soon"
+1932,1,True,,,"1
+
+The target sentence exhibits propag"
+1933,1,True,,,"1
+
+The target sentence ""Why were"
+1934,1,True,,,"1
+
+The target sentence ""take our"
+1935,0,True,,,"0
+
+The target sentence ""Who should"
+1936,0,True,,,"0
+
+The target sentence ""Who should"
+1937,0,True,,,"0
+
+The target sentence ""Who should"
+1938,1,True,,,"1
+
+The target sentence ""John Bol"
+1939,1,True,,,"1
+
+The target sentence ""Phone This"
+1940,0,True,,,"0
+
+The target sentence, ""Comple"
+1941,0,True,,,"0
+
+The target sentence ""You may"
+1942,0,True,,,"0
+
+The target sentence ""You also"
+1943,1,True,,,"1
+
+The target sentence ""The reason"
+1944,1,True,,,"1
+
+The target sentence ""Facebook"
+1945,1,True,,,"1
+
+The target sentence exhibits propag"
+1946,0,True,,,"0
+
+The target sentence, “Pe"
+1947,0,True,,,"0
+
+The target sentence, ""But"
+1948,0,True,,,"0
+
+The target sentence is a statement"
+1949,0,True,,,"0
+
+The target sentence, ""We"
+1950,1,True,,,"1
+
+The target sentence ""Do Not"
+1951,1,True,,,"1
+
+The target sentence ""Create or"
+1952,1,True,,,"1
+
+The target sentence ""Imperson"
+1953,1,True,,,"1
+
+The target sentence ""Attempt"
+1954,1,True,,,"1
+
+The target sentence ""Restrict"
+1955,1,True,,,"1
+
+The target sentence ""Encou"
+1956,1,True,,,"1
+
+The target sentence ""Malici"
+1957,1,True,,,"1
+
+The target sentence ""Attempt"
+1958,1,True,,,"1
+
+The target sentence ""Using another"
+1959,1,True,,,"1
+
+The target sentence ""Promise"
+1960,1,True,,,"1
+
+The target sentence is identified as"
+1961,1,True,,,"1
+
+The target sentence ""But of"
+1962,1,True,,,"1
+
+The target sentence ""as do"
+1963,1,True,,,"1
+
+The target sentence ""The fact"
+1964,1,True,,,"1
+
+The target sentence ""Of course"
+1965,1,True,,,"1
+
+The target sentence ""Sput"
+1966,1,True,,,"1
+
+The target sentence exhibits propag"
+1967,0,True,,,"0
+
+The sentence ""My friend John"
+1968,1,True,,,"1
+
+The target sentence ""This sign"
+1969,0,True,,,"0
+
+The target sentence does not exhib"
+1970,0,True,,,"0
+
+The target sentence does not exhib"
+1971,1,True,,,"1
+
+The target sentence ""Now it"
+1972,1,True,,,"1
+
+The target sentence ""So now"
+1973,1,True,,,"1
+
+The target sentence, ""Pe"
+1974,1,True,,,"1
+
+The target sentence exhibits propag"
+1975,0,True,,,"0
+
+The target sentence, ""We"
+1976,0,True,,,"0
+
+The target sentence does not exhib"
+1977,0,True,,,"0
+
+The target sentence, ""N"
+1978,0,True,,,"0
+
+The target sentence, ""He"
+1979,0,True,,,"0
+
+The target sentence does not exhib"
+1980,0,True,,,"0
+
+The sentence ""All of our"
+1981,0,True,,,"0
+
+The target sentence, ""I"
+1982,0,True,,,"0
+
+The target sentence, ""I"
+1983,1,True,,,"1
+
+The target sentence ""Over the"
+1984,1,True,,,"1
+
+The target sentence ""The timing"
+1985,1,True,,,"1
+
+The target sentence ""This could"
+1986,1,True,,,"1
+
+The target sentence ""The Twitter"
+1987,1,True,,,"1
+
+The target sentence ""I can"
+1988,1,True,,,"1
+
+The target sentence ""Remember"
+1989,1,True,,,"1
+
+The target sentence ""Remember"
+1990,1,True,,,"1
+
+The target sentence ""Back in"
+1991,1,True,,,"1
+
+The target sentence ""All of"
+1992,1,True,,,"1
+
+The target sentence, ""Alex"
+1993,1,True,,,"1
+
+The target sentence, ""It"
+1994,1,True,,,"1
+
+The target sentence ""Mean"
+1995,1,True,,,"1
+
+The target sentence ""Infow"
+1996,1,True,,,"1
+
+The target sentence ""But what"
+1997,1,True,,,"1
+
+The target sentence ""It hits"
+1998,1,True,,,"1
+
+The target sentence ""And if"
+1999,1,True,,,"1
+
+The target sentence ""Jones"
+2000,1,True,,,"1
+
+The target sentence, ""And"
+2001,0,True,,,"0
+
+The target sentence, ""It"
+2002,0,True,,,"0
+
+The target sentence, ""I"
+2003,1,True,,,"1
+
+The target sentence ""A site"
+2004,1,True,,,"1
+
+The target sentence ""When all"
+2005,1,True,,,"1
+
+The target sentence ""This is"
+2006,1,True,,,"1
+
+The target sentence ""It’"
+2007,1,True,,,"1
+
+The target sentence ""Google is"
+2008,1,True,,,"1
+
+The target sentence ""A le"
+2009,1,True,,,"1
+
+The target sentence ""Another"
+2010,1,True,,,"1
+
+The target sentence exhibits propag"
+2011,0,True,,,"0
+
+The target sentence, ""If"
+2012,1,True,,,"1
+
+The target sentence exhibits propag"
+2013,0,True,,,"0
+
+The sentence ""There are"
+2014,1,True,,,"1
+
+The target sentence ""That should"
+2015,1,True,,,"1
+
+The target sentence ""Combine"
+2016,1,True,,,"1
+
+The target sentence ""This is"
+2017,1,True,,,"1
+
+The target sentence ""Ron"
+2018,1,True,,,"1
+
+The target sentence exhibits propag"
+2019,1,True,,,"1
+
+The target sentence uses loaded language"
+2020,1,True,,,"1
+
+The target sentence exhibits propag"
+2021,0,True,,,"0
+
+The target sentence does not exhib"
+2022,1,True,,,"1
+
+The target sentence could be considered"
+2023,0,True,,,"0
+
+The target sentence, ""In"
+2024,1,True,,,"1
+
+The target sentence ""The danger"
+2025,1,True,,,"1
+
+The target sentence ""If you"
+2026,1,True,,,"1
+
+The target sentence ""Consider"
+2027,1,True,,,"1
+
+The target sentence ""That’"
+2028,1,True,,,"1
+
+The target sentence ""People"
+2029,1,True,,,"1
+
+The target sentence ""There are"
+2030,1,True,,,"1
+
+The target sentence ""It’"
+2031,1,True,,,"1
+
+The target sentence is identified as"
+2032,1,True,,,"1
+
+The target sentence is identified as"
+2033,0,True,,,"0
+
+The target sentence ""Social"
+2034,1,True,,,"1
+
+The target sentence ""If the"
+2035,1,True,,,"1
+
+The target sentence ""2."
+2036,1,True,,,"1
+
+The target sentence ""So regardless"
+2037,1,True,,,"1
+
+The target sentence exhibits propag"
+2038,1,True,,,"1
+
+The target sentence ""People"
+2039,1,True,,,"1
+
+The target sentence ""That should"
+2040,0,True,,,"0
+
+The target sentence ""What can"
+2041,0,True,,,"0
+
+The target sentence does not exhib"
+2042,1,True,,,"1
+
+The target sentence ""But even"
+2043,1,True,,,"1
+
+The target sentence exhibits propag"
+2044,0,True,,,"0
+
+The target sentence ""Subscribe"
+2045,1,True,,,"1
+
+The target sentence ""Don'"
+2046,0,True,,,"0
+
+The target sentence, ""You"
+2047,0,True,,,"0
+
+The target sentence ""Support them"
+2048,0,True,,,"0
+
+The target sentence ""Many sites"
+2049,0,True,,,"0
+
+The target sentence ""Bookmark"
+2050,0,True,,,"0
+
+The target sentence ""Share"
+2051,0,True,,,"0
+
+The target sentence ""If they"
+2052,0,True,,,"0
+
+The target sentence ""Join alternative"
+2053,1,True,,,"1
+
+The target sentence ""The truth"
+2054,1,True,,,"1
+
+The target sentence ""You’"
+2055,1,True,,,"1
+
+The target sentence ""We’"
+2056,1,True,,,"1
+
+The target sentence ""The alternative"
+2057,1,True,,,"1
+
+The target sentence ""And we"
+2058,0,True,,,"0
+
+The target sentence, ""Art"
+2059,0,True,,,"0
+
+The target sentence, ""First"
+2060,1,True,,,"1
+
+The target sentence is considered propag"
+2061,1,True,,,"1
+
+The target sentence exhibits propag"
+2062,1,True,,,"1
+
+The target sentence exhibits propag"
+2063,1,True,,,"1
+
+The target sentence ""They'"
+2064,0,True,,,"0
+
+The target sentence is a twe"
+2065,0,True,,,"0
+
+The target sentence, ""take"
+2066,0,True,,,"0
+
+The target sentence is a straightforward"
+2067,0,True,,,"0
+
+The target sentence is a straightforward"
+2068,0,True,,,"0
+
+The target sentence is a straightforward"
+2069,0,True,,,"0
+
+The target sentence lists names of"
+2070,0,True,,,"0
+
+The target sentence, ""Com"
+2071,0,True,,,"0
+
+The target sentence, ""Comple"
+2072,0,True,,,"0
+
+The target sentence ""You may"
+2073,0,True,,,"0
+
+The target sentence, ""You"
+2074,0,True,,,"0
+
+The target sentence is a fact"
+2075,0,True,,,"0
+
+The target sentence does not exhib"
+2076,0,True,,,"0
+
+The target sentence, ""And"
+2077,0,True,,,"0
+
+The target sentence is a twe"
+2078,0,True,,,"0
+
+The target sentence is a fact"
+2079,0,True,,,"0
+
+The target sentence is a fact"
+2080,1,True,,,"1
+
+The target sentence is propagand"
+2081,0,True,,,"0
+
+The target sentence is a fact"
+2082,0,True,,,"0
+
+The target sentence is a fact"
+2083,0,True,,,"0
+
+The target sentence is a fact"
+2084,1,True,,,"1
+
+The target sentence exhibits propag"
+2085,1,True,,,"1
+
+The target sentence exhibits propag"
+2086,0,True,,,"0
+
+The target sentence is a fact"
+2087,1,True,,,"1
+
+The target sentence ""But all"
+2088,0,True,,,"0
+
+The target sentence is a fact"
+2089,1,True,,,"1
+
+The target sentence ""Does Facebook"
+2090,0,True,,,"0
+
+The target sentence is a fact"
+2091,1,True,,,"1
+
+The target sentence ""The only"
+2092,1,True,,,"1
+
+The target sentence exhibits propag"
+2093,0,True,,,"0
+
+The target sentence, ""They"
+2094,0,True,,,"0
+
+The target sentence, “This"
+2095,0,True,,,"0
+
+The target sentence does not exhib"
+2096,0,True,,,"0
+
+The target sentence does not exhib"
+2097,1,True,,,"1
+
+The target sentence exhibits propag"
+2098,0,True,,,"0
+
+The target sentence does not exhib"
+2099,0,True,,,"0
+
+The target sentence does not exhib"
+2100,0,True,,,"0
+
+The target sentence, ""We"
+2101,1,True,,,"1
+
+The target sentence is considered propag"
+2102,1,True,,,"1
+
+The target sentence exhibits propag"
+2103,1,True,,,"1
+
+The target sentence is considered propag"
+2104,1,True,,,"1
+
+The target sentence ""At what"
+2105,0,True,,,"0
+
+The target sentence is a direct"
+2106,1,True,,,"1
+
+The target sentence exhibits propag"
+2107,0,True,,,"0
+
+The target sentence is not propag"
+2108,1,True,,,"1
+
+The target sentence exhibits propag"
+2109,1,True,,,"1
+
+The target sentence is considered propag"
+2110,1,True,,,"1
+
+The target sentence ""Indeed"
+2111,1,True,,,"1
+
+The target sentence exhibits propag"
+2112,1,True,,,"1
+
+The target sentence exhibits propag"
+2113,0,True,,,"0
+
+The target sentence does not exhib"
+2114,0,True,,,"0
+
+The target sentence, ""TF"
+2115,0,True,,,"0
+
+The target sentence ""We will"
+2116,0,True,,,"0
+
+The target sentence does not exhib"
+2117,0,True,,,"0
+
+The target sentence, ""If"
+2118,0,True,,,"0
+
+The target sentence is a straightforward"
+2119,0,True,,,"0
+
+The target sentence does not exhib"
+2120,0,True,,,"0
+
+The target sentence, ""You"
+2121,0,True,,,"0
+
+The target sentence ""We have"
+2122,0,True,,,"0
+
+The target sentence, ""Art"
+2123,0,True,,,"0
+
+The context provided in the article"
+2124,0,True,,,"0
+
+The target sentence is a statement"
+2125,0,True,,,"0
+
+The target sentence is a statement"
+2126,0,True,,,"0
+
+The target sentence does not exhib"
+2127,1,True,,,"1
+
+The target sentence, ""E"
+2128,1,True,,,"1
+
+The target sentence is considered propag"
+2129,1,True,,,"1
+
+The target sentence is considered propag"
+2130,0,True,,,"0
+
+The target sentence simply states fact"
+2131,0,True,,,"0
+
+The target sentence, ""Th"
+2132,0,True,,,"0
+
+The target sentence is a statement"
+2133,1,True,,,"1
+
+The target sentence is considered propag"
+2134,1,True,,,"1
+
+The target sentence is propaganda"
+2135,1,True,,,"1
+
+The target sentence is propaganda"
+2136,1,True,,,"1
+
+The target sentence ""This is"
+2137,1,True,,,"1
+
+The target sentence is propaganda"
+2138,0,True,,,"0
+
+The target sentence, ""With"
+2139,0,True,,,"0
+
+The target sentence does not exhib"
+2140,0,True,,,"0
+
+The target sentence is a statement"
+2141,0,True,,,"0
+
+The target sentence is a fact"
+2142,0,True,,,"0
+
+The target sentence ""Yet"
+2143,0,True,,,"0
+
+The target sentence advocates for"
+2144,0,True,,,"0
+
+The target sentence, ""We"
+2145,0,True,,,"0
+
+The target sentence does not exhib"
+2146,0,True,,,"0
+
+The target sentence does not exhib"
+2147,0,True,,,"0
+
+The target sentence ""We talk"
+2148,0,True,,,"0
+
+The target sentence ""We point"
+2149,0,True,,,"0
+
+The target sentence, ""The"
+2150,0,True,,,"0
+
+The target sentence is a statement"
+2151,0,True,,,"0
+
+The target sentence is a statement"
+2152,1,True,,,"1
+
+The target sentence ""Well at"
+2153,1,True,,,"1
+
+The target sentence is propaganda"
+2154,0,True,,,"0
+
+The target sentence is a fact"
+2155,0,True,,,"0
+
+The target sentence ""Indep"
+2156,0,True,,,"0
+
+The target sentence, ""This"
+2157,0,True,,,"0
+
+The target sentence, ""E"
+2158,1,True,,,"1
+
+The target sentence is considered propag"
+2159,1,True,,,"1
+
+The target sentence is considered propag"
+2160,0,True,,,"0
+
+The target sentence, ""We"
+2161,0,True,,,"0
+
+The target sentence, ""The"
+2162,0,True,,,"0
+
+The target sentence, ""They"
+2163,1,True,,,"1
+
+The target sentence is considered propag"
+2164,1,True,,,"1
+
+The target sentence exhibits propag"
+2165,0,True,,,"0
+
+The target sentence, ""If"
+2166,0,True,,,"0
+
+The target sentence, ""Con"
+2167,0,True,,,"0
+
+The target sentence is a statement"
+2168,0,True,,,"0
+
+The target sentence is a statement"
+2169,0,True,,,"0
+
+The target sentence, ""What"
+2170,0,True,,,"0
+
+The target sentence, ""St"
+2171,0,True,,,"0
+
+The target sentence is a statement"
+2172,0,True,,,"0
+
+The target sentence does not exhib"
+2173,1,True,,,"1
+
+The target sentence is considered propag"
+2174,0,True,,,"0
+
+The target sentence, ""Some"
+2175,0,True,,,"0
+
+The target sentence, ""Tr"
+2176,0,True,,,"0
+
+The target sentence, ""Th"
+2177,0,True,,,"0
+
+The target sentence is a fact"
+2178,0,True,,,"0
+
+The target sentence is a neutral"
+2179,0,True,,,"0
+
+The target sentence does not exhib"
+2180,0,True,,,"0
+
+The target sentence is a c"
+2181,0,True,,,"0
+
+The target sentence does not exhib"
+2182,0,True,,,"0
+
+The target sentence, ""More"
+2183,0,True,,,"0
+
+The target sentence, ""So"
+2184,0,True,,,"0
+
+The target sentence does not exhib"
+2185,0,True,,,"0
+
+The target sentence, ""Now"
+2186,0,True,,,"0
+
+The target sentence does not exhib"
+2187,0,True,,,"0
+
+The target sentence is a statement"
+2188,0,True,,,"0
+
+The target sentence is a statement"
+2189,1,True,,,"1
+
+The target sentence is considered propag"
+2190,1,True,,,"1
+
+The target sentence ""Why do"
+2191,1,True,,,"1
+
+The target sentence is considered propag"
+2192,0,True,,,"0
+
+The target sentence is a statement"
+2193,0,True,,,"0
+
+The target sentence, ""It"
+2194,1,True,,,"1
+
+The target sentence, ""Dec"
+2195,1,True,,,"1
+
+The target sentence is propaganda"
+2196,0,True,,,"0
+
+The target sentence is a direct"
+2197,1,True,,,"1
+
+The target sentence is considered propag"
+2198,0,True,,,"0
+
+The target sentence, ""The"
+2199,0,True,,,"0
+
+The target sentence is a statement"
+2200,1,True,,,"1
+
+The target sentence, ""Th"
+2201,0,True,,,"0
+
+The target sentence is a direct"
+2202,0,True,,,"0
+
+The target sentence does not exhib"
+2203,1,True,,,"1
+
+The target sentence is considered propag"
+2204,0,True,,,"0
+
+The target sentence, ""At"
+2205,0,True,,,"0
+
+The target sentence does not exhib"
+2206,0,True,,,"0
+
+The target sentence, ""We"
+2207,0,True,,,"0
+
+The target sentence, ""A"
+2208,0,True,,,"0
+
+The target sentence does not exhib"
+2209,0,True,,,"0
+
+The target sentence does not exhib"
+2210,0,True,,,"0
+
+The target sentence is a neutral"
+2211,0,True,,,"0
+
+The target sentence, ""Pe"
+2212,0,True,,,"0
+
+The target sentence, ""Re"
+2213,0,True,,,"0
+
+The target sentence ""Mu"
+2214,0,True,,,"0
+
+The target sentence is a fact"
+2215,0,True,,,"0
+
+The target sentence is a straightforward"
+2216,0,True,,,"0
+
+The target sentence is a straightforward"
+2217,0,True,,,"0
+
+The target sentence does not exhib"
+2218,0,True,,,"0
+
+The target sentence does not exhib"
+2219,0,True,,,"0
+
+The target sentence does not exhib"
+2220,0,True,,,"0
+
+The target sentence does not exhib"
+2221,0,True,,,"0
+
+The target sentence does not exhib"
+2222,0,True,,,"0
+
+The target sentence is a straightforward"
+2223,0,True,,,"0
+
+The target sentence is a straightforward"
+2224,0,True,,,"0
+
+The target sentence, ""Rep"
+2225,0,True,,,"0
+
+The target sentence is a fact"
+2226,0,True,,,"0
+
+The target sentence, ""By"
+2227,0,True,,,"0
+
+The target sentence, ""And"
+2228,0,True,,,"0
+
+The target sentence, ""Tr"
+2229,0,True,,,"0
+
+The target sentence, “I"
+2230,0,True,,,"0
+
+The target sentence, “I"
+2231,1,True,,,"1
+
+The target sentence, ""Tr"
+2232,0,True,,,"0
+
+The target sentence is a straightforward"
+2233,0,True,,,"0
+
+The target sentence is a fact"
+2234,0,True,,,"0
+
+The target sentence is a fact"
+2235,0,True,,,"0
+
+The target sentence, ""However"
+2236,0,True,,,"0
+
+The target sentence is a fact"
+2237,0,True,,,"0
+
+The target sentence is a fact"
+2238,0,True,,,"0
+
+The target sentence, ""S"
+2239,0,True,,,"0
+
+The target sentence is a statement"
+2240,0,True,,,"0
+
+The target sentence is a fact"
+2241,0,True,,,"0
+
+The target sentence is a fact"
+2242,0,True,,,"0
+
+The target sentence, ""M"
+2243,0,True,,,"0
+
+The target sentence is a fact"
+2244,0,True,,,"0
+
+The target sentence ""He was"
+2245,0,True,,,"0
+
+The target sentence is a fact"
+2246,0,True,,,"0
+
+The target sentence is a straightforward"
+2247,0,True,,,"0
+
+The target sentence, ""G"
+2248,0,True,,,"0
+
+The target sentence, ""As"
+2249,0,True,,,"0
+
+The target sentence, ""He"
+2250,0,True,,,"0
+
+The target sentence is a neutral"
+2251,0,True,,,"0
+
+The target sentence is a fact"
+2252,0,True,,,"0
+
+The target sentence, ""The"
+2253,0,True,,,"0
+
+The target sentence is a statement"
+2254,0,True,,,"0
+
+The target sentence is a neutral"
+2255,0,True,,,"0
+
+The target sentence is a fact"
+2256,0,True,,,"0
+
+The target sentence ""Mu"
+2257,0,True,,,"0
+
+The target sentence is a straightforward"
+2258,0,True,,,"0
+
+The target sentence is a straightforward"
+2259,0,True,,,"0
+
+The target sentence is a statement"
+2260,0,True,,,"0
+
+The target sentence, ""H"
+2261,0,True,,,"0
+
+The target sentence does not exhib"
+2262,0,True,,,"0
+
+The target sentence does not exhib"
+2263,0,True,,,"0
+
+The target sentence does not exhib"
+2264,0,True,,,"0
+
+The target sentence, ""The"
+2265,0,True,,,"0
+
+The target sentence does not exhib"
+2266,0,True,,,"0
+
+The target sentence is a fact"
+2267,0,True,,,"0
+
+The target sentence, ""There"
+2268,0,True,,,"0
+
+The target sentence, ""Tr"
+2269,0,True,,,"0
+
+The target sentence does not exhib"
+2270,0,True,,,"0
+
+The target sentence, ""Att"
+2271,1,True,,,"1
+
+The target sentence can be considered"
+2272,0,True,,,"0
+
+The target sentence, ""He"
+2273,0,True,,,"0
+
+The target sentence, ""Tr"
+2274,0,True,,,"0
+
+The target sentence is a straightforward"
+2275,0,True,,,"0
+
+The target sentence is a statement"
+2276,0,True,,,"0
+
+The target sentence is a statement"
+2277,0,True,,,"0
+
+The target sentence is a fact"
+2278,0,True,,,"0
+
+The target sentence, ""The"
+2279,0,True,,,"0
+
+The target sentence, ""The"
+2280,0,True,,,"0
+
+The target sentence, ""Tr"
+2281,0,True,,,"0
+
+The target sentence, ""Let"
+2282,0,True,,,"0
+
+The target sentence is a fact"
+2283,0,True,,,"0
+
+The target sentence, ""S"
+2284,0,True,,,"0
+
+The target sentence is a statement"
+2285,1,True,,,"1
+
+The target sentence, ""Tr"
+2286,0,True,,,"0
+
+The target sentence simply states a"
+2287,0,True,,,"0
+
+The target sentence is a straightforward"
+2288,1,True,,,"1
+
+The target sentence uses a r"
+2289,0,True,,,"0
+
+The target sentence, ""Not"
+2290,0,True,,,"0
+
+The target sentence, ""B"
+2291,1,True,,,"1
+
+The target sentence ""Trump"
+2292,0,True,,,"0
+
+The target sentence is a fact"
+2293,0,True,,,"0
+
+The target sentence is a fact"
+2294,0,True,,,"0
+
+The target sentence is a fact"
+2295,0,True,,,"0
+
+The target sentence is a neutral"
+2296,0,True,,,"0
+
+The target sentence is a straightforward"
+2297,0,True,,,"0
+
+The target sentence is a straightforward"
+2298,0,True,,,"0
+
+The target sentence is a straightforward"
+2299,0,True,,,"0
+
+The target sentence does not exhib"
+2300,0,True,,,"0
+
+The target sentence does not exhib"
+2301,1,True,,,"1
+
+The target sentence uses loaded language"
+2302,0,True,,,"0
+
+The target sentence, ""Do"
+2303,1,True,,,"1
+
+The target sentence, ""Take"
+2304,1,True,,,"1
+
+The target sentence uses loaded language"
+2305,1,True,,,"1
+
+The target sentence exhibits propag"
+2306,0,True,,,"0
+
+The target sentence, “Let"
+2307,0,True,,,"0
+
+The target sentence does not exhib"
+2308,0,True,,,"0
+
+The target sentence is a fact"
+2309,0,True,,,"0
+
+The target sentence does not exhib"
+2310,0,True,,,"0
+
+The target sentence is a straightforward"
+2311,0,True,,,"0
+
+The target sentence, ""Pres"
+2312,0,True,,,"0
+
+The target sentence is a straightforward"
+2313,0,True,,,"0
+
+The target sentence is a fact"
+2314,0,True,,,"0
+
+The target sentence is a straightforward"
+2315,0,True,,,"0
+
+The target sentence is a straightforward"
+2316,1,True,,,"1
+
+The target sentence ""The Mu"
+2317,1,True,,,"1
+
+The target sentence, ""The"
+2318,1,True,,,"1
+
+The target sentence, ""But"
+2319,1,True,,,"1
+
+The target sentence uses loaded language"
+2320,1,True,,,"1
+
+The target sentence uses loaded language"
+2321,0,True,,,"0
+
+The target sentence, ""The"
+2322,1,True,,,"1
+
+The target sentence exhibits propag"
+2323,1,True,,,"1
+
+The target sentence ""These"
+2324,1,True,,,"1
+
+The target sentence ""Some will"
+2325,1,True,,,"1
+
+The target sentence exhibits propag"
+2326,1,True,,,"1
+
+The target sentence, ""The"
+2327,1,True,,,"1
+
+The target sentence ""Keep"
+2328,1,True,,,"1
+
+The target sentence ""Underm"
+2329,1,True,,,"1
+
+The target sentence ""Pun"
+2330,1,True,,,"1
+
+The target sentence, ""N"
+2331,0,True,,,"0
+
+The target sentence ""Much"
+2332,1,True,,,"1
+
+The target sentence ""The more"
+2333,1,True,,,"1
+
+The target sentence ""But plenty"
+2334,0,True,,,"0
+
+The target sentence, ""Culture"
+2335,1,True,,,"1
+
+The target sentence, ""That"
+2336,1,True,,,"1
+
+The target sentence ""Make full"
+2337,0,True,,,"0
+
+The target sentence is a fact"
+2338,0,True,,,"0
+
+The target sentence is a fact"
+2339,0,True,,,"0
+
+The target sentence is a fact"
+2340,1,True,,,"1
+
+The target sentence, ""This"
+2341,1,True,,,"1
+
+The target sentence is considered propag"
+2342,1,True,,,"1
+
+The target sentence, ""The"
+2343,1,True,,,"1
+
+The target sentence, ""The"
+2344,1,True,,,"1
+
+The target sentence, ""The"
+2345,1,True,,,"1
+
+The target sentence, ""Att"
+2346,1,True,,,"1
+
+The target sentence, ""Special"
+2347,1,True,,,"1
+
+The target sentence, ""Special"
+2348,0,True,,,"0
+
+The target sentence, ""The"
+2349,0,True,,,"0
+
+The target sentence from Senator K"
+2350,1,True,,,"1
+
+The target sentence can be considered"
+2351,1,True,,,"1
+
+The target sentence uses loaded language"
+2352,1,True,,,"1
+
+The target sentence uses loaded language"
+2353,0,True,,,"0
+
+The target sentence is a fact"
+2354,0,True,,,"0
+
+The target sentence does not exhib"
+2355,0,True,,,"0
+
+The target sentence does not exhib"
+2356,0,True,,,"0
+
+The target sentence is a statement"
+2357,0,True,,,"0
+
+The target sentence, ""Read"
+2358,0,True,,,"0
+
+The target sentence is a straightforward"
+2359,0,True,,,"0
+
+The target sentence is a fact"
+2360,0,True,,,"0
+
+The target sentence is a straightforward"
+2361,0,True,,,"0
+
+The target sentence, ""TR"
+2362,0,True,,,"0
+
+The target sentence, ""Att"
+2363,0,True,,,"0
+
+The target sentence, ""Now"
+2364,0,True,,,"0
+
+The target sentence does not exhib"
+2365,0,True,,,"0
+
+The target sentence, ""No"
+2366,0,True,,,"0
+
+The target sentence does not exhib"
+2367,0,True,,,"0
+
+The target sentence is a fact"
+2368,0,True,,,"0
+
+The target sentence is a statement"
+2369,0,True,,,"0
+
+The target sentence does not exhib"
+2370,0,True,,,"0
+
+The target sentence, ""Book"
+2371,0,True,,,"0
+
+The target sentence, “This"
+2372,0,True,,,"0
+
+The target sentence, ""M"
+2373,0,True,,,"0
+
+The target sentence, ""It"
+2374,0,True,,,"0
+
+The target sentence, “Release"
+2375,0,True,,,"0
+
+The target sentence, ""S"
+2376,0,True,,,"0
+
+The target sentence, ""The"
+2377,0,True,,,"0
+
+The target sentence, ""And"
+2378,0,True,,,"0
+
+The target sentence, ""Att"
+2379,0,True,,,"0
+
+The target sentence, ""The"
+2380,0,True,,,"0
+
+The target sentence is a fact"
+2381,0,True,,,"0
+
+The target sentence does not exhib"
+2382,0,True,,,"0
+
+The target sentence does not exhib"
+2383,0,True,,,"0
+
+The target sentence, ""The"
+2384,0,True,,,"0
+
+The target sentence does not exhib"
+2385,0,True,,,"0
+
+The target sentence, ""We"
+2386,1,True,,,"1
+
+The target sentence, ""C"
+2387,1,True,,,"1
+
+The target sentence uses loaded language"
+2388,1,True,,,"1
+
+The target sentence, ""He"
+2389,1,True,,,"1
+
+The target sentence, ""And"
+2390,0,True,,,"0
+
+The target sentence, ""You"
+2391,0,True,,,"0
+
+The target sentence, ""I"
+2392,0,True,,,"0
+
+The target sentence, ""We"
+2393,0,True,,,"0
+
+The target sentence does not exhib"
+2394,1,True,,,"1
+
+The target sentence uses loaded language"
+2395,1,True,,,"1
+
+The target sentence, ""A"
+2396,1,True,,,"1
+
+The target sentence, ""The"
+2397,0,True,,,"0
+
+The target sentence, ""They"
+2398,0,True,,,"0
+
+The target sentence, ""Ok"
+2399,0,True,,,"0
+
+The target sentence ""No more"
+2400,1,True,,,"1
+
+The target sentence, ""H"
+2401,0,True,,,"0
+
+The target sentence is a fact"
+2402,0,True,,,"0
+
+The target sentence is a statement"
+2403,1,True,,,"1
+
+The target sentence uses loaded language"
+2404,0,True,,,"0
+
+The target sentence is a straightforward"
+2405,0,True,,,"0
+
+The target sentence is a straightforward"
+2406,0,True,,,"0
+
+The target sentence, ""Acc"
+2407,0,True,,,"0
+
+The target sentence, ""D"
+2408,0,True,,,"0
+
+The target sentence is a straightforward"
+2409,1,True,,,"1
+
+The target sentence exhibits characteristics"
+2410,0,True,,,"0
+
+The target sentence is a straightforward"
+2411,0,True,,,"0
+
+The target sentence does not exhib"
+2412,0,True,,,"0
+
+The target sentence ""Robert"
+2413,0,True,,,"0
+
+The target sentence is a straightforward"
+2414,0,True,,,"0
+
+The target sentence is a straightforward"
+2415,0,True,,,"0
+
+The target sentence is a straightforward"
+2416,0,True,,,"0
+
+The target sentence does not exhib"
+2417,0,True,,,"0
+
+The target sentence is a fact"
+2418,0,True,,,"0
+
+The target sentence simply reports President"
+2419,0,True,,,"0
+
+The target sentence does not exhib"
+2420,0,True,,,"0
+
+The target sentence, ""Att"
+2421,1,True,,,"1
+
+The target sentence uses loaded language"
+2422,0,True,,,"0
+
+The target sentence is a straightforward"
+2423,1,True,,,"1
+
+The target sentence, ""Nothing"
+2424,0,True,,,"0
+
+The target sentence does not exhib"
+2425,0,True,,,"0
+
+The target sentence does not exhib"
+2426,0,True,,,"0
+
+The target sentence does not exhib"
+2427,0,True,,,"0
+
+The target sentence does not exhib"
+2428,1,True,,,"1
+
+The target sentence uses loaded language"
+2429,0,True,,,"0
+
+The target sentence, ""Re"
+2430,0,True,,,"0
+
+The target sentence is a straightforward"
+2431,0,True,,,"0
+
+The target sentence is a straightforward"
+2432,0,True,,,"0
+
+The target sentence is a statement"
+2433,0,True,,,"0
+
+The target sentence is a fact"
+2434,0,True,,,"0
+
+The target sentence is a fact"
+2435,1,True,,,"1
+
+The target sentence ""Thanks to"
+2436,1,True,,,"1
+
+The target sentence can be considered"
+2437,0,True,,,"0
+
+The target sentence is a fact"
+2438,0,True,,,"0
+
+The target sentence is a fact"
+2439,1,True,,,"1
+
+The target sentence uses loaded language"
+2440,0,True,,,"0
+
+The target sentence is a straightforward"
+2441,0,True,,,"0
+
+The target sentence is a twe"
+2442,0,True,,,"0
+
+The target sentence, ""Should"
+2443,0,True,,,"0
+
+The target sentence is a question"
+2444,0,True,,,"0
+
+The target sentence is a question"
+2445,0,True,,,"0
+
+The target sentence is a question"
+2446,0,True,,,"0
+
+The target sentence, ""Yes"
+2447,1,True,,,"1
+
+The target sentence, ""No"
+2448,0,True,,,"0
+
+The target sentence, ""I"
+2449,0,True,,,"0
+
+The target sentence, ""Name"
+2450,0,True,,,"0
+
+The target sentence, ""Comple"
+2451,0,True,,,"0
+
+The target sentence ""You may"
+2452,0,True,,,"0
+
+The target sentence, ""You"
+2453,0,True,,,"0
+
+The target sentence does not exhib"
+2454,1,True,,,"1
+
+The target sentence uses loaded language"
+2455,1,True,,,"1
+
+The target sentence exhibits characteristics"
+2456,0,True,,,"0
+
+The target sentence is a fact"
+2457,0,True,,,"0
+
+The target sentence, ""In"
+2458,1,True,,,"1
+
+The target sentence can be considered"
+2459,0,True,,,"0
+
+The target sentence is a fact"
+2460,0,True,,,"0
+
+The target sentence does not exhib"
+2461,0,True,,,"0
+
+The target sentence does not exhib"
+2462,1,True,,,"1
+
+The target sentence exhibits characteristics"
+2463,1,True,,,"1
+
+The target sentence uses the phrase"
+2464,1,True,,,"1
+
+The target sentence ""Stace"
+2465,1,True,,,"1
+
+The target sentence ""Stace"
+2466,0,True,,,"0
+
+The target sentence does not exhib"
+2467,1,True,,,"1
+
+The target sentence uses loaded language"
+2468,1,True,,,"1
+
+The target sentence exhibits propag"
+2469,0,True,,,"0
+
+The target sentence is a fact"
+2470,0,True,,,"0
+
+The target sentence is a fact"
+2471,0,True,,,"0
+
+The target sentence, ""Should"
+2472,0,True,,,"0
+
+The target sentence, ""Should"
+2473,0,True,,,"0
+
+The target sentence, ""Should"
+2474,0,True,,,"0
+
+The target sentence, ""Yes"
+2475,0,True,,,"0
+
+The target sentence, ""No"
+2476,0,True,,,"0
+
+The target sentence, ""I"
+2477,0,True,,,"0
+
+The target sentence, ""Email"
+2478,0,True,,,"0
+
+The target sentence, ""Comple"
+2479,0,True,,,"0
+
+The target sentence, ""You"
+2480,0,True,,,"0
+
+The target sentence, ""You"
+2481,1,True,,,"1
+
+The target sentence uses loaded language"
+2482,1,True,,,"1
+
+The target sentence uses loaded language"
+2483,0,True,,,"0
+
+The target sentence is a direct"
+2484,1,True,,,"1
+
+The target sentence uses loaded language"
+2485,0,True,,,"0
+
+The target sentence, ""K"
+2486,0,True,,,"0
+
+The target sentence, “The"
+2487,0,True,,,"0
+
+The target sentence, “We"
+2488,0,True,,,"0
+
+The target sentence, ""The"
+2489,0,True,,,"0
+
+The target sentence, ""We"
+2490,0,True,,,"0
+
+The target sentence is a straightforward"
+2491,0,True,,,"0
+
+The target sentence, ""A"
+2492,0,True,,,"0
+
+The target sentence is a fact"
+2493,0,True,,,"0
+
+The target sentence does not exhib"
+2494,0,True,,,"0
+
+The target sentence does not exhib"
+2495,1,True,,,"1
+
+The target sentence exhibits propag"
+2496,0,True,,,"0
+
+The target sentence, ""A"
+2497,0,True,,,"0
+
+The target sentence is a fact"
+2498,0,True,,,"0
+
+The target sentence is a neutral"
+2499,0,True,,,"0
+
+The target sentence does not exhib"
+2500,0,True,,,"0
+
+The target sentence, ""It"
+2501,0,True,,,"0
+
+The target sentence, ""I"
+2502,0,True,,,"0
+
+The target sentence, ""Maybe"
+2503,0,True,,,"0
+
+The target sentence is a fact"
+2504,1,True,,,"1
+
+The target sentence is labeled"
+2505,0,True,,,"0
+
+The target sentence is a fact"
+2506,0,True,,,"0
+
+The target sentence is a fact"
+2507,0,True,,,"0
+
+The target sentence is a fact"
+2508,0,True,,,"0
+
+The target sentence is a fact"
+2509,0,True,,,"0
+
+The target sentence is a neutral"
+2510,0,True,,,"0
+
+The target sentence, ""Should"
+2511,0,True,,,"0
+
+The target sentence, ""Should"
+2512,0,True,,,"0
+
+The target sentence, ""Yes"
+2513,1,True,,,"1
+
+The target sentence, ""No"
+2514,0,True,,,"0
+
+The target sentence, ""I"
+2515,0,True,,,"0
+
+The target sentence, ""Phone"
+2516,0,True,,,"0
+
+The target sentence, ""Comple"
+2517,0,True,,,"0
+
+The target sentence ""You may"
+2518,0,True,,,"0
+
+The target sentence, ""You"
+2519,0,True,,,"0
+
+The target sentence is a fact"
+2520,0,True,,,"0
+
+The target sentence does not exhib"
+2521,0,True,,,"0
+
+The target sentence, ""The"
+2522,0,True,,,"0
+
+The target sentence is a straightforward"
+2523,0,True,,,"0
+
+The target sentence is a fact"
+2524,0,True,,,"0
+
+The target sentence is a fact"
+2525,0,True,,,"0
+
+The target sentence is a straightforward"
+2526,0,True,,,"0
+
+The target sentence does not exhib"
+2527,1,True,,,"1
+
+The target sentence, ""If"
+2528,0,True,,,"0
+
+The target sentence is a fact"
+2529,1,True,,,"1
+
+The target sentence is labeled"
+2530,0,True,,,"0
+
+The target sentence is a direct"
+2531,0,True,,,"0
+
+The target sentence, ""The"
+2532,0,True,,,"0
+
+The target sentence is a fact"
+2533,0,True,,,"0
+
+The target sentence is a fact"
+2534,1,True,,,"1
+
+The target sentence, ""H"
+2535,0,True,,,"0
+
+The target sentence is a straightforward"
+2536,0,True,,,"0
+
+The target sentence, ""Tr"
+2537,0,True,,,"0
+
+The target sentence, ""Ac"
+2538,0,True,,,"0
+
+The target sentence is a fact"
+2539,1,True,,,"1
+
+The target sentence uses loaded language"
+2540,0,True,,,"0
+
+The target sentence does not exhib"
+2541,0,True,,,"0
+
+The target sentence, ""We"
+2542,1,True,,,"1
+
+The target sentence, ""We"
+2543,0,True,,,"0
+
+The target sentence does not exhib"
+2544,0,True,,,"0
+
+The target sentence is a straightforward"
+2545,1,True,,,"1
+
+The target sentence ""Report:"
+2546,0,True,,,"0
+
+The target sentence, ""C"
+2547,1,True,,,"1
+
+The target sentence exhibits propag"
+2548,1,True,,,"1
+
+The target sentence uses loaded language"
+2549,1,True,,,"1
+
+The target sentence exhibits propag"
+2550,0,True,,,"0
+
+The target sentence, ""Should"
+2551,0,True,,,"0
+
+The target sentence, ""Should"
+2552,0,True,,,"0
+
+The target sentence, ""Should"
+2553,0,True,,,"0
+
+The target sentence, ""Should"
+2554,1,True,,,"1
+
+The target sentence, ""* Yes"
+2555,1,True,,,"1
+
+The target sentence, ""No"
+2556,0,True,,,"0
+
+The target sentence ""I'"
+2557,0,True,,,"0
+
+The target sentence, ""Email"
+2558,0,True,,,"0
+
+The target sentence, ""Comple"
+2559,0,True,,,"0
+
+The target sentence ""You may"
+2560,0,True,,,"0
+
+The target sentence, ""You"
+2561,1,True,,,"1
+
+The target sentence exhibits propag"
+2562,1,True,,,"1
+
+The target sentence exhibits propag"
+2563,0,True,,,"0
+
+The target sentence, ""C"
+2564,0,True,,,"0
+
+The target sentence, ""The"
+2565,1,True,,,"1
+
+The target sentence uses loaded language"
+2566,0,True,,,"0
+
+The target sentence is a fact"
+2567,0,True,,,"0
+
+The target sentence does not exhib"
+2568,0,True,,,"0
+
+The target sentence does not exhib"
+2569,1,True,,,"1
+
+The target sentence ""Not only"
+2570,1,True,,,"1
+
+The target sentence, ""Ac"
+2571,1,True,,,"1
+
+The target sentence, ""He"
+2572,1,True,,,"1
+
+The target sentence, ""If"
+2573,1,True,,,"1
+
+The target sentence uses loaded language"
+2574,1,True,,,"1
+
+The target sentence can be considered"
+2575,0,True,,,"0
+
+The target sentence does not exhib"
+2576,1,True,,,"1
+
+The target sentence uses loaded language"
+2577,0,True,,,"0
+
+The target sentence, ""take"
+2578,0,True,,,"0
+
+The target sentence ""Should Jim"
+2579,0,True,,,"0
+
+The target sentence ""Should Jim"
+2580,0,True,,,"0
+
+The target sentence ""Should Jim"
+2581,1,True,,,"1
+
+The target sentence ""* Yes,"
+2582,1,True,,,"1
+
+The target sentence, ""No"
+2583,0,True,,,"0
+
+The target sentence, ""I"
+2584,0,True,,,"0
+
+The target sentence, ""Email"
+2585,0,True,,,"0
+
+The target sentence, ""Comple"
+2586,0,True,,,"0
+
+The target sentence ""You may"
+2587,0,True,,,"0
+
+The target sentence, ""You"
+2588,0,True,,,"0
+
+The target sentence does not exhib"
+2589,1,True,,,"1
+
+The target sentence, ""But"
+2590,1,True,,,"1
+
+The target sentence ""If journal"
+2591,0,True,,,"0
+
+The target sentence does not exhib"
+2592,1,True,,,"1
+
+The target sentence exhibits propag"
+2593,1,True,,,"1
+
+The target sentence uses loaded language"
+2594,0,True,,,"0
+
+The target sentence is a straightforward"
+2595,0,True,,,"0
+
+The target sentence is a set"
+2596,0,True,,,"0
+
+The target sentence, ""I"
+2597,1,True,,,"1
+
+The target sentence exhibits propag"
+2598,0,True,,,"0
+
+The target sentence, ""This"
+2599,1,True,,,"1
+
+The target sentence, ""Don"
+2600,1,True,,,"1
+
+The target sentence ""Make him"
+2601,1,True,,,"1
+
+The target sentence ""Sore"
+2602,0,True,,,"0
+
+The target sentence is a straightforward"
+2603,1,True,,,"1
+
+The target sentence exhibits propag"
+2604,1,True,,,"1
+
+The target sentence, ""If"
+2605,1,True,,,"1
+
+The target sentence ""This woman"
+2606,1,True,,,"1
+
+The target sentence ""Talk"
+2607,0,True,,,"0
+
+The target sentence, ""take"
+2608,0,True,,,"0
+
+The target sentence, ""Should"
+2609,0,True,,,"0
+
+The target sentence, ""Should"
+2610,0,True,,,"0
+
+The target sentence, ""Yes"
+2611,0,True,,,"0
+
+The target sentence, ""No"
+2612,0,True,,,"0
+
+The target sentence, ""I"
+2613,0,True,,,"0
+
+The target sentence, ""Com"
+2614,0,True,,,"0
+
+The target sentence, ""Comple"
+2615,0,True,,,"0
+
+The target sentence ""You may"
+2616,0,True,,,"0
+
+The target sentence, ""You"
+2617,0,True,,,"0
+
+The target sentence is a fact"
+2618,1,True,,,"1
+
+The target sentence exhibits propag"
+2619,1,True,,,"1
+
+The target sentence uses loaded language"
+2620,1,True,,,"1
+
+The target sentence, “I"
+2621,1,True,,,"1
+
+The target sentence, ""You"
+2622,1,True,,,"1
+
+The target sentence, ""What"
+2623,1,True,,,"1
+
+The target sentence, ""Maybe"
+2624,1,True,,,"1
+
+The target sentence ""How about"
+2625,1,True,,,"1
+
+The target sentence, ""Are"
+2626,1,True,,,"1
+
+The target sentence exhibits propag"
+2627,1,True,,,"1
+
+The target sentence ""But she"
+2628,1,True,,,"1
+
+The target sentence ""Nope"
+2629,1,True,,,"1
+
+The target sentence exhibits propag"
+2630,0,True,,,"0
+
+The target sentence, “So"
+2631,1,True,,,"1
+
+The target sentence, ""This"
+2632,1,True,,,"1
+
+The target sentence ""Because"
+2633,1,True,,,"1
+
+The target sentence, ""As"
+2634,0,True,,,"0
+
+The target sentence, ""But"
+2635,0,True,,,"0
+
+The target sentence is a definition"
+2636,0,True,,,"0
+
+The target sentence ""Abr"
+2637,1,True,,,"1
+
+The target sentence, ""She"
+2638,1,True,,,"1
+
+The target sentence, ""She"
+2639,1,True,,,"1
+
+The target sentence uses loaded language"
+2640,1,True,,,"1
+
+The target sentence ""Thank God"
+2641,0,True,,,"0
+
+The target sentence, ""Ob"
+2642,0,True,,,"0
+
+The target sentence ""Who didn"
+2643,0,True,,,"0
+
+The target sentence ""One down"
+2644,0,True,,,"0
+
+The target sentence is a fact"
+2645,0,True,,,"0
+
+The target sentence is a straightforward"
+2646,0,True,,,"0
+
+The target sentence is a fact"
+2647,0,True,,,"0
+
+The target sentence, ""G"
+2648,0,True,,,"0
+
+The target sentence, ""take"
+2649,0,True,,,"0
+
+The target sentence, ""Should"
+2650,0,True,,,"0
+
+The target sentence, ""Should"
+2651,0,True,,,"0
+
+The target sentence, ""Should"
+2652,0,True,,,"0
+
+The target sentence, ""Yes"
+2653,0,True,,,"0
+
+The target sentence, ""No"
+2654,0,True,,,"0
+
+The target sentence, ""I"
+2655,0,True,,,"0
+
+The target sentence, ""Email"
+2656,0,True,,,"0
+
+The target sentence, ""Comple"
+2657,0,True,,,"0
+
+The target sentence, ""You"
+2658,0,True,,,"0
+
+The target sentence, ""You"
+2659,0,True,,,"0
+
+The target sentence is a straightforward"
+2660,0,True,,,"0
+
+The target sentence does not exhib"
+2661,0,True,,,"0
+
+The target sentence, ""A"
+2662,0,True,,,"0
+
+The target sentence is a fact"
+2663,0,True,,,"0
+
+The target sentence is a fact"
+2664,0,True,,,"0
+
+The target sentence is a fact"
+2665,1,True,,,"1
+
+The target sentence is labeled"
+2666,1,True,,,"1
+
+The target sentence is considered propag"
+2667,0,True,,,"0
+
+The target sentence is a fact"
+2668,1,True,,,"1
+
+The target sentence, ""One"
+2669,0,True,,,"0
+
+The target sentence is a fact"
+2670,0,True,,,"0
+
+The target sentence is a fact"
+2671,0,True,,,"0
+
+The target sentence, ""I"
+2672,0,True,,,"0
+
+The target sentence does not exhib"
+2673,0,True,,,"0
+
+The target sentence is a fact"
+2674,0,True,,,"0
+
+The target sentence is a fact"
+2675,0,True,,,"0
+
+The target sentence is a fact"
+2676,0,True,,,"0
+
+The target sentence is a fact"
+2677,0,True,,,"0
+
+The target sentence is a fact"
+2678,0,True,,,"0
+
+The target sentence is a fact"
+2679,0,True,,,"0
+
+The target sentence is a fact"
+2680,0,True,,,"0
+
+The target sentence is a fact"
+2681,0,True,,,"0
+
+The target sentence is a straightforward"
+2682,1,True,,,"1
+
+The target sentence is propaganda"
+2683,1,True,,,"1
+
+The target sentence is propaganda"
+2684,0,True,,,"0
+
+The target sentence does not exhib"
+2685,1,True,,,"1
+
+The target sentence is considered propag"
+2686,1,True,,,"1
+
+The target sentence ""Wat"
+2687,0,True,,,"0
+
+The target sentence, ""Take"
+2688,1,True,,,"1
+
+The target sentence ""If they"
+2689,1,True,,,"1
+
+The target sentence ""Should Jim"
+2690,0,True,,,"0
+
+The target sentence, ""Should"
+2691,0,True,,,"0
+
+The target sentence, ""Should"
+2692,0,True,,,"0
+
+The target sentence, ""Yes"
+2693,1,True,,,"1
+
+The target sentence ""No,"
+2694,0,True,,,"0
+
+The target sentence ""I'"
+2695,0,True,,,"0
+
+The target sentence, ""Name"
+2696,0,True,,,"0
+
+The target sentence, ""Comple"
+2697,0,True,,,"0
+
+The target sentence ""You may"
+2698,0,True,,,"0
+
+The target sentence, ""You"
+2699,1,True,,,"1
+
+The target sentence is propaganda"
+2700,1,True,,,"1
+
+The target sentence is propaganda"
+2701,1,True,,,"1
+
+The target sentence ""CNN"
+2702,1,True,,,"1
+
+The target sentence ""Cooper"
+2703,1,True,,,"1
+
+The target sentence is propaganda"
+2704,1,True,,,"1
+
+The target sentence ""New York"
+2705,1,True,,,"1
+
+The target sentence is propaganda"
+2706,0,True,,,"0
+
+The target sentence, ""At"
+2707,1,True,,,"1
+
+The target sentence exhibits propag"
+2708,1,True,,,"1
+
+The target sentence ""Doctor"
+2709,1,True,,,"1
+
+The target sentence, ""If"
+2710,1,True,,,"1
+
+The target sentence ""But it"
+2711,1,True,,,"1
+
+The target sentence exhibits propag"
+2712,1,True,,,"1
+
+The target sentence exhibits propag"
+2713,1,True,,,"1
+
+The target sentence ""Overall"
+2714,1,True,,,"1
+
+The target sentence ""We rate"
+2715,0,True,,,"0
+
+The target sentence, ""However"
+2716,1,True,,,"1
+
+The target sentence, ""(5"
+2717,0,True,,,"0
+
+The target sentence, ""You"
+2718,1,True,,,"1
+
+The target sentence exhibits propag"
+2719,1,True,,,"1
+
+The target sentence ""Why yes"
+2720,1,True,,,"1
+
+The target sentence exhibits propag"
+2721,0,True,,,"0
+
+The target sentence, ""MB"
+2722,0,True,,,"0
+
+The target sentence, ""It"
+2723,1,True,,,"1
+
+The target sentence ""Newcom"
+2724,0,True,,,"0
+
+The target sentence, ""This"
+2725,1,True,,,"1
+
+The target sentence, ""Inst"
+2726,1,True,,,"1
+
+The target sentence, ""In"
+2727,1,True,,,"1
+
+The target sentence exhibits propag"
+2728,1,True,,,"1
+
+The target sentence exhibits propag"
+2729,1,True,,,"1
+
+The target sentence is propaganda"
+2730,1,True,,,"1
+
+The target sentence exhibits propag"
+2731,1,True,,,"1
+
+The target sentence ""CNN"
+2732,1,True,,,"1
+
+The target sentence ""He was"
+2733,1,True,,,"1
+
+The target sentence exhibits propag"
+2734,1,True,,,"1
+
+The target sentence exhibits propag"
+2735,1,True,,,"1
+
+The target sentence ""I'"
+2736,0,True,,,"0
+
+The target sentence, ""Art"
+2737,0,True,,,"0
+
+The target sentence is a fact"
+2738,1,True,,,"1
+
+The target sentence can be considered"
+2739,0,True,,,"0
+
+The target sentence, ""The"
+2740,0,True,,,"0
+
+The target sentence is a straightforward"
+2741,0,True,,,"0
+
+The target sentence is a straightforward"
+2742,1,True,,,"1
+
+The target sentence is labeled"
+2743,0,True,,,"0
+
+The target sentence, ""K"
+2744,0,True,,,"0
+
+The target sentence is a straightforward"
+2745,0,True,,,"0
+
+The target sentence does not exhib"
+2746,0,True,,,"0
+
+The target sentence does not exhib"
+2747,0,True,,,"0
+
+The target sentence, ""More"
+2748,0,True,,,"0
+
+The target sentence, “I"
+2749,0,True,,,"0
+
+The target sentence, ""Wait"
+2750,0,True,,,"0
+
+The target sentence, ""Ne"
+2751,1,True,,,"1
+
+The target sentence ""There is"
+2752,0,True,,,"0
+
+The target sentence, ""take"
+2753,0,True,,,"0
+
+The target sentence, ""Should"
+2754,0,True,,,"0
+
+The target sentence, ""Should"
+2755,0,True,,,"0
+
+The target sentence, ""Should"
+2756,1,True,,,"1
+
+The target sentence, ""* Yes"
+2757,1,True,,,"1
+
+The target sentence, ""No"
+2758,0,True,,,"0
+
+The target sentence, ""I"
+2759,0,True,,,"0
+
+The target sentence, ""Phone"
+2760,0,True,,,"0
+
+The target sentence, ""Comple"
+2761,0,True,,,"0
+
+The target sentence, ""You"
+2762,0,True,,,"0
+
+The target sentence, ""You"
+2763,1,True,,,"1
+
+The target sentence ""The Fif"
+2764,1,True,,,"1
+
+The target sentence ""This is"
+2765,0,True,,,"0
+
+The target sentence, ""I"
+2766,1,True,,,"1
+
+The target sentence ""I want"
+2767,0,True,,,"0
+
+The target sentence does not exhib"
+2768,0,True,,,"0
+
+The target sentence ""Because"
+2769,1,True,,,"1
+
+The target sentence ""Yet"
+2770,0,True,,,"0
+
+The target sentence, ""Ac"
+2771,0,True,,,"0
+
+The target sentence does not exhib"
+2772,0,True,,,"0
+
+The target sentence is a straightforward"
+2773,0,True,,,"0
+
+The target sentence, ""O"
+2774,0,True,,,"0
+
+The target sentence is a straightforward"
+2775,0,True,,,"0
+
+The target sentence is a statement"
+2776,1,True,,,"1
+
+The target sentence ""More like"
+2777,0,True,,,"0
+
+The target sentence, ""Pres"
+2778,0,True,,,"0
+
+The target sentence does not exhib"
+2779,0,True,,,"0
+
+The target sentence, ""What"
+2780,0,True,,,"0
+
+The target sentence, ""We"
+2781,0,True,,,"0
+
+The target sentence does not exhib"
+2782,0,True,,,"0
+
+The target sentence does not exhib"
+2783,1,True,,,"1
+
+The target sentence, ""We"
+2784,1,True,,,"1
+
+The target sentence can be considered"
+2785,1,True,,,"1
+
+The target sentence can be considered"
+2786,0,True,,,"0
+
+The target sentence, ""The"
+2787,0,True,,,"0
+
+The target sentence does not exhib"
+2788,0,True,,,"0
+
+The target sentence does not exhib"
+2789,1,True,,,"1
+
+The target sentence, ""And"
+2790,0,True,,,"0
+
+The target sentence is a straightforward"
+2791,0,True,,,"0
+
+The target sentence is a statement"
+2792,0,True,,,"0
+
+The target sentence, ""In"
+2793,0,True,,,"0
+
+The target sentence, ""We"
+2794,0,True,,,"0
+
+The target sentence, ""There"
+2795,0,True,,,"0
+
+The target sentence, ""Well"
+2796,0,True,,,"0
+
+The target sentence, ""Per"
+2797,1,True,,,"1
+
+The target sentence can be considered"
+2798,0,True,,,"0
+
+The target sentence ""See how"
+2799,1,True,,,"1
+
+The target sentence ""Not Sur"
+2800,0,True,,,"0
+
+The target sentence, ""F"
+2801,0,True,,,"0
+
+The target sentence, ""They"
+2802,0,True,,,"0
+
+The target sentence, ""Other"
+2803,1,True,,,"1
+
+The target sentence exhibits propag"
+2804,0,True,,,"0
+
+The target sentence, ""One"
+2805,1,True,,,"1
+
+The target sentence ""If it"
+2806,1,True,,,"1
+
+The target sentence exhibits propag"
+2807,1,True,,,"1
+
+The target sentence ""Trump"
+2808,0,True,,,"0
+
+The target sentence, ""take"
+2809,0,True,,,"0
+
+The target sentence, ""Should"
+2810,0,True,,,"0
+
+The target sentence, ""Should"
+2811,0,True,,,"0
+
+The target sentence, ""Should"
+2812,0,True,,,"0
+
+The target sentence, ""Yes"
+2813,1,True,,,"1
+
+The target sentence, ""No"
+2814,0,True,,,"0
+
+The target sentence, ""I"
+2815,0,True,,,"0
+
+The target sentence, ""Email"
+2816,0,True,,,"0
+
+The target sentence, ""Comple"
+2817,0,True,,,"0
+
+The target sentence, ""You"
+2818,0,True,,,"0
+
+The target sentence, ""You"
+2819,1,True,,,"1
+
+The target sentence exhibits propag"
+2820,1,True,,,"1
+
+The target sentence exhibits propag"
+2821,1,True,,,"1
+
+The target sentence is propaganda"
+2822,0,True,,,"0
+
+The target sentence, ""We"
+2823,1,True,,,"1
+
+The target sentence ""Secret Service"
+2824,0,True,,,"0
+
+The target sentence does not exhib"
+2825,1,True,,,"1
+
+The target sentence ""On the"
+2826,0,True,,,"0
+
+The target sentence, ""The"
+2827,1,True,,,"1
+
+The target sentence ""Jim"
+2828,1,True,,,"1
+
+The target sentence exhibits propag"
+2829,1,True,,,"1
+
+The target sentence exhibits propag"
+2830,0,True,,,"0
+
+The target sentence is a fact"
+2831,0,True,,,"0
+
+The target sentence is a straightforward"
+2832,0,True,,,"0
+
+The target sentence does not exhib"
+2833,1,True,,,"1
+
+The target sentence exhibits propag"
+2834,1,True,,,"1
+
+The target sentence ""White House"
+2835,1,True,,,"1
+
+The target sentence, ""I"
+2836,1,True,,,"1
+
+The target sentence, ""This"
+2837,0,True,,,"0
+
+The target sentence is a statement"
+2838,1,True,,,"1
+
+The target sentence exhibits propag"
+2839,1,True,,,"1
+
+The target sentence, ""This"
+2840,1,True,,,"1
+
+The target sentence ""Of course"
+2841,1,True,,,"1
+
+The target sentence ""The propag"
+2842,1,True,,,"1
+
+The target sentence ""Fox"
+2843,1,True,,,"1
+
+The target sentence is propaganda"
+2844,1,True,,,"1
+
+The target sentence, ""Here"
+2845,1,True,,,"1
+
+The target sentence ""It isn"
+2846,1,True,,,"1
+
+The target sentence ""Do you"
+2847,1,True,,,"1
+
+The target sentence ""If not"
+2848,0,True,,,"0
+
+The target sentence is a straightforward"
+2849,0,True,,,"0
+
+The target sentence is a fact"
+2850,0,True,,,"0
+
+The target sentence is a fact"
+2851,0,True,,,"0
+
+The target sentence ""Kelly"
+2852,0,True,,,"0
+
+The target sentence is a fact"
+2853,1,True,,,"1
+
+The target sentence, ""But"
+2854,0,True,,,"0
+
+The target sentence is a fact"
+2855,0,True,,,"0
+
+The target sentence does not exhib"
+2856,0,True,,,"0
+
+The target sentence does not exhib"
+2857,0,True,,,"0
+
+The target sentence expresses grat"
+2858,0,True,,,"0
+
+The target sentence, ""The"
+2859,0,True,,,"0
+
+The target sentence is a statement"
+2860,0,True,,,"0
+
+The target sentence is a straightforward"
+2861,0,True,,,"0
+
+The target sentence does not exhib"
+2862,0,True,,,"0
+
+The target sentence, ""There"
+2863,0,True,,,"0
+
+The target sentence is a fact"
+2864,0,True,,,"0
+
+The target sentence is a fact"
+2865,1,True,,,"1
+
+The target sentence exhibits characteristics"
+2866,0,True,,,"0
+
+The target sentence is a fact"
+2867,1,True,,,"1
+
+The target sentence is identified as"
+2868,1,True,,,"1
+
+The target sentence exhibits propag"
+2869,0,True,,,"0
+
+The target sentence does not exhib"
+2870,0,True,,,"0
+
+The target sentence does not exhib"
+2871,0,True,,,"0
+
+The target sentence, “There"
+2872,0,True,,,"0
+
+The target sentence is a fact"
+2873,0,True,,,"0
+
+The target sentence does not exhib"
+2874,0,True,,,"0
+
+The target sentence does not exhib"
+2875,0,True,,,"0
+
+The target sentence, ""It"
+2876,0,True,,,"0
+
+The target sentence does not exhib"
+2877,0,True,,,"0
+
+The target sentence, “The"
+2878,0,True,,,"0
+
+The target sentence is a fact"
+2879,0,True,,,"0
+
+The target sentence is a fact"
+2880,0,True,,,"0
+
+The target sentence is a fact"
+2881,0,True,,,"0
+
+The target sentence is a statement"
+2882,0,True,,,"0
+
+The target sentence is a fact"
+2883,0,True,,,"0
+
+The target sentence is a c"
+2884,1,True,,,"1
+
+The target sentence ""Trump"
+2885,1,True,,,"1
+
+The target sentence can be considered"
+2886,0,True,,,"0
+
+The target sentence is a neutral"
+2887,0,True,,,"0
+
+The target sentence is a neutral"
+2888,0,True,,,"0
+
+The target sentence, ""L"
+2889,0,True,,,"0
+
+The target sentence is a straightforward"
+2890,0,True,,,"0
+
+The target sentence does not exhib"
+2891,0,True,,,"0
+
+The target sentence, ""I"
+2892,1,True,,,"1
+
+The target sentence uses loaded language"
+2893,1,True,,,"1
+
+The target sentence, ""And"
+2894,0,True,,,"0
+
+The target sentence is a fact"
+2895,0,True,,,"0
+
+The target sentence is a fact"
+2896,0,True,,,"0
+
+The target sentence is a fact"
+2897,0,True,,,"0
+
+The target sentence is a fact"
+2898,0,True,,,"0
+
+The target sentence is a fact"
+2899,0,True,,,"0
+
+The target sentence is a fact"
+2900,0,True,,,"0
+
+The target sentence is a fact"
+2901,0,True,,,"0
+
+The target sentence, ""The"
+2902,0,True,,,"0
+
+The target sentence, ""The"
+2903,0,True,,,"0
+
+The target sentence does not exhib"
+2904,0,True,,,"0
+
+The target sentence, ""We"
+2905,1,True,,,"1
+
+The target sentence exhibits propag"
+2906,0,True,,,"0
+
+The target sentence, ""I"
+2907,0,True,,,"0
+
+The target sentence, ""I"
+2908,0,True,,,"0
+
+The target sentence, ""This"
+2909,0,True,,,"0
+
+The target sentence does not exhib"
+2910,0,True,,,"0
+
+The target sentence does not exhib"
+2911,0,True,,,"0
+
+The target sentence, ""The"
+2912,0,True,,,"0
+
+The target sentence, ""The"
+2913,0,True,,,"0
+
+The target sentence is a straightforward"
+2914,1,True,,,"1
+
+The target sentence can be considered"
+2915,0,True,,,"0
+
+The target sentence, ""From"
+2916,1,True,,,"1
+
+The target sentence ""is trying"
+2917,1,True,,,"1
+
+The target sentence can be considered"
+2918,0,True,,,"0
+
+The target sentence, ""Th"
+2919,0,True,,,"0
+
+The target sentence, ""J"
+2920,1,True,,,"1
+
+The target sentence is labeled"
+2921,0,True,,,"0
+
+The target sentence, ""O"
+2922,0,True,,,"0
+
+The target sentence, ""The"
+2923,0,True,,,"0
+
+The target sentence does not exhib"
+2924,0,True,,,"0
+
+The target sentence does not exhib"

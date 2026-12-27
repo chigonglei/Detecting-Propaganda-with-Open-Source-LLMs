@@ -1,0 +1,523 @@
+id,prediction,parsed,category,techniques,raw_response
+0,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+1,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+2,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+3,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+4,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+5,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+6,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+7,1,True,FALSE DILEMMA OR NO CHOICE,FALSE DILEMMA OR NO CHOICE,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""FALSE DILEMMA OR NO CHOICE""
+    ]
+}"
+8,1,True,JUSTIFICATION,JUSTIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""JUSTIFICATION""
+    ]
+}"
+9,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+10,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+11,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+12,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+13,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+14,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+15,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+16,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+17,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+18,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+19,1,True,DISTRACTION,DISTRACTION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""DISTRACTION""
+    ]
+}"
+20,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+21,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+22,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+23,1,True,CALL,CALL,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CALL""
+    ]
+}"
+24,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+25,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+26,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+27,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+28,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+29,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+30,1,True,JUSTIFICATION,JUSTIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""JUSTIFICATION""
+    ]
+}"
+31,1,True,JUSTIFICATION,JUSTIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""JUSTIFICATION""
+    ]
+}"
+32,1,True,DISTRACTION,DISTRACTION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""DISTRACTION""
+    ]
+}"
+33,1,True,CALL,CALL,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CALL""
+    ]
+}"
+34,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+35,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+36,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"```json
+{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}
+```"
+37,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+38,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+39,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+40,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+41,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+42,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+43,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+44,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+45,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+46,1,True,JUSTIFICATION,JUSTIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""JUSTIFICATION""
+    ]
+}"
+47,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+48,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+49,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+50,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+51,1,True,CALL,CALL,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CALL""
+    ]
+}"
+52,1,True,JUSTIFICATION,JUSTIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""JUSTIFICATION""
+    ]
+}"
+53,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+54,1,True,CAUSAL OVERSIMPLIFICATION,CAUSAL OVERSIMPLIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CAUSAL OVERSIMPLIFICATION""
+    ]
+}"
+55,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+56,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+57,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+58,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+59,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+60,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+61,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+62,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+63,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+64,1,True,CALL,CALL,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CALL""
+    ]
+}"
+65,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+66,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+67,1,True,SIMPLIFICATION,SIMPLIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""SIMPLIFICATION""
+    ]
+}"
+68,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+69,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+70,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+71,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+72,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+73,1,True,FALSE DILEMMA,FALSE DILEMMA,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""FALSE DILEMMA""
+    ]
+}"
+74,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+75,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+76,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+77,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+78,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+79,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+80,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+81,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+82,1,True,CALL,CALL,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""CALL""
+    ]
+}"
+83,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+84,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+85,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+86,0,True,,,"{
+    ""is_propaganda"": 0,
+    ""detected_techniques"": []
+}"
+87,1,True,ATTACK ON REPUTATION,ATTACK ON REPUTATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""ATTACK ON REPUTATION""
+    ]
+}"
+88,1,True,SIMPLIFICATION,SIMPLIFICATION,"{
+    ""is_propaganda"": 1,
+    ""detected_techniques"": [
+        ""SIMPLIFICATION""
+    ]
+}"
