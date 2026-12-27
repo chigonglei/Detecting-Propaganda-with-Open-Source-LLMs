@@ -2,7 +2,7 @@
 
 Code, prompts, per-item model outputs and result tables for the paper
 
-> S. Khoirom, R. Khuraijam, M. J. Roy. *Detecting Propaganda with Open-Source LLMs: A Zero-Shot Benchmarking.*
+>  R. Khuraijam, S. Khoirom, M. J. Roy. *Detecting Propaganda with Open-Source LLMs: A Zero-Shot Benchmarking.*
 > In: Proceedings of the 13th International Conference on Mathematics and Computing (ICMC 2027),
 > Lecture Notes in Networks and Systems, Springer (2027).
 
@@ -72,13 +72,19 @@ python run_model.py --model Qwen/Qwen2.5-7B-Instruct --settings ptc_v1,ptc_v2   
 bash run_queue.sh 0 models.txt             # all ten models on GPU 0, one after another
 ```
 Settings: `ptc` (sentence only), `ptc_ctx` (with the source article), `arpro`, `memes`, `codemix`.
+`ptc_ctx` writes `ptc_ctx_matched.csv` (default, `--ctx matched`) or `ptc_ctx_original.csv`
+(`--ctx original`), rather than `ptc_ctx.csv`.
 Results go to `run/results/<model>/<setting>.csv`, with timing and GPU memory in `run_info.json`.
-A run can be stopped and restarted; finished items are skipped.
+A run can be stopped and restarted; finished items are skipped. Downloaded model weights are deleted
+after each run unless `--keep_weights` is passed.
 
-Protocol: greedy decoding, float16, at most 100 new tokens, one item at a time. Qwen and Llama get
+Protocol: greedy decoding, float16, at most 100 new tokens, one item at a time (`attn_implementation="eager"`
+for Gemma, Llama and Phi; library default for Qwen). Qwen and Llama get
 the instructions as the system message and the item as the user message; Gemma (no system role) and
 Phi get both in one user message. Answers are JSON; if the JSON is cut off but `is_propaganda` is
-readable, that value is used; any other unreadable answer counts as "not propaganda".
+readable, that value is used; any other unreadable answer counts as "not propaganda". Exception:
+`ptc_ctx_original` (conservative with-article prompt) uses a single user message for all models,
+expects only `0` or `1`, and defaults to `--ctx_tokens 10` (100 for Llama-3.2-3B).
 Paper runs: one NVIDIA RTX A5000 (24 GB), PyTorch 2.14, Transformers 5.17, CUDA 12.6, Python 3.12.
 
 ## Baselines
@@ -98,13 +104,16 @@ python sig_tests.py     # results/tables/H_significance.csv
 python article_bootstrap.py   # results/tables/I_context_article_bootstrap.csv
 python make_figures.py  # results/figures/
 ```
-`evaluate.py` reproduces the paper's tables from `run/results`. To score the released outputs
-without rerunning the models, use `--results ../results/predictions` (the dataset files from
-`make_eval_sets.py` are still needed for the gold labels).
+`evaluate.py`, `sig_tests.py` and `article_bootstrap.py` default to `../run/results`. To score the
+released outputs without rerunning the models, pass `--results ../results/predictions` to each of
+them (the dataset files from `make_eval_sets.py` are still needed for the gold labels). Because
+`results/predictions/` holds no `run_info.json`, `evaluate.py` leaves `E_compute.csv` unchanged in
+that mode.
 
 | File in `results/tables/` | Content | In the paper |
 |---|---|---|
-| `A_detection_all.csv` | Detection, all models and baselines: P, R, F1 with 95% bootstrap interval, macro-F1, scores of the "not propaganda" class, confusion counts (TP, FP, FN, TN) | Table 2 |
+| `class_distribution.csv` | Item and propaganda counts per evaluation set | Table 1 |
+| `A_detection_all.csv` | Detection, all models and baselines: P, R, F1 with 95% bootstrap interval (min–max across 3 seeds for XLM-R mean; blank for Always propaganda), macro-F1, scores of the "not propaganda" class, and confusion counts (TP, FP, FN, TN); "not propaganda" scores and confusion counts are blank for XLM-R mean | Table 2 |
 | `B_context_ptc.csv` | PTC with and without the article (`same` = same instructions, `old` = conservative prompt) | Table 3 |
 | `C_technique_ptc.csv` | PTC techniques: micro-F1 and macro-F1, 14 labels and 6 categories | Table 5 |
 | `C_technique_ptc_per_label.csv` | PTC: precision, recall, F1 of each of the 14 techniques, for each model | Table 6 (one model) |
@@ -112,8 +121,8 @@ without rerunning the models, use `--results ../results/predictions` (the datase
 | `D_coarse_category.csv` | ArPro, memes, code-mixed: micro-F1 and macro-F1 of the predicted category | Table 5 |
 | `D_coarse_category_per_category.csv` | ArPro, memes, code-mixed: precision, recall, F1 of each category, for each model | supplementary |
 | `D_category_shares.csv` | Gold and predicted category shares | Fig. 1 |
-| `E_compute.csv` | Seconds per item and peak GPU memory | Sect. 5.4 |
-| `F_prompt_sensitivity.csv` | Three wordings of the instructions on PTC | Table 4 |
+| `E_compute.csv` | Seconds per item and peak GPU memory (63 runs; `gemma-2-2b-it` / `ptc_ctx_original` was not timed) | Sect. 5.4 |
+| `F_prompt_sensitivity.csv` | Three wordings of the instructions on PTC (`Qwen2.5-7B-Instruct` and `Llama-3.1-8B-Instruct` only) | Table 4 |
 | `H_significance.csv` | Paired tests against the best model of each dataset | Sect. 5.1 |
 | `I_context_article_bootstrap.csv` | Article effect on PTC with whole articles resampled (75 articles) | Sect. 5.2 |
 | `label_mapping.csv` | Every gold technique of every dataset and its coarse category | Table 6 (PTC) |
@@ -149,7 +158,7 @@ are extra figures of the data in Tables 2 and 3.
 * Llama-3.2-3B often writes an explanation before its answer. With 10 tokens, 886 of its 2,925 answers ended
   before the 0 or 1. Its file was therefore made with `--ctx_tokens 100`; one answer is still unreadable.
 
-## Citation
+<!-- ## Citation
 
 ```bibtex
 @inproceedings{khoirom2027zeroshot,
@@ -160,7 +169,7 @@ are extra figures of the data in Tables 2 and 3.
   publisher = {Springer},
   year      = {2027}
 }
-```
+``` -->
 
 ## Licence
 
