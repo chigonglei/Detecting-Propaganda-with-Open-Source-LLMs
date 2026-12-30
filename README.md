@@ -2,9 +2,9 @@
 
 Code, prompts, per-item model outputs and result tables for the paper
 
->  R. Khuraijam, S. Khoirom, M. J. Roy. *Detecting Propaganda with Open-Source LLMs: A Zero-Shot Benchmarking.*
+<!-- >  R. Khuraijam, S. Khoirom, M. J. Roy. *Detecting Propaganda with Open-Source LLMs: A Zero-Shot Benchmarking.*
 > In: Proceedings of the 13th International Conference on Mathematics and Computing (ICMC 2027),
-> Lecture Notes in Networks and Systems, Springer (2027).
+> Lecture Notes in Networks and Systems, Springer (2027). -->
 
 Ten small instruction-tuned open-source LLMs (1.5B–9B parameters) are evaluated zero-shot for
 propaganda detection, technique classification and coarse category classification on four public
